@@ -80,7 +80,7 @@ def render_blocks(blocks, img_src_map):
         elif t == "transition":
             prose_buf.append(
                 f'<div class="chapter-transition">'
-                f'<span class="chapter-transition-label">下一章悬念 · 故事继续</span><br>'
+                f'<span class="chapter-transition-label">顺着往下想</span><br>'
                 f'{inline_md(b["text"])}'
                 f'</div>'
             )
@@ -237,13 +237,13 @@ def render_html(book, img_src_map, inline_assets=False):
     <h1 class="cover-title">{html.escape(book['meta']['title'])}</h1>
     <p class="cover-subtitle">{html.escape(book['meta']['subtitle'])}</p>
     <div class="cover-meta">
-      <span>📖 约 10,000 字沉浸阅读（约 20 分钟）</span>
-      <span>🎨 18 幅原创绘本插画与科学图解</span>
-      <span>🔬 20 篇权威指南与最新人体研究可折叠查阅</span>
+      <span>📖 约一万字通俗阅读（约 20 分钟）</span>
+      <span>🎨 18 幅原创绘本插画与医学图解</span>
+      <span>🔬 20 篇权威指南与人体研究可随时展开查阅</span>
     </div>
     <div class="cover-actions">
       <a href="#prologue" class="btn-primary">翻开序章 · 开始阅读 ↓</a>
-      <a href="#lab-sandbox" class="btn-secondary">直达书末互动实验室</a>
+      <a href="#lab-sandbox" class="btn-secondary">先去书末互动角落逛逛</a>
     </div>
     {render_visual(book['prologue']['heroVisual'], book['prologue']['heroCaption'], img_src_map, hero=True)}
   </section>
@@ -280,18 +280,18 @@ def render_html(book, img_src_map, inline_assets=False):
   <section class="lab-wrapper" id="lab" data-section-title="书末附录 · 肠道健康互动实验室">
     <div class="lab-container">
       <div class="lab-hero reveal">
-        <span class="cover-kicker">附录 · 书末互动实验室</span>
-        <h2>把知识搬上餐桌：动手玩转肠道科学</h2>
-        <p>正文阅读已画上句号。现在你可以自由调整饮食参数、估算每日膳食纤维，再用 10 道常见误区挑战巩固今天的收获。</p>
+        <span class="cover-kicker">书末附录 · 互动小角落</span>
+        <h2>读完了，咱们亲手试一试</h2>
+        <p>正文到这里就聊完了。下面放了三个小工具：调一调大肠里的动态变化、算一算今天吃了多少克膳食纤维，再顺手测测 10 条朋友圈里最常见的养肠说法。</p>
       </div>
 
       <!-- Module 1: Animated Colon Sandbox -->
-      <article class="lab-module reveal" id="lab-sandbox" data-section-title="互动实验室 · 大肠生态沙盒">
+      <article class="lab-module reveal" id="lab-sandbox" data-section-title="互动小角落 · 大肠生态沙盒">
         <div class="lab-module-head">
           <div>
-            <span class="lab-module-tag">互动实验 01 · 动态生态动画</span>
-            <h3>大肠生态实时沙盒：餐盘如何改写“城墙保卫战”？</h3>
-            <p class="lab-module-desc">切换预设饮食模式或拖动下方滑块，观察膳食纤维、丁酸产出与无菌黏液防火墙的动态变化。</p>
+            <span class="lab-module-tag">互动 01 · 动态示意图</span>
+            <h3>大肠里的“城墙保卫战”：换一种吃法，里面会变成什么样？</h3>
+            <p class="lab-module-desc">点一下预设吃法，或者亲手拖动下面的滑块，看看膳食纤维、丁酸和肠壁那层保护黏液怎么跟着变化。</p>
           </div>
           <button type="button" class="icon-btn" id="simPauseBtn">⏸ 暂停动画</button>
         </div>
@@ -331,14 +331,14 @@ def render_html(book, img_src_map, inline_assets=False):
       </article>
 
       <!-- Module 2: Dietary Fiber Estimator -->
-      <article class="lab-module reveal" id="lab-fiber" data-section-title="互动实验室 · 膳食纤维估算器">
+      <article class="lab-module reveal" id="lab-fiber" data-section-title="互动小角落 · 膳食纤维估算器">
         <div class="lab-module-head">
           <div>
-            <span class="lab-module-tag">互动实验 02 · 日常实用工具</span>
-            <h3>一日膳食纤维估算器 &amp; 植物多样性打卡</h3>
-            <p class="lab-module-desc">基于常见中式家常食材近似纤维值（参考中国食物成分表与 USDA 数据），估算你离每日 25–30 克目标的距离。</p>
+            <span class="lab-module-tag">互动 02 · 日常估算器</span>
+            <h3>今天大概吃了多少克膳食纤维？顺便数数集齐了几种植物</h3>
+            <p class="lab-module-desc">按常见家常饭菜的近似含量估算（参考中国食物成分表与 USDA 数据），看看自己离每天 25–30 克还差哪一盘菜。</p>
           </div>
-          <button type="button" class="icon-btn" id="fiberResetBtn">↺ 清空重置</button>
+          <button type="button" class="icon-btn" id="fiberResetBtn">↺ 清空重算</button>
         </div>
 
         <div class="fiber-dashboard">
@@ -383,12 +383,12 @@ def render_html(book, img_src_map, inline_assets=False):
       </article>
 
       <!-- Module 3: Common Myths Quiz -->
-      <article class="lab-module reveal" id="lab-quiz" data-section-title="互动实验室 · 常见误区问答">
+      <article class="lab-module reveal" id="lab-quiz" data-section-title="互动小角落 · 常见误区问答">
         <div class="lab-module-head">
           <div>
-            <span class="lab-module-tag">互动实验 03 · 循证辟谣挑战</span>
-            <h3>肠道健康常见误区 10 题大挑战</h3>
-            <p class="lab-module-desc">每一道都来自现实生活里最常被转发的“养肠金句”。判断真假，看看你能不能避开全部陷阱！</p>
+            <span class="lab-module-tag">互动 03 · 常见误区自测</span>
+            <h3>这 10 句常听到的“养肠经验”，哪句是真的，哪句是坑？</h3>
+            <p class="lab-module-desc">都是门诊和家族群里最常被问到的问题。凭直觉选一选，看看自己能避开几个坑。</p>
           </div>
           <span id="quizProgressText" style="font-size:13.5px;font-weight:700;color:var(--accent-sage);">已完成 0 / 10 题</span>
         </div>
@@ -466,6 +466,13 @@ def main():
     web_index = os.path.join(WEB_DIR, "index.html")
     with open(web_index, "w", encoding="utf-8") as f:
         f.write(web_html)
+
+    # Sync docs/ for GitHub Pages directly from web/
+    docs_dir = os.path.join(BASE, "docs")
+    if os.path.exists(docs_dir):
+        shutil.rmtree(docs_dir)
+    shutil.copytree(WEB_DIR, docs_dir)
+    open(os.path.join(docs_dir, ".nojekyll"), "w").close()
 
     # Build standalone offline HTML
     standalone_html = render_html(book, b64_img_map, inline_assets=True)
