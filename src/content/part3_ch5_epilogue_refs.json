@@ -1,0 +1,386 @@
+{
+  "chapters": [
+    {
+      "id": "ch5",
+      "num": "05",
+      "label": "第五章",
+      "title": "回到现实生活，我们每天究竟应该怎么吃？",
+      "subtitle": "不用辞职做减脂餐：普通人今天就能照着做的肠道友好生活处方",
+      "leadQuestion": "走进菜市场、点开外卖软件、面对忙碌工作日，普通人究竟该如何一步步把肠道养好？餐盘之外，还有哪些免费开关？",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "忘掉“完美餐单”：肠道奖励的是 75 分的细水长流"
+        },
+        {
+          "type": "p",
+          "dropcap": true,
+          "text": "科普书最怕前四章讲得头头是道，最后一章却甩出一份只有退休大厨才做得出来的“禁欲餐单”，结果读者长叹一声，转身又点了一份红油盖浇饭。养好肠道最迷人之处，恰在于它**不需要 100 分的自律，它奖励的是 75 分的细水长流**。38 万亿房客不在乎你周末痛快吃顿火锅，它们真正在乎的，是一年里占绝大多数的那些平常日子。把《中国居民膳食指南（2022）》、WHO 2023 指南、WCRF 防癌共识和人体微生态证据浓缩下来，落地只剩**“餐盘上的三件小事”**与**“餐盘外的四个免费开关”**。"
+        },
+        {
+          "type": "h3",
+          "text": "餐盘第一件事：把每天的纤维，温柔推向 25–30 克"
+        },
+        {
+          "type": "p",
+          "text": "WHO（2023）与我国膳食指南一致建议：成年人每天摄入 **25–30 克**天然膳食纤维。可现实相当扎心——超过九成我国成年人远远不达标，日均仅约 **10 克**！补齐这 15–20 克缺口，换成中式家常话其实毫不费力："
+        },
+        {
+          "type": "p",
+          "text": "**主食“偷梁换柱”三分之一。** 《中国居民膳食指南（2022）》将“全谷”写入核心准则，推荐每天吃全谷物和杂豆 50–150 克、薯类 50–100 克。在家煮饭掺三分之一糙米、黑米、燕麦或红豆鹰嘴豆；早餐换纯燕麦片或配料表首位是“全麦粉”的面包；点外卖时把白饭换成杂粮饭，或单加一块烤红薯、一根玉米，一天轻松多出 6–10 克纤维。"
+        },
+        {
+          "type": "p",
+          "text": "**蔬菜“占半盘”，水果“带皮嚼”。** 每天吃够 300 克以上新鲜蔬菜（深绿色占一半），别忘了中式餐桌的隐形“纤维王者”——木耳、香菇、海带和毛豆！水果每天 200–350 克，苹果、梨洗净带皮直接啃，千万别拿“鲜榨果汁”顶替——榨汁机滤掉最宝贵的纤维渣，只留下升糖飞快的游离糖。"
+        },
+        {
+          "type": "p",
+          "text": "**务必附赠一张“防胀气说明书”：** 平时每天只吃 10 克纤维的人，切忌明天热血上头猛灌 40 克燕麦豆子奇亚籽！菌群产能需要扩容时间，一夜狂塞会引发疯狂产气，把你胀成热气球。请用 **2–3 周循序渐进加量**（每周加约 5 克），并**同步多喝水**，让可溶性纤维吸足水分。如果你有肠易激综合征（IBS），对洋葱、大蒜、豆类等高 FODMAP 食物敏感，大可从燕麦、奇亚籽、猕猴桃、菠菜、胡萝卜等温和纤维起步，不必硬扛。"
+        },
+        {
+          "type": "h3",
+          "text": "餐盘第二件事：玩一场“每周 30 种植物”的收集游戏"
+        },
+        {
+          "type": "p",
+          "text": "吃够量，还要拼花样。大肠里上千种菌各有偏爱：有的爱燕麦 β-葡聚糖，有的爱蓝莓多酚，有的专啃豆类低聚糖。2018 年覆盖超万人的**美国肠道计划（American Gut Project）**发现，每周摄入 **30 种及以上植物性食物**的人群，肠道菌群多样性显著高于每周 10 种以下者，产丁酸益菌更丰沛——而且杂食者只要植物够丰富，同样受益。（同样诚实注明：这是大型观察性关联，“30”不是僵硬及格线，而是一个好玩的目标！）"
+        },
+        {
+          "type": "figure",
+          "visualId": "illus_16",
+          "caption": "图 16 · “每周 30 种植物”远比想象轻松：谷物、杂豆、蔬果、菌菇、坚果、种子乃至葱姜蒜和香料全都算数，一顿家常便饭就能一口气集齐七八种。"
+        },
+        {
+          "type": "p",
+          "text": "别被“30 种”吓倒——**蔬果、全谷、杂豆、菌藻、坚果、种子、葱姜蒜及香辛料，甚至纯咖啡、绿茶和高纯度黑巧，每一种都算 1 分！**一碗五谷杂粮粥（糙米+燕麦+红豆+黑米+莲子）瞬间拿 5 分；一盘蒜蓉西兰花炒黑木耳胡萝卜再拿 4 分；下午抓一小把原味混合坚果又加 4 分——才一天你就悄无声息攒了十几种。逛菜场时随手换一种没吃过的应季菜，把白芝麻换成黑芝麻，每周突破 30 种就像一场舌尖上的集邮游戏。"
+        },
+        {
+          "type": "h3",
+          "text": "餐盘第三件事：加一抹发酵风味，减一点“隐形破坏者”"
+        },
+        {
+          "type": "p",
+          "text": "每天给餐桌留一小份温和发酵食品：一杯无糖酸奶或开菲尔拌蓝莓燕麦，一碗温热不过沸的味噌豆腐海带汤，或一小碟低盐自然泡菜、纳豆。同时做清醒的“减法”——不必彻底戒断，但要压低三类权威指南敲黑板的肠道减分项的频率：**高度超加工零食**（少纤维、高糖油、多合成添加剂）；**加工肉类**（培根、火腿肠、香肠、腊肉，属明确增加结直肠癌风险的 1 类致癌物）与**过量红肉**（每周熟重建议不超过 350–500 克，少焦黑烧烤）；以及**酒精**（代谢物乙醛损伤肠黏膜与 DNA，防癌角度越少越好）。"
+        },
+        {
+          "type": "h3",
+          "text": "餐盘之外，藏着四个完全免费的“养肠开关”"
+        },
+        {
+          "type": "figure",
+          "visualId": "illus_17",
+          "caption": "图 17 · 餐盘之外的四大免费养肠开关：规律有氧运动、尊重昼夜节律的好睡眠、谨慎遵医嘱使用抗生素，以及放下手机细嚼慢咽的松弛时刻。"
+        },
+        {
+          "type": "p",
+          "text": "**开关一：让双腿动起来。** 2018 年人体干预研究证实，即使饮食完全不变，6 周规律耐力训练就能独立提升瘦体型成年人的产丁酸菌与丁酸水平；但停练 6 周回归久坐后，变化又悄悄回落。每天快走或骑车 30 分钟，既护心肺，又促蠕动，贵在持续。"
+        },
+        {
+          "type": "p",
+          "text": "**开关二：别让菌群陪你“倒时差”。** 38 万亿细菌也有昼夜生物钟：白天忙消化，深夜进入黏液修复与清理巡检。频繁熬夜配凌晨烧烤夜宵，等于半夜硬拉维修队加班。尽量规律作息、晚餐安排在睡前两三小时，就是给肠胃最体贴的夜休假。"
+        },
+        {
+          "type": "p",
+          "text": "**开关三：把抗生素当“消防车”，别当“常规清洁工”。** 明确细菌感染时务必遵医嘱足疗程使用；但普通病毒性感冒千万别自行吞“消炎药”——病毒不怕它，你的微观雨林却会遭一轮无差别地毯式轰炸。"
+        },
+        {
+          "type": "p",
+          "text": "**开关四：慢一点吃，松一点活——同时认清医学“红旗信号”。** 吃饭刷手机狼吞虎咽容易吞气腹胀，长期紧绷也会顺着迷走神经把肠子拧成结。留出十几分钟专心细嚼慢咽、饭后缓步散步，迷走神经就会替你向肠道报一声“警报解除”。"
+        },
+        {
+          "type": "alert",
+          "title": "重要医疗提示：什么时候该立刻看医生，而不是自己“食疗”？",
+          "text": "饮食和生活方式调整是极佳的预防与养护，绝不能替代正规就医。若出现以下任何“红旗信号”，请及时挂消化内科：① 便血（鲜红或柏油样黑便）；② 不明原因的持续消瘦或贫血乏力；③ 原先规律的排便习惯突然改变超过数周；④ 反复剧烈腹痛或夜间痛醒；⑤ 有结直肠癌或炎症性肠病家族史。普通风险成年人建议自 45 岁起按指南重视结直肠癌筛查（如粪便 FIT 或结肠镜）——早切除一枚息肉，比吃一万斤燕麦都管用。"
+        }
+      ],
+      "evidence": {
+        "title": "第五章 · 科学深潜与研究档案",
+        "summary": "查看中国居民膳食指南（2022）、美国肠道计划 30 种植物研究、WCRF 防癌共识与 2018 运动重塑丁酸菌人体试验详情。",
+        "items": [
+          {
+            "tier": "consensus",
+            "tierLabel": "膳食指南共识",
+            "topic": "《中国居民膳食指南（2022）》与 WHO（2023）纤维与食物定量建议",
+            "detail": "我国成年人膳食纤维适宜摄入量（AI）为 25–30 g/天（现实调查均值仅约 10 g/天，超 97% 未达标）。2022 版指南明确推荐每日全谷物与杂豆 50–150 g、薯类 50–100 g、新鲜蔬菜 ≥300 g（深色占一半）、新鲜水果 200–350 g，且明确强调果汁不能代替鲜果。WHO（2023）强推荐成人每日至少摄入 25 g 天然膳食纤维。"
+          },
+          {
+            "tier": "correlation",
+            "tierLabel": "大型人群相关性",
+            "topic": "“每周 30 种植物”与肠道菌群多样性显著正相关",
+            "detail": "McDonald D, Knight R 等（2018, mSystems，American Gut Project）分析了逾 10,000 名公民科学家的粪便测序与饮食问卷，发现每周摄入 ≥30 种植物性食物者比 ≤10 种者拥有显著更高的肠道菌群多样性、更多的产短链脂肪酸菌（如 Faecalibacterium prausnitzii）及更少的耐药基因，且植物种类数的影响超过单纯“素食/杂食”标签。注：属观察性队列关联，非严格随机干预阈值。"
+          },
+          {
+            "tier": "consensus",
+            "tierLabel": "肿瘤防控共识",
+            "topic": "世界癌症研究基金会（WCRF/AICR）结直肠癌饮食证据评级",
+            "detail": "WCRF 持续更新项目评定：全谷物与富含膳食纤维的食物降低结直肠癌风险具“确凿证据（Convincing）”；加工肉类、过量红肉与饮酒增加结直肠癌风险亦具“确凿/强证据（Convincing/Probable）”。建议限制红肉熟重 ≤350–500 g/周，尽量少吃或不吃加工肉类并限制饮酒。"
+          },
+          {
+            "tier": "rct",
+            "tierLabel": "人体干预试验",
+            "topic": "持续耐力运动可独立提升肠道产丁酸菌，但停练后会回落",
+            "detail": "Allen JM 等（2018, Medicine & Science in Sports & Exercise）对久坐成人实施 6 周监督耐力运动训练及随后 6 周停止运动洗脱期（期间控制饮食稳定），证实运动可独立提高瘦体型参与者粪便中丁酸浓度与产丁酸菌群丰度，而恢复久坐后变化基本回落至基线。"
+          }
+        ]
+      }
+    }
+  ],
+  "epilogue": {
+    "id": "epilogue",
+    "label": "尾声",
+    "title": "又一个周一的早上八点半",
+    "subtitle": "你和三十八万亿古老伙伴的漫长约定",
+    "heroVisual": "svg_epilogue_garden",
+    "heroCaption": "图 18 · 一个月后的周一清晨：没有焦虑买单的夸张胶囊，只有温和丰富的日常滋养，和身体深处那座悄然复苏、安宁繁茂的绿色生态花园。",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "一个月后的又一个周一，早上八点二十五分，阳光斜斜洒在同一个地铁站口。"
+      },
+      {
+        "type": "p",
+        "text": "你依然穿着米色风衣，脚步却轻快许多。帆布包里不再躺着那瓶 299 元的焦虑胶囊，取而代之的是一颗午间加餐的脆苹果和小把原味核桃。出门前你花五分钟煮了一碗纯燕麦，拌进两勺无糖酸奶、蓝莓与黑芝麻；偶尔起晚了，你也会笑着买个杂粮煎饼，顺口交代“多加生菜、少油、葱花香菜全留着”，再配一杯温热无糖豆浆。至于提神的冰美式？照喝不误，只是不再拿它空腹当急刹车。"
+      },
+      {
+        "type": "p",
+        "text": "刷卡进站，小腹安安静静、妥妥帖帖，不再发出怨念的“咕噜”，连出门前那次畅快如布里斯托 4 型教科书般的晨间报到，都替这一周开了个好头。这一个月里你没当苦行僧——照样跟朋友吃了火锅，也馋嘴咬过炸鸡；只是你心里有了底：偶尔放纵掀不翻整座生态，真正塑形的，是那些温柔坚持的平常日子。"
+      },
+      {
+        "type": "pullquote",
+        "text": "养好肠道，从不靠某粒魔法胶囊一夜改命，而是像照料一座长在你体内的热带花园——每天多撒一把不同的种子，多浇一点清水，少泼一点刺激的化学剂，然后把时间交给你和那三十八万亿沉默而忠诚的古老伙伴。"
+      },
+      {
+        "type": "p",
+        "text": "合上这本小书前，欢迎继续往下走进书末的「肠道健康互动实验室」：在动态沙盒里亲眼看看餐盘如何改写结肠城墙保卫战，用膳食纤维估算器算一算今天离 25–30 克目标还差哪一盘菜，再挑战 10 道最容易踩坑的肠道误区问答。祝你体内的那座花园，从下一顿饭起越养越茂盛。"
+      }
+    ]
+  },
+  "bibliography": [
+    {
+      "id": "ref1",
+      "citation": "Marco ML, Cunningham M, Bischoff SC, et al. The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on the definition and scope of gut health. Nature Reviews Gastroenterology & Hepatology. 2026;23(5):432–448."
+    },
+    {
+      "id": "ref2",
+      "citation": "Porcari S, Mullish BH, Asnicar F, et al. International consensus statement on microbiome testing in clinical practice. The Lancet Gastroenterology & Hepatology. 2025;10(2):154–167."
+    },
+    {
+      "id": "ref3",
+      "citation": "Johnson-Martínez JP, Diener C, Levine AE, Wilmanski T, Suskind DL, Ralevski A, Hadlock J, Magis AT, Hood L, Rappaport N, Gibbons SM. Aberrant bowel movement frequencies coincide with increased microbe-derived blood metabolites associated with reduced organ function. Cell Reports Medicine. 2024;5(7):101646."
+    },
+    {
+      "id": "ref4",
+      "citation": "World Health Organization (WHO). Carbohydrate intake for adults and children: WHO guideline. Geneva: World Health Organization; 2023."
+    },
+    {
+      "id": "ref5",
+      "citation": "中国营养学会. 《中国居民膳食指南（2022）》. 北京: 人民卫生出版社; 2022."
+    },
+    {
+      "id": "ref6",
+      "citation": "Reynolds A, Mann J, Cummings J, Winter N, Mete E, Te Morenga L. Carbohydrate quality and human health: a series of systematic reviews and meta-analyses. The Lancet. 2019;393(10170):434–445."
+    },
+    {
+      "id": "ref7",
+      "citation": "World Cancer Research Fund / American Institute for Cancer Research (WCRF/AICR). Diet, Nutrition, Physical Activity and Colorectal Cancer (Continuous Update Project Expert Report). 2018 (updated continuously)."
+    },
+    {
+      "id": "ref8",
+      "citation": "Sender R, Fuchs S, Milo R. Revised estimates for the number of human and bacteria cells in the body. PLOS Biology. 2016;14(8):e1002533."
+    },
+    {
+      "id": "ref9",
+      "citation": "Helander HF, Fändriks L. Surface area of the digestive tract – revisited. Scandinavian Journal of Gastroenterology. 2014;49(6):681–689."
+    },
+    {
+      "id": "ref10",
+      "citation": "David LA, Maurice CF, Carmody RN, et al. Diet rapidly and reproducibly alters the human gut microbiome. Nature. 2014;505(7484):559–563."
+    },
+    {
+      "id": "ref11",
+      "citation": "Desai MS, Seekatz AM, Koropatkin NM, et al. A dietary fiber-deprived gut microbiota degrades the colonic mucus barrier and enhances pathogen susceptibility. Cell. 2016;167(5):1339–1353."
+    },
+    {
+      "id": "ref12",
+      "citation": "Chassaing B, Compher C, Bonhomme B, et al. Randomized controlled-feeding study of dietary emulsifier carboxymethylcellulose reveals detrimental impacts on the gut microbiota and metabolome. Gastroenterology. 2022;162(3):743–756."
+    },
+    {
+      "id": "ref13",
+      "citation": "Camilleri M. Leaky gut: mechanisms, measurement and clinical implications in humans. Gut. 2019;68(8):1516–1526; & Human intestinal barrier: effects of stressors, diet, prebiotics, and probiotics. Clin Transl Gastroenterol / Gastroenterology. 2021."
+    },
+    {
+      "id": "ref14",
+      "citation": "Wastyk HC, Fragiadakis GK, Perelman D, Dahan D, Merrill BD, Yu FB, Topf M, Gonzalez CG, Van Treuren W, Han S, Robinson JL, Elias JE, Sonnenburg ED, Gardner CD, Sonnenburg JL. Gut-microbiota-targeted diets modulate human immune status. Cell. 2021;184(16):4137–4153."
+    },
+    {
+      "id": "ref15",
+      "citation": "Marco ML, Sanders ME, Gänzle M, et al. The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on fermented foods. Nature Reviews Gastroenterology & Hepatology. 2021;18(3):196–208."
+    },
+    {
+      "id": "ref16",
+      "citation": "Su GL, Ko CW, Bercik P, et al. AGA Clinical Practice Guidelines on the Role of Probiotics in the Management of Gastrointestinal Disorders. Gastroenterology. 2020;159(2):697–705."
+    },
+    {
+      "id": "ref17",
+      "citation": "Guarner F, Sanders ME, Szajewska H, et al. World Gastroenterology Organisation Global Guidelines: Probiotics and Prebiotics (2023/2024 Update). Journal of Clinical Gastroenterology. 2024;58(6):533–553."
+    },
+    {
+      "id": "ref18",
+      "citation": "Zmora N, Zilberman-Schapira G, Suez J, et al. Personalized gut mucosal colonization resistance to empiric probiotics is associated with unique host and microbiome features. Cell. 2018;174(6):1388–1405; & Suez J, Zmora N, Zilberman-Schapira G, et al. Post-antibiotic gut mucosal microbiome reconstitution is impaired by probiotics and improved by autologous FMT. Cell. 2018;174(6):1406–1423."
+    },
+    {
+      "id": "ref19",
+      "citation": "McDonald D, Hyde E, Debelius JW, et al. American Gut: an open platform for citizen science microbiome research. mSystems. 2018;3(3):e00031-18."
+    },
+    {
+      "id": "ref20",
+      "citation": "Allen JM, Mailing LJ, Niemiro GM, et al. Exercise alters gut microbiota composition and function in lean and obese humans. Medicine & Science in Sports & Exercise. 2018;50(4):747–757."
+    }
+  ],
+  "interactive": {
+    "foods": [
+      {"id": "oats", "name": "纯燕麦片", "unit": "1碗 (干重50g)", "fiber": 5.2, "category": "grains", "plant": true, "type": "可溶性偏多", "fermented": false},
+      {"id": "mixed_rice", "name": "杂粮糙米饭", "unit": "1小碗 (熟150g)", "fiber": 3.4, "category": "grains", "plant": true, "type": "双纤维均衡", "fermented": false},
+      {"id": "white_rice", "name": "精白米饭", "unit": "1小碗 (熟150g)", "fiber": 0.5, "category": "grains", "plant": false, "type": "极低纤维", "fermented": false},
+      {"id": "sweet_potato", "name": "蒸红薯/紫薯", "unit": "1个中等 (150g)", "fiber": 4.5, "category": "grains", "plant": true, "type": "双纤维均衡", "fermented": false},
+      {"id": "whole_wheat_bun", "name": "真全麦馒头/吐司", "unit": "1个/2片 (80g)", "fiber": 4.8, "category": "grains", "plant": true, "type": "不可溶性偏多", "fermented": false},
+      {"id": "white_toast", "name": "白吐司/油条煎饼皮", "unit": "2片/1份", "fiber": 1.1, "category": "grains", "plant": false, "type": "精制谷物", "fermented": false},
+      {"id": "corn", "name": "煮鲜玉米", "unit": "1根 (可食150g)", "fiber": 4.3, "category": "grains", "plant": true, "type": "不可溶性偏多", "fermented": false},
+      {"id": "chickpeas", "name": "鹰嘴豆/红豆/绿豆", "unit": "半碗熟豆 (80g)", "fiber": 6.1, "category": "grains", "plant": true, "type": "可溶性+益生元", "fermented": false},
+      {"id": "buckwheat", "name": "荞麦面", "unit": "1碗 (干重70g)", "fiber": 4.0, "category": "grains", "plant": true, "type": "双纤维均衡", "fermented": false},
+
+      {"id": "broccoli", "name": "西兰花", "unit": "1盘 (150g)", "fiber": 3.9, "category": "veggies", "plant": true, "type": "不可溶性偏多", "fermented": false},
+      {"id": "spinach", "name": "菠菜/深绿叶菜", "unit": "1盘 (150g)", "fiber": 3.3, "category": "veggies", "plant": true, "type": "双纤维均衡", "fermented": false},
+      {"id": "wood_ear", "name": "泡发黑木耳", "unit": "1小碟 (干重10g)", "fiber": 3.0, "category": "veggies", "plant": true, "type": "可溶性丰富", "fermented": false},
+      {"id": "shiitake", "name": "香菇/金针菇", "unit": "1份 (100g)", "fiber": 3.3, "category": "veggies", "plant": true, "type": "可溶性+多糖", "fermented": false},
+      {"id": "edamame", "name": "水煮毛豆", "unit": "1小碗豆粒 (80g)", "fiber": 4.2, "category": "veggies", "plant": true, "type": "双纤维均衡", "fermented": false},
+      {"id": "okra", "name": "秋葵", "unit": "1份 (100g)", "fiber": 3.2, "category": "veggies", "plant": true, "type": "可溶性丰富", "fermented": false},
+      {"id": "celery", "name": "西芹/芹菜", "unit": "1份 (120g)", "fiber": 1.9, "category": "veggies", "plant": true, "type": "不可溶性偏多", "fermented": false},
+      {"id": "carrot", "name": "胡萝卜", "unit": "1根中等 (100g)", "fiber": 2.8, "category": "veggies", "plant": true, "type": "可溶性偏多", "fermented": false},
+      {"id": "garlic_onion", "name": "葱姜蒜/洋葱", "unit": "菜肴配料 (30g)", "fiber": 0.8, "category": "veggies", "plant": true, "type": "富含益生元果聚糖", "fermented": false},
+      {"id": "tomato", "name": "番茄/彩椒", "unit": "1个 (150g)", "fiber": 2.0, "category": "veggies", "plant": true, "type": "双纤维均衡", "fermented": false},
+
+      {"id": "apple", "name": "带皮苹果", "unit": "1个中等 (180g)", "fiber": 4.3, "category": "fruits", "plant": true, "type": "可溶性果胶丰富", "fermented": false},
+      {"id": "pear", "name": "带皮梨", "unit": "1个中等 (180g)", "fiber": 5.5, "category": "fruits", "plant": true, "type": "双纤维均衡", "fermented": false},
+      {"id": "dragonfruit", "name": "火龙果", "unit": "半个 (180g)", "fiber": 3.8, "category": "fruits", "plant": true, "type": "籽粒+果胶", "fermented": false},
+      {"id": "kiwi", "name": "猕猴桃", "unit": "2个 (150g)", "fiber": 4.5, "category": "fruits", "plant": true, "type": "温和低FODMAP", "fermented": false},
+      {"id": "blueberry", "name": "蓝莓/草莓/覆盆子", "unit": "1小盒 (100g)", "fiber": 3.5, "category": "fruits", "plant": true, "type": "纤维+多酚", "fermented": false},
+      {"id": "banana", "name": "香蕉", "unit": "1根 (120g)", "fiber": 3.1, "category": "fruits", "plant": true, "type": "含抗性淀粉", "fermented": false},
+      {"id": "orange", "name": "鲜橙/柚子", "unit": "1个 (150g)", "fiber": 3.4, "category": "fruits", "plant": true, "type": "可溶性果胶", "fermented": false},
+      {"id": "avocado", "name": "牛油果", "unit": "半个 (75g)", "fiber": 5.0, "category": "fruits", "plant": true, "type": "双纤维丰富", "fermented": false},
+
+      {"id": "chia", "name": "奇亚籽/亚麻籽", "unit": "1汤匙 (15g)", "fiber": 5.1, "category": "nuts", "plant": true, "type": "超级凝胶纤维", "fermented": false},
+      {"id": "nuts", "name": "原味核桃/杏仁", "unit": "1小把 (25g)", "fiber": 2.6, "category": "nuts", "plant": true, "type": "纤维+好脂肪", "fermented": false},
+      {"id": "black_sesame", "name": "黑芝麻", "unit": "1汤匙 (10g)", "fiber": 1.4, "category": "nuts", "plant": true, "type": "不可溶性偏多", "fermented": false},
+      {"id": "tofu", "name": "北豆腐/卤豆干", "unit": "1份 (100g)", "fiber": 1.5, "category": "nuts", "plant": true, "type": "优质植物蛋白", "fermented": false},
+      {"id": "soymilk", "name": "不滤渣无糖豆浆", "unit": "1杯 (250ml)", "fiber": 2.2, "category": "nuts", "plant": true, "type": "大豆低聚糖", "fermented": false},
+
+      {"id": "yogurt", "name": "无糖原味酸奶/开菲尔", "unit": "1小碗 (150g)", "fiber": 0.0, "category": "fermented", "plant": false, "type": "发酵活菌加分", "fermented": true},
+      {"id": "kimchi", "name": "低盐自然发酵泡菜/酸菜", "unit": "1小碟 (50g)", "fiber": 1.2, "category": "fermented", "plant": true, "type": "植物+发酵活菌", "fermented": true},
+      {"id": "natto", "name": "纳豆/味噌汤", "unit": "1小盒/1碗", "fiber": 2.5, "category": "fermented", "plant": true, "type": "大豆+发酵活性", "fermented": true},
+      {"id": "coffee_cocoa", "name": "纯黑咖啡/85%黑巧", "unit": "1杯 / 2小块", "fiber": 1.2, "category": "fermented", "plant": true, "type": "富含多酚益生元", "fermented": false}
+    ],
+    "presets": [
+      {
+        "id": "office",
+        "name": "典型外卖上班族",
+        "desc": "白吐司煎饼 + 两顿白米饭盖浇饭 + 少量配菜",
+        "items": {"white_toast": 1, "white_rice": 2, "celery": 1, "coffee_cocoa": 1}
+      },
+      {
+        "id": "upgrade",
+        "name": "轻改良工作日",
+        "desc": "燕麦酸奶早饭 + 一顿杂粮饭 + 西兰花木耳 + 苹果",
+        "items": {"oats": 1, "yogurt": 1, "mixed_rice": 1, "white_rice": 1, "broccoli": 1, "wood_ear": 1, "garlic_onion": 1, "apple": 1, "nuts": 1}
+      },
+      {
+        "id": "rainbow",
+        "name": "高纤彩虹养肠日",
+        "desc": "燕麦无糖酸奶蓝莓 + 杂粮饭 + 西兰花木耳 + 带皮苹果泡菜",
+        "items": {"oats": 1, "yogurt": 1, "blueberry": 1, "mixed_rice": 1, "chickpeas": 1, "broccoli": 1, "wood_ear": 1, "garlic_onion": 1, "apple": 1, "kimchi": 1, "nuts": 1}
+      }
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "statement": "“如果不能每天准时排便一次，就算便秘，体内一定会积满毒素。”",
+        "isTrue": false,
+        "badge": "科学共识",
+        "answerTitle": "误区！正常排便频率有合理区间",
+        "explanation": "医学上对正常排便频率的经典标准是“每天 3 次到每周 3 次”，核心看是否规律、排便费不费力、大便是否干硬（布里斯托 3–4 型最佳）。2024 年研究确实发现每天 1–2 次最理想，但只要没有干硬费力或不适，两天一次并不是“中毒”，更不必为此滥用通便茶和泻药。"
+      },
+      {
+        "id": "q2",
+        "statement": "“人体内的细菌数量比人体自身细胞多 10 倍，加起来足足有 2 公斤重。”",
+        "isTrue": false,
+        "badge": "科学纠偏",
+        "answerTitle": "过时的老传说了！真实比例约 1:1，总重仅约 200 克",
+        "explanation": "2016 年发表在《PLOS Biology》的精确核算推翻了 1972 年的粗略估算：一个 70 公斤参考成人大约有 30 万亿人体细胞和 38 万亿细菌，比例接近 1:1；由于细菌体积小得多，全部肠道细菌总重仅约 200 克（一颗中等芒果的重量），但它们的基因总数却远超人类自身。"
+      },
+      {
+        "id": "q3",
+        "statement": "“人体 90% 以上的血清素在肠道合成，所以它们能直接进入大脑让人感到快乐。”",
+        "isTrue": false,
+        "badge": "生理共识",
+        "answerTitle": "半真半假！肠道血清素过不了血脑屏障",
+        "explanation": "前半句是真的（90%–95% 的血清素确实在肠道合成），但外周血清素无法穿过血脑屏障进入大脑。肠道里的血清素主要负责调控肠蠕动和痛觉信号；肠—脑之间是通过迷走神经、免疫信号、短链脂肪酸和色氨酸代谢间接对话的。"
+      },
+      {
+        "id": "q4",
+        "statement": "“每次生病吃完抗生素，都应该立刻买市售广谱多联益生菌来加速恢复原生菌群。”",
+        "isTrue": false,
+        "badge": "人体试验 / 指南",
+        "answerTitle": "不一定帮忙，反而可能拖慢自然恢复！",
+        "explanation": "2018 年《Cell》的人体黏膜活检研究发现，在广谱抗生素后盲目服用市售 11 联益生菌，反而抢占了黏膜空位、显著延缓了原生菌群的自主重建。抗生素使用期间是否需要特定益生菌（例如预防特定人群抗生素相关性腹泻），应遵医嘱认准有临床证据的特定菌株，而非盲目跟风。"
+      },
+      {
+        "id": "q5",
+        "statement": "“鲜榨果蔬汁喝起来更方便，可以完美代替完整蔬果补充膳食纤维。”",
+        "isTrue": false,
+        "badge": "膳食指南共识",
+        "answerTitle": "大错特错！榨汁会把最宝贵的膳食纤维滤掉大半",
+        "explanation": "《中国居民膳食指南（2022）》明确指出“果汁不能代替鲜果”。榨汁去渣不仅丢掉了大部分膳食纤维，还破坏了植物细胞壁结构，让原本缓慢释放的天然糖分变成吸收飞快的游离糖，既喂不到大肠里的好菌，还容易引发血糖飙升。"
+      },
+      {
+        "id": "q6",
+        "statement": "“花几百上千元做一次商业粪便菌群基因检测，就能精准诊断肠道问题并定制专属食谱。”",
+        "isTrue": false,
+        "badge": "2025 国际共识",
+        "answerTitle": "先省下这笔钱！目前缺乏临床实用证据",
+        "explanation": "2025 年发表于《柳叶刀·胃肠病学与肝病学》的 69 位全球专家国际共识明确指出：面向普通消费者的商业粪便菌群检测尚未标准化、缺乏诊断效度，不推荐自行购买指导健康管理。同一份样本寄往不同商业机构甚至可能得到截然相反的报告。"
+      },
+      {
+        "id": "q7",
+        "statement": "“早上喝完一杯咖啡很快就想去厕所，说明咖啡刺激伤了肠胃，必须立刻戒掉。”",
+        "isTrue": false,
+        "badge": "消化生理共识",
+        "answerTitle": "多半是正常的“胃结肠反射”，而非伤肠胃",
+        "explanation": "早晨本身就是结肠推进蠕动最活跃的时段，喝下咖啡（包括无咖啡因咖啡）能通过咖啡里的活性物质与进食动作迅速触发“胃结肠反射”，唤醒结肠排空。只要没有剧烈腹痛、反酸或严重腹泻，这其实是正常的生理反应——如果空腹喝不舒服，改为饭后喝或换温热饮即可。"
+      },
+      {
+        "id": "q8",
+        "statement": "“只要包装写着‘每瓶 500 亿活菌’的常温乳酸菌饮料，就是极佳的日常养肠饮品。”",
+        "isTrue": false,
+        "badge": "营养标识常识",
+        "answerTitle": "小心隐藏的“液体糖炸弹”！",
+        "explanation": "许多风味乳酸菌饮料为了盖住酸味加入了大量白砂糖（每 100 毫升含糖量常高达 12–15 克，甚至超过可乐），而且部分常温产品经灭菌已不含活菌，或未标明经过验证的菌株。想从发酵食品获益，优先在冷藏柜选择配料表简洁的“无糖原味酸奶 / 开菲尔”。"
+      },
+      {
+        "id": "q9",
+        "statement": "“膳食纤维越吃越好，既然平时只吃 10 克，明天就应该直接猛加到 45 克一步到位。”",
+        "isTrue": false,
+        "badge": "实践安全原则",
+        "answerTitle": "切忌猛踩油门！循序渐进 + 多喝水才是正道",
+        "explanation": "一夜之间把纤维量翻三四倍，会让大肠菌群骤然大量发酵产气，引发明显腹胀、排气过多甚至肠痉挛。正确做法是用 2–3 周时间每周增加约 5 克，同时配合足量饮水；肠易激综合征（IBS）人群更应从温和的低 FODMAP 纤维逐步试探。"
+      },
+      {
+        "id": "q10",
+        "statement": "“除了吃对食物，持续的有氧运动（如快走慢跑）本身也能独立促进肠道产丁酸菌生长。”",
+        "isTrue": true,
+        "badge": "人体干预试验",
+        "answerTitle": "答对了！运动是完全免费的“养肠开关”",
+        "explanation": "2018 年人体干预试验（Allen 等）证实，在饮食不变的情况下，6 周规律耐力训练即可独立提升瘦体型成年人的肠道产丁酸菌与粪便丁酸水平——不过一旦停止运动回归久坐，这一优势又会回落。所以每周保持规律中等强度运动，肠胃和心肺都会感谢你！"
+      }
+    ]
+  }
+}
