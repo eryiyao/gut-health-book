@@ -137,7 +137,7 @@ def render_html(embed_images: bool = False, include_home_link: bool = True) -> t
         )
 
     html = f'''<!DOCTYPE html>
-<html lang="zh-CN" data-theme="paper" data-mode="stacked" data-order="en-zh" data-font="sans" data-size="md">
+<html lang="zh-CN" data-theme="paper" data-mode="stacked" data-order="en-zh" data-font="sans" data-size="18">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -218,10 +218,14 @@ def render_html(embed_images: bool = False, include_home_link: bool = True) -> t
       --shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
     }}
 
-    html[data-size="sm"] {{ --fs-zh: 15.5px; --fs-en: 15px; }}
-    html[data-size="md"] {{ --fs-zh: 17.5px; --fs-en: 16.5px; }}
-    html[data-size="lg"] {{ --fs-zh: 19.5px; --fs-en: 18px; }}
-    html[data-size="xl"] {{ --fs-zh: 21.5px; --fs-en: 19.5px; }}
+    :root {{ --fs-zh: 18px; --fs-en: 17px; }}
+    html[data-size="14"] {{ --fs-zh: 14px; --fs-en: 13.5px; }}
+    html[data-size="16"] {{ --fs-zh: 16px; --fs-en: 15px; }}
+    html[data-size="18"] {{ --fs-zh: 18px; --fs-en: 17px; }}
+    html[data-size="20"] {{ --fs-zh: 20px; --fs-en: 18.5px; }}
+    html[data-size="22"] {{ --fs-zh: 22px; --fs-en: 20.5px; }}
+    html[data-size="24"] {{ --fs-zh: 24px; --fs-en: 22px; }}
+    html[data-size="26"] {{ --fs-zh: 26px; --fs-en: 24px; }}
 
     html[data-font="sans"] {{ --font-zh: var(--font-zh-sans); }}
     html[data-font="serif"] {{ --font-zh: var(--font-zh-serif); }}
@@ -328,6 +332,22 @@ def render_html(embed_images: bool = False, include_home_link: bool = True) -> t
       color: var(--accent);
       font-weight: 600;
       box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }}
+    .ctrl-btn:disabled {{
+      opacity: 0.35;
+      cursor: not-allowed;
+      pointer-events: none;
+    }}
+    .size-readout {{
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--muted);
+      padding: 0 5px;
+      display: inline-flex;
+      align-items: center;
+      user-select: none;
+      min-width: 34px;
+      justify-content: center;
     }}
     .icon-btn {{
       appearance: none;
@@ -523,8 +543,8 @@ def render_html(embed_images: bool = False, include_home_link: bool = True) -> t
       flex-direction: column;
       gap: 8px;
     }}
-    .ep-summary p {{ margin: 0; font-size: 14.5px; line-height: 1.72; }}
-    .ep-summary .lang-en {{ font-family: var(--font-en); color: var(--ink-en); font-size: 14px; }}
+    .ep-summary p {{ margin: 0; font-size: calc(var(--fs-zh) * 0.88); line-height: 1.75; }}
+    .ep-summary .lang-en {{ font-family: var(--font-en); color: var(--ink-en); font-size: calc(var(--fs-en) * 0.88); }}
     .byline-bar {{
       display: flex;
       flex-wrap: wrap;
@@ -581,7 +601,7 @@ def render_html(embed_images: bool = False, include_home_link: bool = True) -> t
     }}
     .chapter-title-zh {{
       font-family: var(--font-zh-serif);
-      font-size: 1.42rem;
+      font-size: calc(var(--fs-zh) * 1.28);
       font-weight: 700;
       margin: 0 0 4px;
       line-height: 1.35;
@@ -589,7 +609,7 @@ def render_html(embed_images: bool = False, include_home_link: bool = True) -> t
     }}
     .chapter-title-en {{
       font-family: var(--font-en);
-      font-size: 0.98rem;
+      font-size: calc(var(--fs-en) * 0.96);
       margin: 0;
       color: var(--muted);
     }}
@@ -872,6 +892,7 @@ def render_html(embed_images: bool = False, include_home_link: bool = True) -> t
 
         <div class="seg-group" role="group" aria-label="字号">
           <button type="button" class="ctrl-btn" id="sizeDec" title="缩小字号">A-</button>
+          <span class="size-readout" id="sizeReadout" title="当前正文字号">18px</span>
           <button type="button" class="ctrl-btn" id="sizeInc" title="放大字号">A+</button>
         </div>
 
@@ -963,13 +984,22 @@ def render_html(embed_images: bool = False, include_home_link: bool = True) -> t
     (function() {{
       const root = document.documentElement;
       const STORAGE_KEY = 'lenny_simon_bilingual_prefs_v1';
-      const sizes = ['sm', 'md', 'lg', 'xl'];
+      const sizes = [14, 16, 18, 20, 22, 24, 26];
+      const legacySizeMap = {{ sm: 16, md: 18, lg: 20, xl: 22 }};
 
       function loadPrefs() {{
-        const defaults = {{ theme: 'paper', mode: 'stacked', order: 'en-zh', font: 'sans', size: 'md' }};
+        const defaults = {{ theme: 'paper', mode: 'stacked', order: 'en-zh', font: 'sans', size: 18 }};
         try {{
           const raw = window.localStorage && window.localStorage.getItem(STORAGE_KEY);
-          if (raw) return Object.assign(defaults, JSON.parse(raw));
+          if (raw) {{
+            const parsed = Object.assign(defaults, JSON.parse(raw));
+            if (typeof parsed.size === 'string' && legacySizeMap[parsed.size]) {{
+              parsed.size = legacySizeMap[parsed.size];
+            }}
+            parsed.size = Number(parsed.size);
+            if (!sizes.includes(parsed.size)) parsed.size = 18;
+            return parsed;
+          }}
         }} catch (e) {{}}
         return defaults;
       }}
@@ -979,11 +1009,17 @@ def render_html(embed_images: bool = False, include_home_link: bool = True) -> t
       }}
 
       function applyPrefs() {{
+        const sz = sizes.includes(Number(prefs.size)) ? Number(prefs.size) : 18;
+        prefs.size = sz;
+        const enSz = Math.round(sz * 0.93 * 2) / 2;
+
         root.setAttribute('data-theme', prefs.theme);
         root.setAttribute('data-mode', prefs.mode);
         root.setAttribute('data-order', prefs.order);
         root.setAttribute('data-font', prefs.font);
-        root.setAttribute('data-size', prefs.size);
+        root.setAttribute('data-size', String(sz));
+        root.style.setProperty('--fs-zh', sz + 'px');
+        root.style.setProperty('--fs-en', enSz + 'px');
 
         document.querySelectorAll('[data-set-mode]').forEach(btn => {{
           btn.classList.toggle('active', btn.dataset.setMode === prefs.mode);
@@ -998,6 +1034,14 @@ def render_html(embed_images: bool = False, include_home_link: bool = True) -> t
         const fontBtn = document.getElementById('fontBtn');
         fontBtn.textContent = prefs.font === 'sans' ? '宋体' : '黑体';
         fontBtn.classList.toggle('active', prefs.font === 'serif');
+
+        const sizeIdx = sizes.indexOf(sz);
+        const sizeReadout = document.getElementById('sizeReadout');
+        if (sizeReadout) sizeReadout.textContent = sz + 'px';
+        const decBtn = document.getElementById('sizeDec');
+        const incBtn = document.getElementById('sizeInc');
+        if (decBtn) decBtn.disabled = sizeIdx <= 0;
+        if (incBtn) incBtn.disabled = sizeIdx >= sizes.length - 1;
       }}
       applyPrefs();
 
