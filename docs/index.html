@@ -27,6 +27,8 @@
       --accent-soft: rgba(156, 43, 43, 0.08);
       --tag-green: #2B6E4F;
       --tag-green-soft: rgba(43, 110, 79, 0.1);
+      --tag-indigo: #3B4FA3;
+      --tag-indigo-soft: rgba(59, 79, 163, 0.1);
       --shadow: 0 8px 28px rgba(31, 29, 26, 0.06);
       --shadow-hover: 0 16px 40px rgba(31, 29, 26, 0.11);
     }
@@ -45,6 +47,8 @@
       --accent-soft: rgba(226, 125, 106, 0.14);
       --tag-green: #69C49B;
       --tag-green-soft: rgba(105, 196, 155, 0.14);
+      --tag-indigo: #8FA3F5;
+      --tag-indigo-soft: rgba(143, 163, 245, 0.15);
       --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
       --shadow-hover: 0 18px 44px rgba(0, 0, 0, 0.5);
     }
@@ -246,6 +250,10 @@
       background: var(--tag-green-soft);
       color: var(--tag-green);
     }
+    .tag-podcast {
+      background: var(--tag-indigo-soft);
+      color: var(--tag-indigo);
+    }
     .tag-source {
       background: var(--surface);
       color: var(--muted);
@@ -330,13 +338,33 @@
     <div class="filter-bar">
       <div class="filters" role="group" aria-label="文章分类筛选">
         <button type="button" class="filter-pill active" data-filter="all">全部收录</button>
+        <button type="button" class="filter-pill" data-filter="podcast">双语播客</button>
         <button type="button" class="filter-pill" data-filter="bilingual">中英双语译文</button>
         <button type="button" class="filter-pill" data-filter="science">图文科普小书</button>
       </div>
-      <span class="count-note" id="countNote">共 2 篇作品</span>
+      <span class="count-note" id="countNote">共 3 篇作品</span>
     </div>
 
     <main class="shelf-grid" id="shelfGrid">
+      <!-- Article 1: Lenny's Podcast x Simon Willison -->
+      <a class="article-card" href="lenny-simon-willison/" data-cat="podcast">
+        <div class="card-cover">
+          <img src="lenny-simon-willison/images/cover.png" alt="编码已被解决——接下来我们该做什么？Simon Willison" loading="eager" />
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <span class="tag tag-podcast">双语播客访谈</span>
+            <span class="tag tag-source">Lenny's Podcast · Simon Willison</span>
+          </div>
+          <h2 class="card-title">编码已被解决——接下来我们该做什么？</h2>
+          <p class="card-subtitle-en">Coding is solved—now what do we do? | Simon Willison</p>
+          <p class="card-desc">Simon Willison 重返 Lenny's Podcast：98% 代码已由 AI 编写之后，深度剖析「AI 狂热」、工程师的「深蓝焦虑」、AI 游戏与 3D 建模拐点、软件护城河消逝、网络安全雪崩与 2027 年预测。</p>
+          <div class="card-footer">
+            <span>74 分钟 · 22 章节 · 点击时间戳同步播原声</span>
+            <span class="read-cta">开始精读 →</span>
+          </div>
+        </div>
+      </a>
       <!-- Article 1: Aeon What was coding? -->
       <a class="article-card" href="what-was-coding/" data-cat="bilingual">
         <div class="card-cover">
