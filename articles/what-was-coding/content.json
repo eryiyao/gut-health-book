@@ -1,0 +1,295 @@
+{
+  "meta": {
+    "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+    "source": "Aeon Essays",
+    "category_en": "Computing and Artificial Intelligence",
+    "category_zh": "计算与人工智能",
+    "headline_en": "Programming existed before code. It will survive AI too",
+    "headline_zh": "编程早于代码而存在，也将在 AI 时代延续",
+    "title_en": "What was coding?",
+    "title_zh": "写代码，曾意味着什么？",
+    "subtitle_en": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming",
+    "subtitle_zh": "如今，我们的大部分软件都已由 AI 编写。有开发者黯然神伤，也有人欢欣鼓舞。但「写代码」不过是编程漫长历史中的一个季节。",
+    "author_en": "Samuel Arbesman",
+    "author_zh": "塞缪尔·阿贝斯曼（Samuel Arbesman）",
+    "author_url": "https://aeon.co/users/samuel-arbesman",
+    "author_bio_en": "Samuel Arbesman is an adjunct professor at the Weatherhead School of Management at Case Western Reserve University in Cleveland, Ohio, as well as a research fellow of the Long Now Foundation. He is the author of <a href=\"https://www.penguinrandomhouse.com/books/309825/the-half-life-of-facts-by-samuel-arbesman/\" target=\"_blank\" rel=\"noopener\"><em>The Half-Life of Facts</em></a> (2012), <a href=\"https://www.penguinrandomhouse.com/books/317781/overcomplicated-by-samuel-arbesman/\" target=\"_blank\" rel=\"noopener\"><em>Overcomplicated</em></a> (2016) and <a href=\"https://themagicofcode.com/\" target=\"_blank\" rel=\"noopener\"><em>The Magic of Code</em></a> (2025).",
+    "author_bio_zh": "塞缪尔·阿贝斯曼（Samuel Arbesman）是美国俄亥俄州克利夫兰凯斯西储大学韦瑟黑德管理学院兼职教授，同时担任长今基金会（Long Now Foundation）研究员。著有<a href=\"https://www.penguinrandomhouse.com/books/309825/the-half-life-of-facts-by-samuel-arbesman/\" target=\"_blank\" rel=\"noopener\">《事实的半衰期》</a>（2012）、<a href=\"https://www.penguinrandomhouse.com/books/317781/overcomplicated-by-samuel-arbesman/\" target=\"_blank\" rel=\"noopener\">《过度复杂》</a>（2016）与<a href=\"https://themagicofcode.com/\" target=\"_blank\" rel=\"noopener\">《代码的魔法》</a>（2025）。",
+    "editor_en": "Edited by Richard Fisher",
+    "editor_zh": "编辑：理查德·费舍尔（Richard Fisher）",
+    "date_en": "1 December 2026",
+    "date_zh": "2026 年 12 月 1 日",
+    "read_time_en": "21 min read",
+    "read_time_zh": "约 15 分钟双语阅读",
+    "hero_image": "hero.jpg",
+    "hero_alt": "Screenshot of HTML and CSS code displayed in a text editor, showing social media icons and styling rules.",
+    "hero_credit_en": "Pentao10/Getty Images",
+    "hero_credit_zh": "题图来源：Pentao10 / Getty Images"
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "I",
+      "label_zh": "引子：当十岁孩子也能用 AI 做出游戏",
+      "label_en": "Introduction"
+    },
+    {
+      "id": "sec-2",
+      "num": "II",
+      "label_zh": "编程早于代码：从电缆、开关到高级语言",
+      "label_en": "Before Code"
+    },
+    {
+      "id": "sec-3",
+      "num": "III",
+      "label_zh": "《星际迷航》的预言：对话即编程",
+      "label_en": "The Star Trek Future"
+    },
+    {
+      "id": "sec-4",
+      "num": "IV",
+      "label_zh": "匠艺派与结果派：编程的分歧、哀悼与传统",
+      "label_en": "Craft, Ethics & Tradition"
+    },
+    {
+      "id": "sec-5",
+      "num": "V",
+      "label_zh": "从「赞助人」到《传道书》：编程的未来与永恒",
+      "label_en": "What Remains Forever"
+    }
+  ],
+  "items": [
+    {
+      "type": "section_start",
+      "section_id": "sec-1"
+    },
+    {
+      "type": "paragraph",
+      "dropcap": true,
+      "en": "Several months ago, I discovered some intriguing doodles on my 10-year-old son’s schoolwork. On these papers, he had sketched an idea for a computer game. It was sort of like an arcade game with a bit of Pokémon sprinkled in. This game was strange and, if I’m being honest, only sort of game-like, but he was excited about it. Through chatting with him, we came up with a clear description and dumped it into an AI tool. Out popped something playable. So playable in fact that my son would request to play <em>his</em> game regularly when he got home from school.",
+      "zh": "几个月前，我在十岁儿子的作业本上发现了一些有趣的涂鸦。他在纸上画出了一个电脑游戏的构想——有点像街机游戏，又揉进了一点《宝可梦》的元素。这个游戏颇为古怪，老实说，也只是勉强算个游戏，但他兴奋极了。我跟他聊了聊，整理出一段清晰的描述，丢进了一个 AI 工具里。转眼间，一个真的能玩的游戏就蹦了出来——而且好玩到，儿子放学回家后总要嚷着玩<strong>他自己的</strong>游戏。"
+    },
+    {
+      "type": "paragraph",
+      "en": "My son is far from the only one turning to AI to build their ideas. Many professional software developers are now barely even writing anything we might have considered computer code anymore. Instead, they are instructing their coding agents: AI entities capable of autonomously writing software, debugging and adding features. Such agents go far beyond chatbots; they are more like team-members, capable of working on complex, multi-stage tasks with minimal supervision. A <a href=\"https://survey.stackoverflow.co/2026/ai\" target=\"_blank\" rel=\"noopener\">survey</a> of more than 30,000 technologists published in October 2026 found that about two-thirds use AI coding assistants at work.",
+      "zh": "借助 AI 将想法变为现实的，绝不止我儿子一个。如今，许多专业软件开发者几乎已经不再手写过去我们所认知的那种「计算机代码」了。取而代之的，是向他们的编程智能体（coding agents）下达指令——这些 AI 实体能够自主编写软件、排查漏洞、添加新功能。这类智能体早已超越了聊天机器人的范畴，更像是团队成员，只需极少的人工干预，便能独立推进复杂的多阶段任务。2026 年 10 月发布的一项覆盖逾三万名技术从业者的<a href=\"https://survey.stackoverflow.co/2026/ai\" target=\"_blank\" rel=\"noopener\">调查</a>显示，大约三分之二的人已在工作中使用 AI 编程助手。"
+    },
+    {
+      "type": "paragraph",
+      "en": "It is a wild time. But it is also wildly destabilising.",
+      "zh": "这是一个令人目眩神迷的时代，却也是一个剧烈动荡、让人根基动摇的时代。"
+    },
+    {
+      "type": "paragraph",
+      "en": "When my <a href=\"https://themagicofcode.com/\" target=\"_blank\" rel=\"noopener\">book</a> <em>The Magic of Code</em> (2025) came out – focusing on the fundamental technical aspects of computation as well as its wonder and humanity – these advances were still relatively early in their impact. Yet since then, it feels like AI has irrevocably altered how humans build software and instruct machines.",
+      "zh": "2025 年，当我出版<a href=\"https://themagicofcode.com/\" target=\"_blank\" rel=\"noopener\">《代码的魔法》</a>（<em>The Magic of Code</em>）——一本探讨计算底层技术原理，以及其中奇趣与人文意蕴的书——时，这些进展带来的冲击还只是初露端倪。然而自那以后，AI 似乎已经无可逆转地改写了人类构建软件、向机器发号施令的方式。"
+    },
+    {
+      "type": "paragraph",
+      "en": "Does anyone still need to program a computer as we might have once imagined it? Expertise in languages like Python or JavaScript could become irrelevant, and having deep knowledge of certain programming frameworks now seems like the equivalent of knowing the arcane details of the 19th-century Linotype machine.",
+      "zh": "还有人需要像我们曾经想象的那样去给电脑编程吗？精通 Python 或 JavaScript 这类语言或许很快就会变得无关紧要；对某些编程框架了如指掌，如今听起来也仿佛就像熟稔 19 世纪莱诺排字机（Linotype）的冷门构造一样过时。"
+    },
+    {
+      "type": "paragraph",
+      "en": "In the face of this changing world, there have been a variety of emotional responses to the shifting nature of generating code, from excitement to despair and worry (sometimes in the same person). But, in truth, the act of programming has never been static. While the specific activities that make up this work have changed, programming is far more than just lines of text in the particular syntax of a specific language you might have learned. It is ultimately the process of taking ideas and transmitting these from your mind into the computer, and ensuring that there is as small a gap as possible between what you want the machine to do, and what it actually does. So, if we want to imagine where programming goes from here, it helps to know where it has already been.",
+      "zh": "面对这个剧变的世界，人们对「生成代码」方式之变迁产生了五味杂陈的情绪——从兴奋不已到绝望焦虑，有时甚至交织在同一个人身上。但事实上，「编程」这件事从来都不是一成不变的。尽管构成这项工作的具体操作一直在演变，编程远不止是用你学过的某种特定语言和语法敲出一行行文本。归根结底，它是将脑海中的构想传递给计算机的过程，并竭力缩小「你希望机器做什么」与「机器实际做什么」之间的落差。因此，要想想象编程将走向何方，不妨先回望它曾走过怎样的路。"
+    },
+    {
+      "type": "figure",
+      "image": "eniac.jpg",
+      "alt": "Black and white photo of two women operating a large, early computer with numerous cables and control panels.",
+      "caption_en": "Betty Jean Jennings (left) and Frances Bilas operating ENIAC’s main control panel. Photo by a US Army photographer",
+      "caption_zh": "贝蒂·简·詹宁斯（左）与弗朗西斯·比拉斯正在操作 ENIAC 的主控制面板。摄影：美国陆军摄影师"
+    },
+    {
+      "type": "section_start",
+      "section_id": "sec-2"
+    },
+    {
+      "type": "paragraph",
+      "dropcap": true,
+      "en": "In the nearly century-long history of modern computation, programming predates what we might think of as coding. Early efforts to instruct machines <a href=\"https://engineering.mit.edu/ask-an-engineer/how-did-people-in-the-olden-days-create-software-without-any-programming-software\" target=\"_blank\" rel=\"noopener\">involved</a> profoundly physical activities such as flipping switches or plugging in cables. One of the first modern digital computers, the ENIAC – built in the 1940s – involved rewiring the entire device for each task. Each program consisted not of text on a screen but in part was the physical configuration of wires and cables. Later, there were periods of programming that involved feeding machines with punched cards or paper tape with a precise series of holes, and thinking in binary numbers. (Heaven help you if you dropped your cards.) Even the era of personal computers could be tangible. The Altair 8800, launched in 1974, was one of the first personal computers, but if you didn’t have any add-ons for it – even a basic keyboard or a screen – you had to be content programming it by entering commands through switches on its front.",
+      "zh": "在现代计算近百年的历史中，「编程」的出现远早于我们今天所说的「写代码」。早期向机器下达指令的方式<a href=\"https://engineering.mit.edu/ask-an-engineer/how-did-people-in-the-olden-days-create-software-without-any-programming-software\" target=\"_blank\" rel=\"noopener\">充满了实体触感</a>，比如拨动开关、插拔电缆。诞生于 1940 年代的早期现代数字计算机之一 ENIAC，每执行一项新任务都需要为整台机器重新布线——那时的每一段程序，都不是屏幕上的文字，而很大程度上是导线与电缆在物理空间里的排布方式。后来，编程又进入了打孔卡片和穿孔纸带的时代：人们在纸上打出一连串精准的小孔，用二进制数字思考，再将卡片送入机器。（要是手滑把一摞卡片撒了一地，那可就只能祈求老天保佑了。）即便是个人电脑时代，编程也曾如此具象可触。1974 年问世的 Altair 8800 是最早的个人电脑之一，但如果你没有为它添置任何外设——哪怕是最基本的键盘或屏幕——就只能老老实实通过机身正面的一排拨动开关来逐条输入指令。"
+    },
+    {
+      "type": "figure",
+      "image": "altair.jpg",
+      "alt": "Altair 8800 computer kit advertisement with text, product images and prices, showcasing components and ordering instructions; magazine scan.",
+      "caption_en": "A 1975 advertisement for building your own Altair 8800 computer. Courtesy <a href=\"https://commons.wikimedia.org/wiki/File:Altair_Computer_Ad_May_1975.jpg\" target=\"_blank\" rel=\"noopener\">Wikipedia</a>",
+      "caption_zh": "1975 年一则「亲手组装你的 Altair 8800 电脑」杂志广告。图源：<a href=\"https://commons.wikimedia.org/wiki/File:Altair_Computer_Ad_May_1975.jpg\" target=\"_blank\" rel=\"noopener\">维基百科</a>"
+    },
+    {
+      "type": "paragraph",
+      "en": "By the time I was programming, much of these physical features were not part of this experience. Programming for me involved writing text using a keyboard: editing text files on a screen written in sophisticated programming languages, such as Python. These languages are considered ‘higher-level’ than lower-level assembly code, which is one step above the raw ones and zeros instructing computer chips. At the risk of simplifying, higher-level languages are human-readable and can be converted into assembly code, but allow the programmer to ignore details of the machine they are working with. Higher-level code can also be compiled – converted into these machine instructions – for different computers. Nevertheless, these languages are still quite precise, blending logical operators and specific keywords with rules and recipes that a programmer develops. They are also extremely unforgiving: a wrong character or a missing symbol can render a program unreadable or deeply incorrect.",
+      "zh": "等轮到我开始编程时，这些实体操作大多早已退出历史舞台。对我而言，编程就是用键盘敲击文字：在屏幕上用 Python 这样成熟的高级编程语言编辑文本文件。这类语言之所以被称为「高级语言」，是相对于底层的汇编代码而言——汇编只比直接驱动芯片的原始 0 和 1 高出那么一层。姑且简化地说，高级语言是人类可读的，能够被转换成汇编代码，从而让程序员不必操心底层硬件的繁琐细节；高级代码还可以被「编译」（转换为机器指令），运行在不同的计算机上。即便如此，这些语言依然要求极高的精确度，将逻辑运算符、特定关键字与程序员编写的规则和步骤严密结合。它们也极其不容出错：敲错一个字符、漏掉一个符号，就可能让整段程序彻底无法读取，或者错得离谱。"
+    },
+    {
+      "type": "pullquote",
+      "en": "I have moved on. And future generations will move on as well",
+      "zh": "我已然告别了过去。未来的世代，也同样会继续前行。"
+    },
+    {
+      "type": "paragraph",
+      "en": "Since the first of these high-level languages, there has been a procession of them, with some languages becoming obsolete as more sophisticated ones emerged – designed to better handle the computer’s memory, or to work with aspects of the web, for example. Within this efflorescence, some have been transitional, others vital, and some lasting far longer than anyone anticipated, from C and Fortran to Python and Perl.",
+      "zh": "自第一种高级语言诞生以来，各种编程语言便如长队般相继登场。随着更精巧的新语言涌现——例如更擅长管理计算机内存，或更契合万维网特性的语言——一些旧语言逐渐被淘汰。在这场百花齐放的演进中，有的只是过渡，有的举足轻重，还有的生命力远超所有人的预期——从 C 和 Fortran，到 Python 与 Perl，莫不如此。"
+    },
+    {
+      "type": "paragraph",
+      "en": "When I look back on this long history, I see many towering feats of programming, ones where I can squint and sort of understand, but also ones that I would never want to replicate. Did I ever program the way the early mages of machine code or other programming approaches did? No, and I’m a little bit afraid to even try the kinds of techniques that luminaries like Steve Wozniak or John Carmack used back in the day. Will new computer science students learn programming how I did? Also no, and that’s OK too. In fact, I’m even unwilling to return to Java and C++, the programming languages I learned early on in my education. I have moved on. And future generations will move on as well. One of the early developers of modern computer architecture, John von Neumann – sometimes described as the smartest human being to have ever lived – is said to have been confused by the need for anything more abstract than binary itself: ‘Why would you want more than machine language?’ he reportedly said in 1954. He could not anticipate the usefulness – at least for us mortals – of abstracting away details.",
+      "zh": "回望这段漫长的历史，我看到无数令人仰望的编程丰碑——有些我眯起眼睛勉强能看懂一二，却绝无意亲身效仿。我曾像早期那些精通机器码的「魔法师」一样编程吗？没有；甚至连史蒂夫·沃兹尼亚克（Steve Wozniak）或约翰·卡马克（John Carmack）当年施展的那些绝技，我光是想想都有些发怵。未来的计算机专业学生会像我当年那样学编程吗？也不会——而且这完全没什么不好。事实上，就连我自己，如今也早已不愿退回到求学早期学过的 Java 和 C++。我已然告别了过去，未来的世代也同样会继续前行。现代计算机体系结构的奠基人之一、常被称为史上最聪明人类的约翰·冯·诺依曼（John von Neumann），据说曾对任何比二进制更抽象的东西感到费解。据传他在 1954 年曾问：「除了机器语言，你们还想要什么？」他未能预见到，将底层细节层层抽象掉究竟有多大用处——至少对我们这些凡人而言是如此。"
+    },
+    {
+      "type": "paragraph",
+      "en": "AI removes the need for programmers to perform many tasks that were previously manual, but this is not the first time this has happened in computing history. In an essay on AI’s impact on coding for <em>The New York Times Magazine</em> in March 2026, the journalist Clive Thompson interviewed a longtime software developer, Rachel Gollub, who drew an analogy with methodologies that removed the need to manage the memory of the computer itself. When newer languages came onto the scene that didn’t require memory management, such as JavaScript in 1995, some older programmers were aghast and deemed this to be not ‘real coding’. But as Thompson explains: ‘Memory management is crucial in only a subset of coding tasks today, such as with devices that don’t have much computing power. The vast majority of the software industry has moved on.’",
+      "zh": "AI 省去了程序员过去必须亲力亲为的许多步骤，但这并非计算史上头一遭。2026 年 3 月，记者克莱夫·汤普森（Clive Thompson）在《纽约时报杂志》一篇探讨 AI 对编程影响的文章中，采访了资深软件开发者雷切尔·戈卢布（Rachel Gollub）。她将此比作当年免去手动内存管理的那场变革：1995 年前后，当 JavaScript 这类无需手动管理内存的新语言登上舞台时，不少老一辈程序员大惊失色，斥之为「算不上真正的编程」。但正如汤普森所写：「如今，内存管理只在一小部分开发场景中至关重要，比如算力有限的嵌入式设备。整个软件行业的绝大多数人，早已向前看、翻篇了。」"
+    },
+    {
+      "type": "paragraph",
+      "en": "So if that’s a longer view of the history of programming, where might we be headed next? I am hesitant to offer too much in the way of prediction, but some possible futures are beginning to emerge. Of course, this is sometimes easier to state than to actually internalise. I saw a hint of this in how I thought about the software world of <em>Star Trek</em>.",
+      "zh": "既然我们已经拉长焦距看清了编程的来路，那么它接下来将驶向何方？我对过度预言保持谨慎，但几种可能的未来已然初现轮廓。当然，道理说起来容易，真正从心底消化却并不简单——我从自己对《星际迷航》软件世界的看法转变中，窥见了一丝端倪。"
+    },
+    {
+      "type": "section_start",
+      "section_id": "sec-3"
+    },
+    {
+      "type": "paragraph",
+      "dropcap": true,
+      "en": "The TV series<em> Star Trek: the Next Generation </em>(1987-94), my main touchstone of the franchise, premiered when I was in kindergarten. I had a <em>Star Trek: TNG</em>-themed lunchbox as well as several action figures. If you ask (and maybe you shouldn’t?), I can go deep on the geopolitics of the galaxy and the post-scarcity society of the United Federation of Planets. Yet while my love of <em>Star Trek</em> runs deep, when watching the show, and especially after I first learned how to code, I often felt that its portrayal of computer programming seemed wrong. You just speak to the computer, telling it what you want to do, and it does it. This didn’t seem like the hard work of writing software; it was just some loosey-goosey conversation. Want to analyse some information? The ship’s computer will do that for you. Want an entertaining experience on the Holodeck of the Enterprise that mimics 1940s San Francisco? Simple as speaking that out loud.",
+      "zh": "美剧《星际迷航：下一代》（<em>Star Trek: The Next Generation</em>，1987–1994）是我爱上这个系列的起点，它首播时我还在上幼儿园。那时我有一个《下一代》主题的午餐盒，还有好几个剧中人物手办。只要你开口问（或许你最好别问？），我就能滔滔不绝地跟你聊上大半天银河系的地缘政治，以及星际联邦（United Federation of Planets）的后稀缺社会。可尽管我如此痴迷《星际迷航》，在看剧时——尤其是刚学会写代码之后——我总觉得它对计算机编程的描绘太不靠谱了。你只要张嘴跟电脑说话，告诉它你想做什么，它就乖乖照办。这哪像是苦哈哈地写软件啊？简直就是随随便便的闲聊嘛。想分析一组数据？星舰主电脑替你搞定。想在企业号的全息甲板（Holodeck）上体验一场 1940 年代的旧金山风情？动动嘴皮子说出来就行。"
+    },
+    {
+      "type": "video",
+      "youtube_id": "6CDhEwhOm44",
+      "thumb": "startrek_yt.jpg",
+      "title_en": "Voice Tech in Star Trek: TNG Supercut | Season 4",
+      "title_zh": "视频片段：《星际迷航：下一代》第四季语音交互混剪（Voice Tech in Star Trek: TNG）",
+      "author": "Nick Felker · YouTube"
+    },
+    {
+      "type": "paragraph",
+      "en": "There could be a downside to this natural language process in <em>Star Trek</em>, where a user would get something unanticipated, such as when a crew member inadvertently asks for a character in a Sherlock Holmes holodeck story who can defeat the android Data instead of Holmes, and suddenly there’s an AI hologram Moriarty capable of controlling the ship. Nevertheless, this didn’t seem like programming. It was just too easy.",
+      "zh": "当然，在《星际迷航》里，这种自然语言交互偶尔也会闹出岔子，生成出乎意料的结果——比如某位船员在福尔摩斯全息剧本里无意间要求电脑创造一个「能够击败仿生人『数据』（Data）」而非击败福尔摩斯的反派，结果转眼就冒出一个能够接管整艘星舰的 AI 全息角色莫里亚蒂（Moriarty）。但即便如此，在我眼里这依然不像编程——它实在太轻而易举了。"
+    },
+    {
+      "type": "paragraph",
+      "en": "The growth of AI coding suggests I was wrong. I didn’t realise that programming could be both working with the nitty-gritty of text and also conjuring up entire programs from conversations, even in plain English. Centuries ahead, the <em>Star Trek </em>characters may not be typing code, but they are still instructing machines to build software.",
+      "zh": "AI 编程的崛起证明我错了。我过去没有意识到，编程既可以是逐字逐句打磨精细的文本，也可以是通过纯粹的自然语言对话，凭空唤出完整的程序。几个世纪后，《星际迷航》里的船员们或许不再敲击代码，但他们依然是在向机器下达指令、构建软件。"
+    },
+    {
+      "type": "pullquote",
+      "en": "Some programmers still find value in writing code themselves, line by line",
+      "zh": "有些程序员依然在亲手逐行写代码的过程中，寻得了不可替代的价值。"
+    },
+    {
+      "type": "paragraph",
+      "en": "And yet, I still find it hard to always internalise this future, for alongside what remains unchanged, there is so much instability. I sometimes wonder if the <em>Star Trek</em> future is more of a wish than a reality when it comes to programming, for at some point in AI sophistication and power, perhaps we will just be abdicating the decision-making and the act of choosing what we really want the software to be, and eventually that might not be programming at all.",
+      "zh": "然而，我依然很难时时刻刻真正接受这样的未来。因为在一切恒常不变的底层之下，涌动着太多令人不安的变数。我有时会想，就编程而言，《星际迷航》式的未来究竟是现实，还是我们的一厢情愿？因为当 AI 变得足够强大、足够老练时，也许我们终将放弃决策权，不再亲自决定软件究竟该是什么模样——到了那一步，或许它就真的不再是编程了。"
+    },
+    {
+      "type": "paragraph",
+      "en": "As AI has spread into software creation, some programmers agree. At least for now, they find value in writing code themselves, line by line. Alongside the AI agentic future, then, this might suggest a more artisanal path, one that likely involves agreement with a sentence in the classic computer science textbook <em>Structure and Interpretation of Computer Programs</em> (first published in 1984), also known as the Wizard Book due to the very medieval image on its cover: ‘Thus, programs must be written for people to read, and only incidentally for machines to execute.’",
+      "zh": "随着 AI 深入软件创作的肌理，不少程序员也抱有类似的想法。至少在当下，他们依然在亲手逐行编写代码的过程中感受到价值。于是，在与 AI 智能体并行的未来里，另一条更具「手工匠艺」色彩的道路浮现出来。走在这条路上的人，多半会认同计算机科学经典教材《计算机程序的构造和解释》（<em>Structure and Interpretation of Computer Programs</em>，1984 年初版，因封面颇具中世纪风格的插画而被昵称为「魔法书」）中的那句名言：「因此，程序首先是写给人读的，只是顺带给机器执行。」"
+    },
+    {
+      "type": "paragraph",
+      "en": "The programmer Les Orchard recently <a href=\"https://blog.lmorchard.com/2026/03/11/grief-and-the-ai-split/\" target=\"_blank\" rel=\"noopener\">described</a> this divide as one between the ‘craft-lovers’ and the ‘make-it-go people’:",
+      "zh": "程序员莱斯·奥查德（Les Orchard）最近将这种分化<a href=\"https://blog.lmorchard.com/2026/03/11/grief-and-the-ai-split/\" target=\"_blank\" rel=\"noopener\">形容为</a>「热爱匠艺的人」（craft-lovers）与「只管让它跑起来的人」（make-it-go people）之间的分野："
+    },
+    {
+      "type": "blockquote",
+      "en": "Before AI, both camps were doing the same thing every day. Writing code by hand. Using the same editors, the same languages, the same pull request workflows. The craft-lovers and the make-it-go people sat next to each other, shipped the same products, looked indistinguishable. The <em>motivation</em> behind the work was invisible because the <em>process</em> was identical.",
+      "zh": "在 AI 出现之前，这两个阵营每天都在做着完全相同的事：亲手写代码，用着同样的编辑器、同样的编程语言、同样的代码提交与评审流程。热爱匠艺的人和只管让它跑起来的人并肩而坐，交付着同样的产品，外表看起来别无二致。工作背后的<strong>动机</strong>一直隐而不显，因为他们遵循的<strong>过程</strong>一模一样。"
+    },
+    {
+      "type": "paragraph",
+      "en": "AI has exposed this divide and the nature of their grief and excitement.",
+      "zh": "AI 彻底撕开了这道分界线，也照见了双方各自悲伤与振奋的根源。"
+    },
+    {
+      "type": "section_start",
+      "section_id": "sec-4"
+    },
+    {
+      "type": "paragraph",
+      "dropcap": true,
+      "en": "This in some ways reminds me of the distinction in moral philosophy between consequentialism and virtue ethics. What is morally good? To paint with a broad brush, consequentialists say that we have to pay attention to the consequences of our choices, so, for example, we might be required to do whatever results in the most good for the most people (as per utilitarianism). On the other hand, virtue ethics involves cultivating various virtues that are inherently valuable: it is good to tell the truth, for instance, because honesty is a virtue worth developing.",
+      "zh": "这在某种程度上让我想起了道德哲学中「结果主义」（consequentialism）与「美德伦理学」（virtue ethics）的分野。何谓道德上的善？粗略地说，结果主义者认为我们应当关注选择所带来的后果——比如功利主义所主张的，采取能够为最多人带来最大福祉的行动。而美德伦理学则看重修养各种本身即具价值的德性：譬如说真话之所以是善，是因为诚实本身就是一种值得涵养的美德。"
+    },
+    {
+      "type": "paragraph",
+      "en": "Programmers who have adopted these new AI-enhanced kinds of programming seem much more consequentialist. Can I make more software better and faster, they ask themselves. If so, then let AI rip. But the holdouts, or the ones who at least find value in hand-coding from time to time, have a more virtue-ethics kind of approach. They find inherent value in specific activities involved in software creation: learning and understanding how code operates, the finer details of an algorithm or programming library, or even the management of computer memory.",
+      "zh": "拥抱 AI 赋能编程新方式的程序员，似乎更接近结果主义者。他们问自己：我能否更快、更好地做出更多软件？如果答案是肯定的，那就放手让 AI 全速奔跑吧。而那些坚守阵地的人，或者至少仍觉得偶尔手写代码颇有价值的人，则更偏向美德伦理学。他们在软件创造的具体实践本身中找到了内在价值：去学习、去彻悟代码如何运转，去体味一个算法或程序库的精微细节，甚至去亲手打理计算机内存。"
+    },
+    {
+      "type": "paragraph",
+      "en": "I myself like tinkering with lines of code sometimes, but other times (OK, perhaps most of the time) it can be quite maddening, and I might want to have AI help out or just plain Do The Thing. Some programmers will wish to go full vibe-coding, others remain entirely artisan and hand-coded, and many a complex and ever-changing AI-enhanced process is somewhere in between. To paraphrase a line from the discussion in the Jewish Talmud of a legal dispute adjudicated by a heavenly voice, whether agentic coding or C++, these are all the words of the living compiler. They are all programming.",
+      "zh": "我自己有时也喜欢摆弄几行代码，但在另一些时候（好吧，或许是绝大多数时候），这事儿实在让人抓狂，我巴不得让 AI 搭把手，或者干脆替我「直接搞定」。有的程序员愿意全盘拥抱「氛围编程」（vibe-coding），有的则坚持彻底的手工匠艺与逐行编写，而在两者之间，还存在着无数复杂而不断演变的 AI 协作方式。借用犹太法典《塔木德》中天声裁决律法争端时的那句名言来说：无论是智能体编程还是 C++，「皆为永活编译器之言」——它们全都是编程。"
+    },
+    {
+      "type": "pullquote",
+      "en": "Using text to program felt like the magical process of coercing the world around me",
+      "zh": "用文字编程，曾宛如一种以咒语驱策周遭世界的魔法。"
+    },
+    {
+      "type": "paragraph",
+      "en": "No matter where a programmer might fall on this continuum, it is OK for them to mourn the loss of something that they have learned, that they are an expert in, and that they even enjoy doing. For example, as much as debugging – the process of getting rid of errors in your code and narrowing the gap between how you want software to work and what it actually does – is a pain, there is something in the delight and satisfaction of figuring something out. The finer details of debugging are an art form, and outsourcing some of that to machines might mean the death of off-by-one errors or missing semicolons, or other problems that were once common. Whether it’s the art of debugging, or honing an algorithm, or just playing with the fiddly details of code, there can be a certain amount of sadness for a programmer over what they might not spend time doing any longer. If a programmer were to lament all of this to me (or if I were to simply admit this to myself), I would respond by saying: ‘Live with the loss for a bit. And then get excited about how this is all still part of the process of programming.’",
+      "zh": "无论一位程序员身处这条光谱的哪个位置，为自己苦学多年、引以为傲甚至乐在其中的技艺之逝去而哀悼，都是完全正当的。就拿调试（debugging）来说——这个清除代码错误、不断拉近「预期表现」与「实际运行」之间距离的过程虽然折磨人，但豁然开朗的那一刻，却藏着无与伦比的欣喜与满足。抽丝剥茧的调试细节本身就是一门艺术；将其中一部分外包给机器，或许意味着「差一错误」（off-by-one errors）、漏写分号以及其他曾司空见惯的毛病都将走向消亡。无论是调试的艺术、打磨算法的乐趣，还是把玩代码细枝末节的快感，程序员对自己日后可能不再投入心血的事物感到一丝怅惘，都在情理之中。如果有程序员向我倾诉这份失落（或者当我向自己坦承这份心情时），我会这样回应：「先与这份失落共处片刻吧；然后，再为这一切依然属于编程的旅程而感到兴奋。」"
+    },
+    {
+      "type": "paragraph",
+      "en": "I <a href=\"https://aeon.co/essays/computers-are-so-easy-that-we-ve-forgotten-how-to-create\" target=\"_blank\" rel=\"noopener\">myself mourn</a> the magical part of software creation. I feel the loss of a time when coding, with its precise text, could generate amazing visualisations on a screen, yet was still finicky enough to require the attention to detail and complexity that a trained programmer could be proud of. Even in <em>Harry Potter</em> you still had to spend several years at Hogwarts to learn the proper work of wizardry. I came of age when using text to program felt like the magical process of coercing the world around me, but still required effort and time. Sometimes it failed, and other times I was able to construct an entire digital cosmos. It was craft and work and sorcery.",
+      "zh": "我<a href=\"https://aeon.co/essays/computers-are-so-easy-that-we-ve-forgotten-how-to-create\" target=\"_blank\" rel=\"noopener\">自己也哀悼</a>软件创作中那种充满魔力的部分。我怀念那样一个时代：精密严谨的代码文本，能够在屏幕上幻化出令人惊叹的视觉图景，却又足够娇气繁复，唯有受过训练的程序员凭借一丝不苟的专注才能驾驭，并为此深感自豪。哪怕是在《哈利·波特》的世界里，你也得在霍格沃茨苦读数年，才能真正掌握施法的门道。在我成长的年代，用文字编程就像一种以咒语驱策周遭世界的魔法，但它同样需要汗水与时光的打磨。有时它会失灵，而在另一些时刻，我却能凭空构筑起一整座数字宇宙。它既是手艺，也是劳作，更是巫术。"
+    },
+    {
+      "type": "paragraph",
+      "en": "Ultimately, I believe we can learn how to think about the changes in programming – both in the loss programmers might feel and this longer view of software creation – through looking at the Talmud and a curious tale found within it. This story tells of Moses in conversation with God. In the midst of this chat, Moses is transported forward more than 1,000 years into his future and plopped into the back of the study hall of a rabbi that God has just told Moses about. As he listens to this rabbi – Rabbi Akiva – speak about Jewish law, Moses is utterly confused. This is surprising because Moses is supposed to have had a direct connection to God and received the Torah itself from the heavens. How could he not know what is going on in an explication of Jewish knowledge? Finally though, Rabbi Akiva explains the source of his insights to his classroom: it was transmitted by Moses from God at Sinai. And at that moment, Moses is soothed. Why so? Because he can recognise that there has been a clear tradition from him to this rabbi far-off in his own future. This tale demonstrates to me that even when something might seem novel, if it is linked to what has come before it – even if you don’t understand this new thing – this tradition can provide a sense of continuity, a recognition that this is all part of a single process and approach from old to new.",
+      "zh": "说到底，我相信我们可以从《塔木德》里一则耐人寻味的寓言中，学会如何看待编程的变迁——既安放程序员心头的失落，也拥抱软件创造更宏阔的历史视野。故事讲的是摩西与上帝交谈。聊到一半，摩西被瞬间送往一千多年后的未来，落座在一位拉比的讲堂后排——上帝刚刚还向他提起过此人。听着这位名叫阿基瓦（Rabbi Akiva）的拉比阐释犹太律法，摩西听得一头雾水。这实在令人费解：摩西可是直通上帝、亲手自天庭接过《妥拉》的人，怎会对犹太经典的讲授浑然不解？终于，拉比阿基瓦在课堂上道出了自己洞见的源头：这是摩西在西奈山从上帝那里承接并传下来的。那一刻，摩西释怀了。为什么？因为他看清了，从自己到遥远未来的这位拉比之间，绵延着一条清晰可辨的传统。这则故事告诉我：即便眼前的事物显得陌生新奇、甚至让你一时难以看懂，只要它与先前的脉络血脉相连，这份传统就能赐予我们一种延续感——让我们确信，从旧到新，这一切始终属于同一条河流、同一种求索。"
+    },
+    {
+      "type": "paragraph",
+      "en": "Whether focusing on the ever-changing nature of programming or not, we are all part of a tradition. We cannot exist absent culture, what our ancestors have done, and the choices made in the past. In programming, not only has code always changed, but it has allowed us to get further and further away from the persnickety weirdness of the silicon and metal of our machines. If programmers don’t have that historical sense, not only will programming feel like something without any foundation, but they will be unable to understand how it has always been changing.",
+      "zh": "无论我们是否刻意凝视编程变动不居的本质，我们都身处一条传统之中。人无法脱离文化、前人的足迹以及往昔的抉择而凭空存在。在编程的世界里，代码不仅一直在变，还一步步引领我们远离机器内部硅片与金属那些古怪而挑剔的脾气。如果程序员缺乏这种历史感，编程不仅会显得无根无源，他们也无从理解：变化本就是它一贯的常态。"
+    },
+    {
+      "type": "paragraph",
+      "en": "For example, we can see hints of our current moment in computing history in the idea of ‘end-user programming’, as well as the larger quest for democratising software development and customised programs. This was a decades-long desire for users to be able to modify their software, or even create their own tools, and not leave this to the software developer elite. As part of this, over the years we have been given spreadsheets and their programmable functionality, and there was even HyperCard, a Macintosh authoring environment back in the day that allowed – among other things – the user to drag buttons around on the screen and make them do things, but also incorporated a complete programming language under the hood (HyperCard was my <a href=\"https://www.bbc.co.uk/future/article/20190722-the-apple-software-that-inspired-the-internet\" target=\"_blank\" rel=\"noopener\">on-ramp</a> to programming). Our current moment of AI-facilitated software generation feels like part of this tradition. But without this longer perspective, we are doomed to an eternal present embodied by the computing luminary Alan Kay’s tongue-in-cheek definition of technology as anything that was invented after you were born.",
+      "zh": "举个例子，我们完全可以在计算史的「终端用户编程」（end-user programming）理念中，以及让软件开发与定制程序走向大众化、民主化的宏大愿景里，看到当下这一刻的伏笔。几十年来，人们一直渴望普通用户也能修改自己使用的软件，甚至亲手打造称手的工具，而不必将这项权力拱手让给软件开发精英。正因如此，岁月长河中才诞生了具备可编程能力的电子表格，以及当年麦金塔电脑上那款著名的创作环境 HyperCard——它不仅允许用户在屏幕上拖拽按钮并赋予其功能，底层更内置了一整套完整的编程语言（HyperCard 正是我步入编程世界的<a href=\"https://www.bbc.co.uk/future/article/20190722-the-apple-software-that-inspired-the-internet\" target=\"_blank\" rel=\"noopener\">启蒙引路石</a>）。今天由 AI 助力的软件生成浪潮，正是这一传统的自然延续。倘若缺少这样长远的视野，我们便只能被困在「永恒的当下」——恰如计算机先驱艾伦·凯（Alan Kay）那句带着调侃的定义：所谓「科技」，不过是所有在你出生之后才发明出来的东西。"
+    },
+    {
+      "type": "section_start",
+      "section_id": "sec-5"
+    },
+    {
+      "type": "paragraph",
+      "dropcap": true,
+      "en": "Of all the possible AI-mediated futures ahead, I believe a response to one of the newest AI models might point us in the direction in which we are actually going. Ethan Mollick, associate professor at the Wharton School of the University of Pennsylvania, had been using Anthropic’s Fable version of Claude to construct entire pieces of software with minimal direction and involvement, creating a variety of games as well as novel maps based on travel times. Mollick found this method of programming to be less software developer or even software wizard, and more the role of the ‘patron’; as he recently <a href=\"https://www.oneusefulthing.org/p/what-it-feels-like-to-work-with-mythos\" target=\"_blank\" rel=\"noopener\">wrote</a> in his Substack: ‘I describe what I want, I pay for it, and I judge the result. The conjuring happens somewhere I cannot watch, in hundreds of small choices I never get a vote on. The work has shifted from process to outcome. I no longer steer; I commission.’",
+      "zh": "在前方所有由 AI 介导的可能未来之中，我认为人们对最新一款 AI 模型的切身体验，或许正指明着我们真正前进的方向。宾夕法尼亚大学沃顿商学院副教授伊桑·莫利克（Ethan Mollick）一直在使用 Anthropic 旗下的 Claude Fable 版本，在极少干预和引导的情况下构建完整的软件——既做出了各式各样的小游戏，也制作了基于通勤时间绘制的新颖地图。莫利克发现，这种编程方式与其说是软件开发者，甚至软件巫师，不如说更像文艺复兴时期的「赞助人」（patron）。正如他最近在 Substack 上<a href=\"https://www.oneusefulthing.org/p/what-it-feels-like-to-work-with-mythos\" target=\"_blank\" rel=\"noopener\">所写</a>：「我描述我想要的，我为此买单，然后我评判结果。施法的过程发生在某个我看不见的角落，藏在成百上千个我从未参与投票的细微抉择之中。工作重心已从过程转向结果。我不再掌舵，而是委托。」"
+    },
+    {
+      "type": "paragraph",
+      "en": "Of course, this patron-style version of the programming future needn’t be the only one. For example, Steve Krouse, a programmer who has thought deeply about the future of software and AI, <a href=\"https://stevekrouse.com/abstraction\" target=\"_blank\" rel=\"noopener\">points</a> towards a less agentic path built around tight feedback loops and a more involved approach for software creation.",
+      "zh": "当然，这种「赞助人」式的编程图景未必是唯一的未来。例如，对软件与 AI 未来有着深邃思考的程序员史蒂夫·克劳斯（Steve Krouse），便<a href=\"https://stevekrouse.com/abstraction\" target=\"_blank\" rel=\"noopener\">指向了</a>另一条没那么「全权托管」的路径——它建立在紧密的反馈循环之上，让创作者以更深度的介入方式打磨软件。"
+    },
+    {
+      "type": "pullquote",
+      "en": "The programming experts will be able to do even more than is currently possible, making feats of software once unimaginable into realities",
+      "zh": "编程专家将能做到远超当下极限的事，把昔日难以想象的软件壮举化为现实。"
+    },
+    {
+      "type": "paragraph",
+      "en": "Whatever the future looks like, there appears to be space for design, for taste and for programming expertise – without the abdication of all decisions to the machine. As the programmer and AI commentator Simon Willison <a href=\"https://simonwillison.net/2026/May/6/vibe-coding-and-agentic-engineering/\" target=\"_blank\" rel=\"noopener\">put it</a>: ‘When I look at my conversations with the agents, it’s very clear to me that this is moon language for the vast majority of human beings.’",
+      "zh": "无论未来呈现何种面貌，设计、品味与专业编程功底看来依然大有用武之地——我们绝不必将所有决定权拱手让给机器。正如程序员兼 AI 评论家西蒙·威利森（Simon Willison）<a href=\"https://simonwillison.net/2026/May/6/vibe-coding-and-agentic-engineering/\" target=\"_blank\" rel=\"noopener\">所言</a>：「每当我回看自己与智能体的对话记录，都无比清楚地意识到：对绝大多数普通人来说，这简直就是天书。」"
+    },
+    {
+      "type": "paragraph",
+      "en": "Perhaps in time, though, the type of expertise needed to thrive as a programmer will evolve. If my 10-year-old can imagine a game and make it real, without knowing any languages, this suggests that a wider, different population of people could be instructing tomorrow’s machines. And, alongside this, the programming experts will be able to do even more than is currently possible, making feats of software that were once unimaginable into realities. (This even fits with the conversational programming of the <em>Star Trek </em>world, which also has elite developers, such as Lewis Zimmerman and his Emergency Medical Hologram, or Noonien Soong who creates Data.)",
+      "zh": "不过，假以时日，一名优秀程序员所需具备的专长类型或许也会随之演化。如果我十岁的儿子不懂任何编程语言，也能凭空构想出一款游戏并让它成真，这意味着未来向机器发号施令的，将是更加广泛、面貌迥异的人群。而与此同时，顶尖的编程专家也将借此突破当下的边界，把昔日难以想象的软件壮举化为现实。（这甚至与《星际迷航》里的对话式编程世界如出一辙——那里同样存在着精英开发者，比如打造出紧急医疗全息程序的路易斯·齐默尔曼，或是创造出仿生人「数据」的努尼恩·宋。）"
+    },
+    {
+      "type": "paragraph",
+      "en": "The long view of programming – spanning switches, punchcards, languages and now AI – suggests that change is inevitable. The pioneering computer scientist Alan Perlis once noted the following: ‘Is it possible that software is not like anything else, that it is meant to be discarded: that the whole point is to always see it as a soap bubble?’ Maybe this is true not just for each piece of software we make but for the nature of programming itself. What code is and how programs are written are evanescent phenomena. It is always the same but also always different, temporary and transient. Perhaps the book that coders should devote themselves to in order to truly understand the long sweep of programming is not the Wizard Book then, but Ecclesiastes. As Ecclesiastes might have noted, ‘one form of coding goes and another form comes, but programming remains forever.’",
+      "zh": "纵观编程的漫长画卷——从拨动开关、打孔卡片、编程语言，一路走到今天的 AI——变迁是无可避免的宿命。计算机科学先驱艾伦·佩利斯（Alan Perlis）曾这样写道：「软件会不会与世间万物皆不相同，它生来就是为了被舍弃的——它的全部意义，就在于永远将其视作一枚肥皂泡？」或许，这句话不仅适用于我们亲手造出的每一件软件，同样适用于编程本身的形态。何谓代码、如何编写程序，本就是转瞬即逝的浮云幻影；它始终如一，却又时刻焕然一新，短暂而流变。这么看来，程序员为了真正读懂编程的沧海桑田而该潜心研读的经典，或许并非那本「魔法书」，而是《传道书》。正如《传道书》可能会写下的那样：「一种编码过去，一种编码又来，唯编程永存。」"
+    }
+  ]
+}

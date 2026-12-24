@@ -1,25 +1,29 @@
-# 《怎样把肠道养好？》
+# Readings · 个人网页阅读馆
 
-> 从周一早晨的一杯冰美式出发，漫游你体内的三十八万亿隐形房客 —— 一本写给普通成年人的循证图文科普互动小书。
+> 收录精选外刊中英双语翻译长文、原创图文科普互动小书与精排版网页合集，通过 GitHub Pages 统一托管在线阅读。
 
-## 在线阅读
+## 在线书架（GitHub Pages）
 
-- **互动网页版（GitHub Pages）**：https://eryiyao.github.io/gut-health-book/
-- **离线单文件珍藏版**：下载仓库中的 [`dist/怎样把肠道养好-离线珍藏版.html`](dist/怎样把肠道养好-离线珍藏版.html)，双击即可在无网环境下离线阅读与互动。
+- **书架总首页**：https://eryiyao.github.io/readings/
 
-## 内容特色
+### 已收录作品
 
-- **连贯故事主线**：从周一早上地铁口的煎饼果子、冰美式与 299 元进口益生菌出发，五章层层递进，尾声首尾呼应；正文约 9,000～10,500 汉字。
-- **科学严谨与可折叠研究档案**：整合 ISAPP 2026、*The Lancet Gastroenterology & Hepatology* 2025、*Cell Reports Medicine* 2024、WHO 2023、《中国居民膳食指南（2022）》、斯坦福 2021 *Cell*、AGA/WGO 指南等 20 篇权威文献，清晰区分科学共识、人体 RCT、人群相关性与尚未证实的假说。
-- **18 幅统一画风原创插画与科学图解**：12 幅水粉彩铅绘本插画 + 5 幅中文标注矢量科学示意图 + 1 幅尾声动态生态花园插画。
-- **书末互动实验室**（集中于正文之后，不打断阅读）：
-  1. 大肠生态实时动态沙盒（Canvas 动画）
-  2. 一日膳食纤维估算器 & 植物多样性打卡（36 种中式家常食材）
-  3. 肠道健康常见误区 10 题大挑战
+1. **《写代码，曾意味着什么？》（*What was coding?*）** — 中英双语精读（Aeon Essays · Samuel Arbesman）
+   - 在线阅读：https://eryiyao.github.io/readings/what-was-coding/
+   - 离线单文件版：[`dist/写代码曾意味着什么-离线双语版.html`](dist/写代码曾意味着什么-离线双语版.html)
+   - 特色：完整逐段中英对照，支持逐段 / 双栏 / 仅中文 / 仅英文四种模式、英中顺序切换、宋体/黑体切换、暖纸/亮白/深色主题，完整保留 ENIAC 照片、1975 年 Altair 8800 杂志广告插图（支持灯箱放大）及《星际迷航》视频片段。
+
+2. **《怎样把肠道养好？》** — 原创中文图文循证科普互动小书
+   - 在线阅读：https://eryiyao.github.io/readings/gut-health/
+   - 离线单文件版：[`dist/怎样把肠道养好-离线珍藏版.html`](dist/怎样把肠道养好-离线珍藏版.html)
+   - 特色：从周一早晨的一杯冰美式与煎饼果子出发，五章连贯科普 + 20 篇权威文献可折叠研究档案 + 18 幅原创插画与医学图解 + 书末互动实验室（大肠生态沙盒、膳食纤维估算器、误区 10 题自测）。
 
 ## 目录结构
 
-- `docs/`：GitHub Pages 静态部署目录
-- `dist/`：内嵌全部图片与脚本的离线单文件 HTML
-- `src/`：书籍结构化正文、自定义 SVG 图解、样式、互动脚本与构建脚本（`python3 src/build.py`）
-- `assets/opt/`：优化后的原画资源
+- `docs/`：GitHub Pages 静态发布根目录
+  - `docs/index.html`：书架总首页
+  - `docs/what-was-coding/`：《写代码，曾意味着什么？》网页版及插图
+  - `docs/gut-health/`：《怎样把肠道养好？》网页版及插画
+- `articles/what-was-coding/`：Aeon 双语长文的结构化内容（`content.json`）与构建脚本（`python3 articles/what-was-coding/build.py`）
+- `src/`、`web/`、`assets/`：《怎样把肠道养好？》的源文件与构建脚本
+- `dist/`：内嵌全部图片与脚本的离线单文件珍藏版 HTML

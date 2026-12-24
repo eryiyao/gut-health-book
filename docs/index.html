@@ -1,439 +1,430 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="light" data-fontsize="md">
+<html lang="zh-CN" data-theme="paper">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>怎样把肠道养好？ — 循证图文科普小书</title>
-  <meta name="description" content="从周一早晨那口煎饼和冰美式讲起，认识肚子里的三十八万亿“老房客”">
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Readings · 网页阅读馆</title>
+  <meta name="description" content="精选外刊中英双语翻译长文、图文科普互动小书与精排版网页阅读合集" />
+  <style>
+    :root {
+      --font-serif-en: "Charter", "Iowan Old Style", "Georgia", serif;
+      --font-serif-zh: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Helvetica Neue", sans-serif;
+      --transition: 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html[data-theme="paper"] {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --surface: #F2EDE4;
+      --surface-hover: #E9E2D6;
+      --ink: #1F1D1A;
+      --ink-sub: #4F4A42;
+      --muted: #787166;
+      --border: rgba(31, 29, 26, 0.1);
+      --border-strong: rgba(31, 29, 26, 0.18);
+      --accent: #9C2B2B;
+      --accent-soft: rgba(156, 43, 43, 0.08);
+      --tag-green: #2B6E4F;
+      --tag-green-soft: rgba(43, 110, 79, 0.1);
+      --shadow: 0 8px 28px rgba(31, 29, 26, 0.06);
+      --shadow-hover: 0 16px 40px rgba(31, 29, 26, 0.11);
+    }
+
+    html[data-theme="dark"] {
+      --bg: #141416;
+      --card: #1C1C20;
+      --surface: #24242A;
+      --surface-hover: #2E2E36;
+      --ink: #EDE9E1;
+      --ink-sub: #B2ABA0;
+      --muted: #847E74;
+      --border: rgba(237, 233, 225, 0.1);
+      --border-strong: rgba(237, 233, 225, 0.18);
+      --accent: #E27D6A;
+      --accent-soft: rgba(226, 125, 106, 0.14);
+      --tag-green: #69C49B;
+      --tag-green-soft: rgba(105, 196, 155, 0.14);
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      --shadow-hover: 0 18px 44px rgba(0, 0, 0, 0.5);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      transition: background var(--transition), color var(--transition);
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 40px 24px 88px;
+    }
+
+    /* Header */
+    .masthead {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    .kicker {
+      font-family: var(--font-serif-en);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .masthead h1 {
+      font-family: var(--font-serif-zh);
+      font-size: clamp(1.9rem, 4vw, 2.65rem);
+      font-weight: 700;
+      margin: 0 0 10px;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+    }
+    .masthead p {
+      margin: 0;
+      font-size: 15.5px;
+      line-height: 1.65;
+      color: var(--ink-sub);
+      max-width: 600px;
+    }
+    .theme-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 150ms ease;
+      white-space: nowrap;
+    }
+    .theme-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    .filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .filter-pill {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 150ms ease;
+    }
+    .filter-pill:hover {
+      color: var(--ink);
+      background: var(--surface);
+    }
+    .filter-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 600;
+    }
+    .count-note {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Article Grid */
+    .shelf-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 26px;
+    }
+    @media (max-width: 760px) {
+      .shelf-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      .container {
+        padding: 28px 16px 64px;
+      }
+    }
+
+    .article-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: var(--shadow);
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease, border-color 220ms ease;
+    }
+    .article-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--border-strong);
+    }
+    .article-card.hidden {
+      display: none;
+    }
+
+    .card-cover {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .card-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .article-card:hover .card-cover img {
+      transform: scale(1.03);
+    }
+
+    .card-body {
+      padding: 22px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-tags {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .tag {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 6px;
+      letter-spacing: 0.02em;
+    }
+    .tag-bilingual {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .tag-science {
+      background: var(--tag-green-soft);
+      color: var(--tag-green);
+    }
+    .tag-source {
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .card-title {
+      font-family: var(--font-serif-zh);
+      font-size: 1.38rem;
+      font-weight: 700;
+      line-height: 1.35;
+      margin: 0 0 4px;
+      color: var(--ink);
+    }
+    .card-subtitle-en {
+      font-family: var(--font-serif-en);
+      font-size: 0.96rem;
+      color: var(--muted);
+      margin: 0 0 12px;
+      line-height: 1.45;
+    }
+    .card-desc {
+      font-size: 14.5px;
+      line-height: 1.72;
+      color: var(--ink-sub);
+      margin: 0 0 20px;
+      flex: 1;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .read-cta {
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+    }
+
+    /* Site Footer */
+    .site-footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .site-footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .site-footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body>
-  <!-- Top Reading Bar -->
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="topbar-left">
-        <button type="button" class="icon-btn" id="tocToggle" aria-label="打开目录">☰ <span class="btn-label-hide-sm">目录</span></button>
-        <a href="#top" class="topbar-brand">《怎样把肠道养好？》</a>
-        <span class="topbar-chapter" id="currentChapterLabel">序章 · 周一早上八点半</span>
+  <div class="container">
+    <header class="masthead">
+      <div>
+        <div class="kicker">Personal Web Library · Readings</div>
+        <h1>网页阅读馆</h1>
+        <p>收录个人翻译整理的外刊中英双语长文、图文科普互动小书与精排版网页版，支持舒适排版、深浅护眼模式与完整插图浏览。</p>
       </div>
-      <div class="topbar-controls">
-        <button type="button" class="icon-btn" id="fontToggle" aria-label="切换字号">Aa <span class="btn-label-hide-sm">字号·中</span></button>
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="切换日间夜间模式">☾ <span class="btn-label-hide-sm">护眼夜间</span></button>
+      <button type="button" class="theme-btn" id="themeBtn">☾ 深色模式</button>
+    </header>
+
+    <div class="filter-bar">
+      <div class="filters" role="group" aria-label="文章分类筛选">
+        <button type="button" class="filter-pill active" data-filter="all">全部收录</button>
+        <button type="button" class="filter-pill" data-filter="bilingual">中英双语译文</button>
+        <button type="button" class="filter-pill" data-filter="science">图文科普小书</button>
       </div>
+      <span class="count-note" id="countNote">共 2 篇作品</span>
     </div>
-    <div class="progress-track"><div class="progress-fill" id="readingProgress"></div></div>
-  </header>
 
-  <!-- Slide-out TOC Drawer -->
-  <div class="toc-backdrop" id="tocBackdrop"></div>
-  <aside class="toc-drawer" id="tocDrawer" aria-hidden="true" aria-label="全书目录">
-    <div class="toc-head">
-      <h2>全书目录</h2>
-      <button type="button" class="icon-btn" id="tocClose" aria-label="关闭目录">✕</button>
-    </div>
-    <ul class="toc-list">
-      <li><a class="toc-link" href="#prologue"><span class="toc-tag">序章</span><span class="toc-title">周一早上八点半，肚子先抗议了</span></a></li><li><a class="toc-link" href="#ch1"><span class="toc-tag">第一章</span><span class="toc-title">什么样的肠道才算健康？</span></a></li><li><a class="toc-link" href="#ch2"><span class="toc-tag">第二章</span><span class="toc-title">我们每天吃下去的食物，究竟养活了谁？</span></a></li><li><a class="toc-link" href="#ch3"><span class="toc-tag">第三章</span><span class="toc-title">膳食纤维为什么这么重要？菌群怎么管到全身健康？</span></a></li><li><a class="toc-link" href="#ch4"><span class="toc-tag">第四章</span><span class="toc-title">益生菌、益生元和发酵食品有什么区别？我们真的要买益生菌吃吗？</span></a></li><li><a class="toc-link" href="#ch5"><span class="toc-tag">第五章</span><span class="toc-title">回到现实生活，我们每天究竟该怎么吃？</span></a></li><li><a class="toc-link" href="#epilogue"><span class="toc-tag">尾声</span><span class="toc-title">又一个周一的早上八点半</span></a></li><li class="toc-divider">书末互动实验室</li><li><a class="toc-link" href="#lab-sandbox"><span class="toc-tag">互动动画</span><span class="toc-title">大肠生态实时沙盒</span></a></li><li><a class="toc-link" href="#lab-fiber"><span class="toc-tag">实用工具</span><span class="toc-title">一日膳食纤维估算器</span></a></li><li><a class="toc-link" href="#lab-quiz"><span class="toc-tag">趣味自测</span><span class="toc-title">肠道健康常见误区 10 题</span></a></li><li><a class="toc-link" href="#bibliography"><span class="toc-tag">参考文献</span><span class="toc-title">20 篇核心指南与循证研究</span></a></li>
-    </ul>
-  </aside>
-
-  <!-- Cover Hero -->
-  <section class="book-cover" id="top" data-section-title="封面 · 怎样把肠道养好？">
-    <div class="cover-kicker">一本写给普通人的肠道医学科普小书 · 互动图解版 · 2026</div>
-    <h1 class="cover-title">怎样把肠道养好？</h1>
-    <p class="cover-subtitle">从周一早晨那口煎饼和冰美式讲起，认识肚子里的三十八万亿“老房客”</p>
-    <div class="cover-meta">
-      <span>📖 约一万字通俗阅读（约 20 分钟）</span>
-      <span>🎨 18 幅原创绘本插画与医学图解</span>
-      <span>🔬 20 篇权威指南与人体研究可随时展开查阅</span>
-    </div>
-    <div class="cover-actions">
-      <a href="#prologue" class="btn-primary">翻开序章 · 开始阅读 ↓</a>
-      <a href="#lab-sandbox" class="btn-secondary">先去书末互动角落逛逛</a>
-    </div>
-    <figure class="book-figure book-figure-hero reveal"><div class="illus-frame"><img src="assets/illus_01.jpg" alt="图 01 · 周一早高峰的地铁口：人还没完全清醒，肚子里那群看不见的房客已经敲着碗抗议了。" loading="eager" decoding="async"></div><figcaption>图 01 · 周一早高峰的地铁口：人还没完全清醒，肚子里那群看不见的房客已经敲着碗抗议了。</figcaption></figure>
-  </section>
-
-  <!-- Main Continuous Narrative Book Body -->
-  <main class="book-body">
-    <!-- Prologue -->
-    <section class="book-section" id="prologue" data-section-title="序章 · 周一早上八点半，肚子先抗议了">
-      <header class="chapter-header reveal">
-        <div class="chapter-ornament">序章 · PROLOGUE</div>
-        <h2 class="chapter-title">周一早上八点半，肚子先抗议了</h2>
-        <p class="chapter-subtitle">一瓶 299 块的胶囊，和一声委屈巴巴的“咕噜”</p>
-      </header>
-      <div class="prose-col prose"><p class="dropcap">周一早上八点二十五分，你站在地铁站口，手忙脚乱地开始新的一周。左手拎着半个刚出锅的煎饼果子——照老规矩让老板别放葱花香菜，薄脆给双份——指缝里还夹着一杯救命用的冰美式；右手帆布包里沉甸甸的，是昨晚刷手机刷到凌晨一点、脑子一热下单的进口益生菌。瓶身印着一行很提气的大字：“500 亿活菌直达肠道”，花掉你 299 块钱。</p>
-<p>说起来，你买它也不是瞎花钱。上个月单位体检，抽血、B 超、肝肾功能全都没毛病，报告干干净净。可只有你自己清楚，这副肠胃最近实在太爱折腾人了：忙起来连着三天没动静，蹲厕所蹲到腿麻；稍微吃点油的，或者像此刻这样空腹喝下第三口冰咖啡，小腹就发出一声闷闷的“咕噜——”，像老小区里憋着气的暖气片。最让人摸不着头脑的是，每次周一下午要给老板做汇报，哪怕中午只敢吃一碗清汤挂面，肚子还是会准点拧着疼，仿佛它比你先一步开始焦虑。</p>
-<p>刷卡进闸机的时候，“咕噜”又响了一声。你捏了捏包里那瓶 299 块的胶囊，忽然觉得有点滑稽。咱们挑面霜会看成分表，买椅子会比腰托，连手机电量低于 20% 都要心慌；可偏偏对肚子里这条一年要处理几百公斤食物和水的消化道，几乎一无所知。一不舒服，要么在家族群听人说“宿便没排净”，要么上电商平台搜“肠胃调理”，看着满屏的“活菌”“酵素”“排毒粉”犯晕——却连最基本的一个问题都没弄明白：</p>
-<blockquote class="pullquote">到底什么样的肠道，才算健康？我这副动不动闹脾气的肚子，是真出毛病了，还是平时被我亏待了？</blockquote>
-<p>写这本小书，就是想坐下来和你认真聊聊这件事。不背晦涩的医学名词，也不开那种“早上六点起床喝现榨芹菜汁”的反人类食谱。接下来，我们就跟着你今天早上咬下的那口煎饼和冰美式，往肚子里走一趟。每一章聊透一个普通人最常问的疑惑，再顺理成章引出下一个更有意思的真相——等你读完最后一页，重新站回这个周一早上的地铁口，很多纠结了很久的事，自然就心里有数了。</p></div>
-    </section>
-
-    <!-- 5 Chapters -->
-    
-        <div class="section-divider" aria-hidden="true">✦</div>
-        <section class="book-section" id="ch1" data-section-title="第一章 · 什么样的肠道才算健康？">
-          <header class="chapter-header reveal">
-            <div class="chapter-ornament">第一章 · CHAPTER 01</div>
-            <h2 class="chapter-title">什么样的肠道才算健康？</h2>
-            <p class="chapter-subtitle">别光听广告吓唬人，先学会看懂身体每天给你的免费反馈</p>
-            <div class="lead-question">
-              <strong>本章核心追问</strong>
-              肚子老爱咕噜叫、两天没大便，到底算不算不健康？花几百上千块做个“肠道菌群检测”，能直接拿到标准答案吗？
-            </div>
-          </header>
-          <div class="prose-col prose"><h3>你的肚子里，藏着半间客厅</h3>
-<p class="dropcap">在给肠道“打分”之前，咱们先打个照面。大多数人心里对肠道的印象，大概就是一根弯弯绕绕的肉水管：饭从上面进，残渣从下面出，完了。其实远没那么简单。把一个成年人的消化道拉直，全长大概有七到九米；更厉害的是小肠内壁的做工——它不是光滑的管壁，而是叠着一层层皱襞，皱襞上密密麻麻长着指头一样的绒毛，绒毛表面还有显微镜下才看得见的微绒毛。如果把这些褶子全熨平铺开，总面积大约有 30 到 40 平方米，差不多相当于半间城市客厅，或者一间紧凑的单身公寓。</p>
-<p>（老版科普书里经常写肠道展开有“一个网球场那么大”，说实话，我以前读书时也背过这个数字。后来瑞典两位学者用更精细的解剖方法重新量了一遍，发现早年算夸张了，把“网球场”缩水成了“半间屋子”。即便如此，它还是比你全身皮肤加起来大十几倍。）</p></div>
-<figure class="book-figure reveal"><div class="illus-frame"><img src="assets/illus_02.jpg" alt="图 02 · 肠道不是一根光滑水管，而是一条总面积约 30–40 平方米、长满柔和绒毛与褶皱的活体长廊。" loading="lazy" decoding="async"></div><figcaption>图 02 · 肠道不是一根光滑水管，而是一条总面积约 30–40 平方米、长满柔和绒毛与褶皱的活体长廊。</figcaption></figure>
-<div class="prose-col prose"><p>你想想看，你把整整半间屋子的门窗敞开着，每天往里倒进全国各地运来的菜、肉、调料，外加无数搭顺风车的微生物，还要做到一件事：该进血液的营养全数放行，不该进来的病菌、毒素一个不漏地拦住。这活儿有多重？重到人体大约七成的免疫细胞都直接驻扎在肠道周围，全天三班倒盯着。</p>
-<h3>医学界给“肠道健康”下的定义，其实特别接地气</h3>
-<p>有意思的是，“肠道健康”这四个字在商业广告里喊了十几年，正经医学界反而一直没给它下过一个统一定义。直到 2026 年，国际益生菌与益生元科学协会（ISAPP）把全球十多位胃肠病学和微生态专家凑到一起，在《自然·胃肠病学与肝病学综述》上正式发布了首份共识声明。</p>
-<p>看完他们的定义，你大概会忍不住笑出来，因为它一点也不玄乎：<strong>胃肠道功能正常、没有活动性消化道疾病，而且没有影响你日常生活的肠胃症状</strong>——就这么简单。换句话说，肠道健不健康，不靠某张高价化验单上的神秘分数，而是看两个层面合不合拍：客观上消化、屏障、免疫、代谢这些零件运转顺不顺；主观上你每天吃饭、上班、睡觉，肚子有没有总来找你麻烦。专家们把背后的生理基础拆成了六根柱子：肠道菌群、肠屏障、蠕动与消化分泌、肠—脑轴、免疫平衡和代谢支持。</p></div>
-<figure class="book-figure reveal"><div data-svg-diagram="svg_pillars"></div><figcaption>图 03 · 肠道健康的六根支柱（依据 ISAPP 2026 共识）：点击任意一块可以看看它平时在帮你操什么心。</figcaption></figure>
-<div class="prose-col prose"><p>照着这个标准一对照，很多人的焦虑立马就能散掉一半。健康的肠道从来不是一点动静没有的。每天放十来个不怎么臭的屁，是细菌老老实实发酵食物的副产品；早上喝完冰美式过十分钟就想去洗手间，多半也不是咖啡把胃伤坏了，而是液体温度、胃扩张加上咖啡成分按响了“胃结肠反射”——胃往楼下吼了一嗓子：“新货进门了，底楼腾地儿！”空腹咕噜叫，则是肠道平滑肌在按时清扫残渣。只要不疼得直不起腰、不胀得解裤扣、不至于出门到处找厕所，这些小动静反倒是肠道干劲十足的证明。</p>
-<h3>冲水前多看一眼：最靠谱的体检报告其实免费</h3>
-<p>在消化科门诊，医生问完“哪里不舒服”，紧接着十有八九会问一句：“平时大便什么样？几天一次？”别不好意思，对医生来说，大便就是肠道每天免费寄给你的一份日报，冲水前花两秒钟瞄一眼，比买一堆保健品管用得多。</p>
-<p>英国布里斯托大学的医生早就把大便按软硬画成了 1 到 7 型。1 型是一颗颗硬邦邦的小球（像羊粪蛋），2 型是疙疙瘩瘩的硬香肠，这两种往往说明大便在大肠里堵太久、水分被抽干了，大概率已经沾上便秘的边；6 型稀糊、7 型全水样，则是肠道像涂了油一样把东西飞快滑了出去，属于腹泻。最省心的“优等生”是 3 型（表面有点小裂纹的香肠）和 4 型（表面光滑、软硬适中的香蕉）——蹲下去三五分钟轻松解决，不怎么费纸，站起来浑身轻快。</p></div>
-<figure class="book-figure reveal"><div data-svg-diagram="svg_bristol"></div><figcaption>图 04 · 布里斯托大便分类与排便频率“金发姑娘区间”（融合 2024 年人群研究）：点一点 1–7 型，对号入座看看最近肠道的节奏。</figcaption></figure>
-<div class="prose-col prose"><p>那频率呢？老一辈人总念叨“一天不拉就是积毒”，其实消化科沿用多年的标准宽松得多：从<strong>一天 3 次到一周 3 次</strong>，规律、不费劲、没难受都算正常。不过，2024 年《细胞报告医学》发表了一项 1,400 多名健康成年人的研究，发现<strong>每天排便 1 到 2 次</strong>落在不快不慢的“金发姑娘区间”，菌群和血液代谢指标整体最稳。长期太慢（一周一两次）时，大肠细菌把纤维啃光后只能改啃蛋白质，产生对甲酚硫酸盐这类副产物入血，与肾脏负担指标升高有关；长期腹泻则会扰乱菌群稳态，伴随炎症和肝脏相关指标波动。需要说清的是，这是横断面观察关联——出差水土不服偶尔两天没排，千万别吓自己，更别乱喝通便茶。</p>
-<h3>几百块的“商业菌群检测”和网红“肠漏”，先别急着买单</h3>
-<p>聊到这儿，总有朋友会顺嘴问一句：“我最近在小红书上老刷到家用粪便菌群检测，寄一管样本过去，就能出几十页报告，告诉我缺什么菌、该吃什么菜，值不值得测一个？”</p>
-<p>我的建议特别直白：把这几百上千块省下来，够买两个月好菜了。2025 年初，全球 69 位专家在《柳叶刀·胃肠病学与肝病学》联名发了一份共识，话讲得很不客气：市面上卖给消费者的商业菌群检测缺少统一标准，拿不出足够的临床证据，不推荐普通人自己买来诊断或定制食谱。道理其实挺朴素——每个健康人的菌群长相都不一样，科学界至今没画出唯一的“满分模板”；昨天吃火锅、今天喝杂粮粥，测出来的比例就两样。盲测甚至发现，同一份大便分寄给两家检测公司，拿回来的“失调评分”和食谱建议都能互相打架。</p></div>
-<figure class="book-figure reveal"><div class="illus-frame"><img src="assets/illus_05.jpg" alt="图 05 · 想靠一张商业打分表给千变万化的肠道生态定生死，多少有点像举着体温计去评判一场交响乐演得好不好。" loading="lazy" decoding="async"></div><figcaption>图 05 · 想靠一张商业打分表给千变万化的肠道生态定生死，多少有点像举着体温计去评判一场交响乐演得好不好。</figcaption></figure>
-<div class="prose-col prose"><p>另一个经常把人吓得一愣一愣的词，叫“肠漏综合征”。说实在的，医学上确实有“肠屏障通透性增加”这个概念——比如乳糜泻、炎症性肠病、重度烧伤，或者长期大剂量吃某些止痛药（非甾体抗炎药）时，肠壁细胞之间的缝隙确实可能变松。但主流消化科并不承认商业营销里那个包治百病又背锅一切的“万能肠漏综合征”。普通人觉得累、犯困、起湿疹，动不动被扣一顶“肠漏”帽子，再顺手推销一套几千块的“修补肠壁套餐”，这套说辞目前在正规医学证据里站不住脚。</p>
-<div class="chapter-transition"><span class="chapter-transition-label">顺着往下想</span><br>不过，刚才提到每天冲走的大便时，有一个挺反直觉的冷知识：去掉水分之后，剩下那些固体里，竟然有差不多一半不是没消化完的菜渣，而是活着的或刚退休的细菌。你每天明明只觉得自己在吃饭，它们却在肚子里吃得热火朝天、日夜繁衍——说到这儿，我们忍不住要追问一句：你早上啃下的那半个煎饼果子、白吐司和冰美式，一路顺着肠子往下走，究竟养活了谁？</div></div>
-          <details class="evidence-drawer reveal">  <summary>    <div class="evidence-summary-left">      <span class="evidence-summary-title">🔬 第一章 · 科学深潜与研究档案（共 4 项核心研究）</span>      <span class="evidence-summary-sub">查看肠道真实面积、ISAPP 2026 共识、排便频率“金发姑娘区间”、商业菌群检测与肠通透性的原始研究依据。</span>    </div>    <span class="evidence-chevron" aria-hidden="true">▾</span>  </summary>  <div class="evidence-body"><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-consensus">科学共识</span>    <span class="evidence-topic">“肠道健康”的正式科学定义与六大支柱</span>  </div>  <p class="evidence-detail">Marco ML, Quigley EMM 等 13 位国际专家代表 ISAPP 于 2026 年在《Nature Reviews Gastroenterology &amp; Hepatology》发表共识声明，首次正式将肠道健康定义为“胃肠道功能正常、无活动性胃肠疾病及影响生活质量的肠道相关症状”，并确立了菌群、肠屏障、胃肠生理（蠕动与分泌）、肠—脑轴、免疫、代谢六大评估维度。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-consensus">科学共识</span>    <span class="evidence-topic">面向消费者的商业菌群检测尚无临床实用价值</span>  </div>  <p class="evidence-detail">2024 年底在线发表、2025 年正式刊登于《The Lancet Gastroenterology &amp; Hepatology》的 69 位全球专家共识指出：直接面向消费者的商业粪便菌群检测缺乏标准化流程与临床效度证据，不应由个人自行购买用于诊断或制定个体化饮食处方；同一份样本在不同机构常出现显著差异。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-correlation">人群相关性</span>    <span class="evidence-topic">每天 1–2 次排便的“金发姑娘区间”</span>  </div>  <p class="evidence-detail">Johnson-Martínez JP &amp; Gibbons SM 团队 2024 年发表于《Cell Reports Medicine》的研究分析了 1,400 余名总体健康成年人的排便频率、宏基因组与血液多组学数据，发现每天 1–2 次排便者的肠道产短链脂肪酸菌群与全身指标最平衡；排便过少与肠道菌群转向蛋白质发酵及血中尿毒症相关毒素（如对甲酚硫酸盐）升高相关。注：属横断面观察性研究，揭示的是关联而非直接因果。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-consensus">科学共识 / 纠偏</span>    <span class="evidence-topic">肠道真实表面积与“肠漏”医学边界</span>  </div>  <p class="evidence-detail">瑞典学者 Helander &amp; Fändriks（2014, Scand J Gastroenterol）重新测量证实人类胃肠道黏膜总表面积约为 32 m²（约半间客厅），修正了早年“网球场（260–400 m²）”的估算。梅奥诊所胃肠病学家 Michael Camilleri（2019 Gut; 2021 Gastroenterology）综述指出：肠通透性增加是真实存在的生理/病理表型，但将所谓“肠漏综合征”归为百病之源或靠市售“连蛋白（zonulin）试剂盒”自诊缺乏科学依据。</p></div></div></details>
-        </section>
-        
-        <div class="section-divider" aria-hidden="true">✦</div>
-        <section class="book-section" id="ch2" data-section-title="第二章 · 我们每天吃下去的食物，究竟养活了谁？">
-          <header class="chapter-header reveal">
-            <div class="chapter-ornament">第二章 · CHAPTER 02</div>
-            <h2 class="chapter-title">我们每天吃下去的食物，究竟养活了谁？</h2>
-            <p class="chapter-subtitle">跟着早餐往肚子里走一趟，见见结肠深处那三十八万亿“老房客”</p>
-            <div class="lead-question">
-              <strong>本章核心追问</strong>
-              每天三顿饭吃得撑撑的，为什么大肠里的细菌反而可能挨饿？这群住在我肚子里的房客，到底有多少、靠什么过活？
-            </div>
-          </header>
-          <div class="prose-col prose"><h3>小肠太能干，把好东西全截胡了</h3>
-<p class="dropcap">咱们接着跟着你早上那半个白面煎饼、两片脆薄脆和那杯加糖咖啡，往下走一趟。</p>
-<p>食物进嘴，牙齿先把它磨碎，唾液里的淀粉酶已经急着开工了——小时候家里大人让咱们吃白馒头多嚼几口，嚼着嚼着发甜，就是唾液把淀粉拆出麦芽糖了。吞下去之后，食物坐着食道滑进胃里。胃像一台耐酸的大搅拌机，胃酸和消化酶连冲带揉，把饭菜打成糊糊，顺便干掉绝大多数跟着食物溜进来的杂菌。正因为环境太酸、水流又急，胃和小肠最上头这一段其实挺冷清，没多少细菌愿意在这儿定居。</p>
-<p>真正热闹的重头戏，发生在接下来五六米长的小肠。小肠的吸收效率高得吓人：肝脏送来胆汁对付油脂，胰腺派来一排消化酶咔嚓咔嚓干活。煎饼皮里的精白面粉三下五除二就被剪成葡萄糖，薄脆里的油拆成脂肪酸，咖啡里的糖浆几乎连拆都不用拆。小肠壁上密密麻麻的绒毛像无数双动作利索的小手，把这些“好消化”的营养一把抓进血管里——用来供大脑想方案、供双腿赶地铁，吃多出来的部分，就客客气气存在你的腰腹上。</p></div>
-<figure class="book-figure reveal"><div class="illus-frame"><img src="assets/illus_06.jpg" alt="图 06 · 精白面粉、糖和油在小肠前半段就被飞快抢光；等食糜终于漂到大肠餐桌，坐等开饭的房客们常常只捞着几粒碎渣。" loading="lazy" decoding="async"></div><figcaption>图 06 · 精白面粉、糖和油在小肠前半段就被飞快抢光；等食糜终于漂到大肠餐桌，坐等开饭的房客们常常只捞着几粒碎渣。</figcaption></figure>
-<div class="prose-col prose"><p>这就是现代饮食最让人哭笑不得的地方：咱们总觉得“吃好消化的食物才养胃”，可现代精加工食品实在太省事了——白米饭、白吐司、甜奶茶、炸鸡外皮，在小肠前半程就被你自己截胡了个七七八八。等剩下的东西慢悠悠穿过“回盲瓣”这道单向小门、进入一米半长的大肠（结肠）时，留给下面那群住户的餐桌上，几乎空空如也。本来还能指望几片葱花香菜垫垫肚子，结果早上买煎饼的时候，你还特意跟老板说“这两样都不要”。</p>
-<h3>一颗芒果的份量，三十八万亿张嘴</h3>
-<p>穿过回盲瓣进到大肠，整个世界立马变了样。这里黑灯瞎火、几乎没有氧气、水流慢了下来，温度常年稳在 37 摄氏度，对厌氧微生物来说，简直是梦寐以求的恒温大社区。在这条不算太长的管子里，挤着上千个品种、总数大约 <strong>38 万亿</strong>个细菌，旁边还搭伴住着病毒、真菌和古菌。</p>
-<p>顺便辟个流传了几十年的科普老谣言。你可能听过“人身上的细菌是人体细胞的 10 倍，光肚子里就重两公斤”，听着像揣了只胖橘猫。2016 年魏茨曼科学研究所的学者翻查旧账，发现“10 比 1”其实是 1972 年一次餐巾纸式的粗估。重新精算后：70 公斤成年人大致有 30 万亿人体细胞和 38 万亿细菌，比例差不多 <strong>1 比 1</strong>——痛快上完一次大号，人体细胞甚至能短暂反超！因为细菌个头小太多，这 38 万亿房客拢共也就 <strong>200 克</strong>左右，刚好一颗中等芒果的分量。</p></div>
-<figure class="book-figure reveal"><div class="illus-frame"><img src="assets/illus_07.jpg" alt="图 07 · 38 万亿肠道细菌加起来也就一颗 200 克芒果那么沉，但它们自带的基因工具箱，比人类自己的基因丰富上百倍。" loading="lazy" decoding="async"></div><figcaption>图 07 · 38 万亿肠道细菌加起来也就一颗 200 克芒果那么沉，但它们自带的基因工具箱，比人类自己的基因丰富上百倍。</figcaption></figure>
-<div class="prose-col prose"><p>别看它们轻得像颗芒果，干起活来可比咱们能耐多了。人自己的基因组里，专门用来拆解植物碳水的消化酶屈指可数，连一根芹菜丝、一层燕麦麸皮都拿它没办法。可大肠里这群房客带的基因总数，是人类自身基因的成百上千倍。它们就像随身揣着一整墙工具的老师傅：咱们拆不动的植物纤维，它们拆；咱们自己合成不了的维生素 K 和部分 B 族维生素，它们顺手帮着造；哪天吃坏肚子混进几个致病菌，它们凭着人多势众先占好地盘和口粮，硬生生把外来的捣蛋鬼挤出去。说白了，你从出生起就不是单枪匹马在活着，而是跟这 38 万亿老房客签了终身合租合同。</p>
-<h3>你每天吃什么，就在给哪一派细菌“发工资”</h3>
-<p>问题在于，大肠里这 38 万亿房客并不是铁板一块，而是一个各吃各饭的大江湖。像普拉梭菌、罗氏菌、双歧杆菌这类“素食老实人”，专爱啃复杂的植物纤维，吃饱了还给你产出抗炎、护肠的好东西；另一些耐胆汁的菌（比如沃氏嗜胆菌），平时老实待在角落，一旦你连着几天顿顿大鱼大肉、油多菜少，它们立马借着分泌增多的胆汁壮大起来。这些派系发酵过剩的蛋白质和含硫物质时，不光会把你的屁熏得自己都想开窗，长期失衡还容易惹恼肠壁免疫系统。</p></div>
-<figure class="book-figure reveal"><div class="illus-frame"><img src="assets/illus_08.jpg" alt="图 08 · 同一个大肠，两种喂法：左边的精制油炸餐单与右边的丰富植物餐单，短短一两天就能改写里面的居民结构。" loading="lazy" decoding="async"></div><figcaption>图 08 · 同一个大肠，两种喂法：左边的精制油炸餐单与右边的丰富植物餐单，短短一两天就能改写里面的居民结构。</figcaption></figure>
-<div class="prose-col prose"><p>而且，菌群对伙食变化的反应快得出乎意料。2014 年发表在《自然》上的一项人体饮食实验，找了一批志愿者，让他们连吃几天“纯植物餐”（全谷物、豆子、蔬果）或者“纯动物餐”（肉、蛋、奶酪，几乎零纤维）。结果食物刚漂到结肠短短 <strong>24 到 48 小时</strong>，受试者肠道菌群的活跃基因和菌种比例就明显洗了牌！一改吃纯动物无纤饮食，耐胆汁细菌火速扩军，原本擅长拆植物纤维的好菌立刻萎靡下去。好在它们也讲道理——只要恢复均衡吃饭，几天后阵营又会慢慢调回来。</p>
-<p>除了纤维太少，现在便利店和外卖里随处可见的高度超加工食品，还带来了一个新变数：部分合成食品添加剂。拿羧甲基纤维素（CMC）来说，它是冰淇淋、调味酱、预包装甜点里很常见的乳化剂，能让口感特别顺滑、不分层。2022 年，《胃肠病学》刊登了首项严格住院控餐的人体随机试验：两组健康人吃一模一样的无乳化剂饭菜，只给实验组每天额外加 15 克 CMC。才过了 11 天，实验组的菌群多样性就掉了下来，有益短链脂肪酸变少，肚子略微容易不舒服，其中两位受试者的细菌甚至悄悄往原本无菌的内层黏液里凑。当然，讲科学不能吓唬人——每天 15 克属于模拟重度超加工饮食的偏高剂量，你大热天偶尔吃根雪糕完全不用有心理负担；但这项研究确实给我们提了个醒：配料表长到一口气念不完的超加工零食，既喂不饱好菌，还可能搅乱它们的居住环境。</p>
-<div class="chapter-transition"><span class="chapter-transition-label">顺着往下想</span><br>讲到这儿，我得抛给你一个有点让人头皮发麻的问题：当你忙到飞起，一连三五天靠白吐司、炸鸡、奶茶和红油外卖凑合，把大肠里那群 38 万亿专啃植物的房客饿到眼冒金星时，它们会客客气气地原地饿死吗？不会。它们会转头盯上你身体里一件最贴身的东西——而顺着这件事往下挖，我们就能明白，为什么那些连人体都消化不了的“粗纤维”，反而默默管着你的免疫力、慢性病风险，甚至你的心情。</div></div>
-          <details class="evidence-drawer reveal">  <summary>    <div class="evidence-summary-left">      <span class="evidence-summary-title">🔬 第二章 · 科学深潜与研究档案（共 3 项核心研究）</span>      <span class="evidence-summary-sub">查看细菌与人体细胞 1:1 比例核算、饮食 24–48 小时重塑菌群人体实验，以及食品乳化剂 CMC 人体随机对照试验详情。</span>    </div>    <span class="evidence-chevron" aria-hidden="true">▾</span>  </summary>  <div class="evidence-body"><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-consensus">科学共识 / 纠偏</span>    <span class="evidence-topic">细菌并非“多于人体细胞 10 倍、重 2 公斤”，而是约 1:1、重约 200 克</span>  </div>  <p class="evidence-detail">Sender R, Fuchs S, Milo R（2016, PLOS Biology）重新测算了 70 kg 参考成年男性的细胞总数：人体细胞约 3.0×10¹³（30 万亿），细菌约 3.8×10¹³（38 万亿），比值约 1.3:1（接近 1:1），且每次排便都会使比例小幅波动；全部肠道细菌总质量约 0.2 kg（200 克），推翻了沿用自 1972 年的“10:1”与“1–2 公斤”旧估算。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-rct">人体因果 / 控制饮食试验</span>    <span class="evidence-topic">饮食改变可在 24–48 小时内迅速重塑人类肠道菌群</span>  </div>  <p class="evidence-detail">David LA 等（2014, Nature）对健康成人进行了严格控制的短周期交叉饮食干预（连续 5 天纯植物性高纤饮食 vs 纯动物性零纤饮食）。食物抵达远端肠道后仅 1 天，肠道微生物组结构与基因转录活性即发生显著且可重复的变化：动物饮食迅速富集耐胆汁菌（如 Bilophila wadsworthia），抑制分解植物多糖的厚壁菌门成员。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-rct">人体因果 / RCT</span>    <span class="evidence-topic">食品乳化剂羧甲基纤维素（CMC）的人体随机对照喂养研究</span>  </div>  <p class="evidence-detail">Chassaing B, Lewis JD, Gewirtz AT 等（2022, Gastroenterology）在临床研究中心开展双盲随机对照试验（n=16 健康成人，11 天）：对比完全相同的无乳化剂基础餐，额外添加 15 g/天 CMC 的受试者出现肠道菌群多样性下降、粪便短链脂肪酸减少及餐后腹部不适略增；7 名 CMC 组受试者中有 2 人在结肠活检中观察到细菌向内层保护性黏液侵袭。需注意该研究样本量较小、周期短且剂量为高暴露水平，尚不能简单等同于偶尔食用少量含乳化剂食品的效应。</p></div></div></details>
-        </section>
-        
-        <div class="section-divider" aria-hidden="true">✦</div>
-        <section class="book-section" id="ch3" data-section-title="第三章 · 膳食纤维为什么这么重要？菌群怎么管到全身健康？">
-          <header class="chapter-header reveal">
-            <div class="chapter-ornament">第三章 · CHAPTER 03</div>
-            <h2 class="chapter-title">膳食纤维为什么这么重要？菌群怎么管到全身健康？</h2>
-            <p class="chapter-subtitle">从一场“啃墙危机”讲起，顺便拆穿“肠道决定快乐”的半真半假</p>
-            <div class="lead-question">
-              <strong>本章核心追问</strong>
-              人体压根消化不了膳食纤维，吃它难道只是图个占肚子、通大便？藏在结肠里的细菌，又凭什么影响免疫力、慢性病甚至情绪？
-            </div>
-          </header>
-          <div class="prose-col prose"><h3>断粮之后，房客开始“啃墙皮”</h3>
-<p class="dropcap">接回上一章留下的悬念：如果咱们连着几天不给大肠里的 38 万亿房客送植物纤维，只顾着自己在小肠里吃白面、炸鸡和甜饮，这群饿急了的细菌会干嘛？</p>
-<p>2016 年发表在《细胞》上的一项实验，给科学家们看愣了。研究者把人类肠道细菌装进无菌小鼠的肚子里，然后撤掉饲料里所有的膳食纤维。没过多久，显微镜下出现了一幕挺吓人的画面：这些平时老老实实啃植物多糖的细菌，眼看餐桌上粒米未进，为了活命只好改行——<strong>调转嘴，啃起了小鼠结肠内壁那层保护性黏液</strong>。</p>
-<p>别小看肠壁上那层黏糊糊的黏液。它就像刷在城墙外面厚厚的防水防弹漆，尤其是贴着肠壁的内层几乎没有细菌，把几十万亿微生物稳稳挡在安全距离之外。一旦这层漆被饿红了眼的细菌越啃越薄，细菌和它们的碎片就直接贴上了城墙，底下值班的免疫哨兵瞬间紧张，小鼠对肠道致病菌和结肠炎的抵抗力也跟着掉了一大截。这里照例先说清边界：亲眼拍到“啃黏液”的实验是在小鼠身上做的，不能夸张地说人三天不吃青菜就会得结肠炎；但它和后来大量人体研究合在一起，把底层逻辑讲透了——按时给细菌喂纤维，其实是在替自己的肠壁保驾护航。</p>
-<h3>人消化不了的纤维，恰恰是给大肠的“直达快递”</h3>
-<p>以前营养学教材里老把膳食纤维叫“粗纤维”，听起来像蔬菜水果里没啥用、只能顶饱通便的边角料。现在我们才明白，小肠消化不了它，根本不是缺点，而是演化留给大肠的“专送通道”——正因为上游拆不动、抢不走，它才能原封不动地穿过五六米小肠，准点送到结肠房客嘴边。</p>
-<p>而且膳食纤维分两路人马，配合得特别默契。一路叫<strong>不可溶性膳食纤维</strong>，藏在全谷物麸皮、芹菜梗、西兰花茎、坚果外皮里，它不溶水，像一把踏实干活的植物小扫帚，吸水撑起粪便的体积，推着残渣稳稳往前走，不让乱七八糟的代谢废物在结肠里久留；另一路叫<strong>可溶性膳食纤维</strong>，在燕麦、苹果、奇亚籽、秋葵、鹰嘴豆和黑木耳里特别丰富，遇水会化成温润的凝胶，像一块软绵绵的海绵，一边帮大便锁住水分（让你顺顺当当排出 4 型香蕉便）、顺带拖慢餐后血糖和胆固醇上升，一边当友好细菌最爱吃的发酵大餐。</p></div>
-<figure class="book-figure reveal"><div class="illus-frame"><img src="assets/illus_10.jpg" alt="图 10 · 不可溶性纤维像温和的“小扫帚”，可溶性纤维像柔软的“凝胶海绵”，一扫一润，顺便把口粮送到友好菌嘴边。" loading="lazy" decoding="async"></div><figcaption>图 10 · 不可溶性纤维像温和的“小扫帚”，可溶性纤维像柔软的“凝胶海绵”，一扫一润，顺便把口粮送到友好菌嘴边。</figcaption></figure>
-<div class="prose-col prose"><p>友好细菌美美地吃下这些纤维和抗性淀粉，绝不会白吃白拿，它们会发酵出一批身价极高的“回礼”——<strong>短链脂肪酸（SCFA）</strong>，其中最出名的一位叫<strong>丁酸（Butyrate）</strong>。</p></div>
-<figure class="book-figure reveal"><div data-svg-diagram="svg_mucus_scfa"></div><figcaption>图 09 · 肠壁保卫战剖面图：纤维够不够，直接决定细菌是在帮你造丁酸、补黏液，还是饿到去折腾你的肠屏障。</figcaption></figure>
-<div class="prose-col prose"><p>要是给肠道评年度劳模，丁酸铁定排第一。结肠上皮细胞干活所需的能量，有六七成直接来自丁酸——<strong>你把好菌喂饱，好菌才造出丁酸来喂饱你的肠壁</strong>。同时，丁酸会督促细胞把彼此间的砖缝（紧密连接）糊严实，让杯状细胞好好刷黏液；它还擅长劝架，促进调节性 T 细胞生成，把肠壁底下没必要的慢性低度炎症按小；最后，短链脂肪酸还会轻敲肠内分泌细胞，释放 <strong>GLP-1 和 PYY</strong> 等天然饱腹激素（正是减重针模仿的那种天然信号），温和提醒大脑可以放下筷子了。</p>
-<p>这可不是实验室里画的大饼，而是实打实的<strong>人群硬共识</strong>。2019 年，世界卫生组织委托新西兰学者安德鲁·雷诺兹团队，在《柳叶刀》上把全球 185 项前瞻性人群研究和 58 项临床试验全汇总了一遍。结果非常干脆：和纤维吃得最少的人相比，膳食纤维和全谷物吃得足的人，全因死亡率、心血管病、2 型糖尿病和结直肠癌的发生风险明显低了 <strong>15% 到 30%</strong>；临床试验也证明，多吃纤维能实打实地帮着稳体重、降收缩压、降总胆固醇，而且好处在每天吃到 <strong>25 到 29 克</strong>时特别明显。世界癌症研究基金会（WCRF）也把“多吃全谷物和富含膳食纤维的食物能降低结直肠癌风险”列为了最高等级的<strong>确凿证据</strong>。</p>
-<h3>肠—脑轴：开会肚子痛是真的，但“肠道血清素让你开心”漏了半句</h3>
-<p>聊完免疫和慢性病，咱们终于可以回答序章里那个让人哭笑不得的问题了：为什么每到周一下午的高压汇报会，肚子会比脑子先一步拧着疼？网上流传最广的一句科普鸡汤是这么说的：“人体 90% 以上的血清素（快乐激素）都是在肠道里造出来的，所以养好肠道就能直接变快乐，甚至治好抑郁症！”</p>
-<p>这话听着很浪漫，做科普却得先替你踩一脚刹车：<strong>前半句千真万确，后半句漏掉了一个致命的解剖事实</strong>。人体确实有 90% 到 95% 的血清素由肠道合成，可问题是，<strong>肠道造出来的血清素根本过不了大脑的“血脑屏障”！</strong>它不会顺着血管游进脑子里给你发快乐奖金。它在肚子里有自己的本职工作——管肠道平滑肌怎么蠕动、管内脏痛不痛。大脑里管情绪和睡眠的那套血清素，是大脑自己就地生产、独立记账的。</p></div>
-<figure class="book-figure reveal"><div data-svg-diagram="svg_gut_brain"></div><figcaption>图 11 · 肠—脑轴到底怎么传话：肠道血清素进不了大脑，但迷走神经、压力激素、免疫信号和色氨酸代谢一直在来回通气。</figcaption></figure>
-<div class="prose-col prose"><p>那既然血清素过不去，为什么一紧张肚子真会绞痛、拉稀？因为肠壁自己就织着一张上亿个神经元的“本地电网”（肠神经系统），同时还有一根名为<strong>迷走神经</strong>的高速专线直通脑干——有意思的是，这条线上八九成的信息反而是从肠道往大脑传的。当你面对高压汇报、脑子里焦虑拉满时，压力激素皮质醇和自主神经立马往下传指令，肠道蠕动一下子乱了拍，痛觉开关也被调得特别敏感：平时根本感觉不到的正常肠气，这会儿直接变成了尖锐的绞痛。门诊里特别多见的<strong>肠易激综合征（IBS）</strong>，现在医学界就正式把它叫作“肠—脑互动障碍”——不是你心理矫情，也不是肠子烂了，而是大脑和肠子之间的对讲机频道一时调得太敏感。</p></div>
-<figure class="book-figure reveal"><div class="illus-frame"><img src="assets/illus_12.jpg" alt="图 12 · 周一下午开会前：头顶的一团焦虑云顺着迷走神经直通小腹，肚子里的调度员立马手忙脚乱地踩下急刹车。" loading="lazy" decoding="async"></div><figcaption>图 12 · 周一下午开会前：头顶的一团焦虑云顺着迷走神经直通小腹，肚子里的调度员立马手忙脚乱地踩下急刹车。</figcaption></figure>
-<div class="prose-col prose"><p>反过来，肠道菌群也确实能间接给大脑递话：通过迷走神经传电信号，通过丁酸和控炎症护住血脑屏障，还能影响大脑自产血清素的原料——<strong>色氨酸</strong>的分配。但作为负责任的医学科普，咱们必须把界线画得清清楚楚：<strong>“压力会实实在在搞乱肠胃”和“饮食、肠道炎症与情绪状态有关”，这是站得住脚的共识；至于“吃某种益生菌就能治好人类抑郁症、焦虑症”，目前大多数惊人的故事还停留在小鼠实验或小样本早期探索里，远没到替代正规心理治疗和药物的地步。</strong>分清这一点，你就既会认真善待自己的压力和肚子，也不会为动辄上千块的“情绪神菌”交学费。</p>
-<div class="chapter-transition"><span class="chapter-transition-label">顺着往下想</span><br>看到这儿，你低头瞥了眼桌角那瓶还没拆封的 299 元进口益生菌，心里八成已经开始打鼓了：既然 38 万亿房客这么关键，直接空投 500 亿“活菌外援”进去，到底算走捷径还是白花钱？超市货架上长得像三胞胎的益生菌、益生元和发酵食品，究竟谁管用、谁只是听着好听？</div></div>
-          <details class="evidence-drawer reveal">  <summary>    <div class="evidence-summary-left">      <span class="evidence-summary-title">🔬 第三章 · 科学深潜与研究档案（共 4 项核心研究）</span>      <span class="evidence-summary-sub">查看缺纤维导致黏液降解实验、柳叶刀膳食纤维大型综述、WCRF 结直肠癌共识及肠—脑轴/血清素研究分级。</span>    </div>    <span class="evidence-chevron" aria-hidden="true">▾</span>  </summary>  <div class="evidence-body"><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-hypothesis">动物机制研究</span>    <span class="evidence-topic">缺乏膳食纤维时，肠道菌群会转向降解结肠黏液屏障</span>  </div>  <p class="evidence-detail">Desai MS 等（2016, Cell）在定植了人类合成肠道菌群的无菌小鼠模型中证实：持续或间歇缺乏膳食纤维会迫使菌群消耗宿主分泌的结肠黏液糖蛋白，导致黏液层变薄并显著增加致命性结肠炎风险。该机制为膳食纤维保护肠屏障提供了关键生物学解释，但属于动物模型机制证据。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-consensus">科学共识 / 大型综述</span>    <span class="evidence-topic">每天 25–29g 膳食纤维与多种慢性病及死亡风险下降 15%–30% 强相关</span>  </div>  <p class="evidence-detail">Reynolds A 等（2019, The Lancet）受 WHO 委托汇总 185 项前瞻性观察研究（近 1.35 亿人年）及 58 项临床试验（4,635 名成人），证实高膳食纤维与全谷物摄入可降低全因死亡、心血管病、2 型糖尿病和结直肠癌风险，且随机试验证实其降低体重、收缩压与总胆固醇。WHO 于 2023 年据此正式推荐成年人每日摄入至少 25 克天然来源膳食纤维；WCRF 亦将全谷物/纤维防结直肠癌评为“确凿证据”。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-consensus">生理共识 / 机制纠偏</span>    <span class="evidence-topic">外周血清素无法穿过血脑屏障；肠—脑轴通过多重间接通道对话</span>  </div>  <p class="evidence-detail">约 90%–95% 的人体血清素在胃肠道合成，主要调控肠蠕动与内脏痛觉；因其无法穿越血脑屏障，并不能直接进入中枢决定快乐感。大脑与肠道通过迷走神经、肠神经系统、免疫炎症因子、短链脂肪酸及色氨酸—犬尿氨酸代谢通路进行双向调控；肠易激综合征（IBS）现被定义为典型的肠—脑互动障碍（DGBI）。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-hypothesis">探索性证据 / 尚未证实</span>    <span class="evidence-topic">“精神益生菌（Psychobiotics）”用于抑郁或焦虑的临床界限</span>  </div>  <p class="evidence-detail">尽管无菌动物粪菌移植实验展示了微生物影响行为的惊人线索，且部分小样本人体 RCT 提示特定益生菌或高纤维/地中海饮食模式可能带来轻度情绪量表改善，但整体证据异质性高、样本有限，目前医学界尚未批准任何益生菌作为抑郁症或焦虑症的标准一线疗法。</p></div></div></details>
-        </section>
-        
-        <div class="section-divider" aria-hidden="true">✦</div>
-        <section class="book-section" id="ch4" data-section-title="第四章 · 益生菌、益生元和发酵食品有什么区别？我们真的要买益生菌吃吗？">
-          <header class="chapter-header reveal">
-            <div class="chapter-ornament">第四章 · CHAPTER 04</div>
-            <h2 class="chapter-title">益生菌、益生元和发酵食品有什么区别？我们真的要买益生菌吃吗？</h2>
-            <p class="chapter-subtitle">别被货架上的“益生”绕口令绕晕，给那瓶 299 元胶囊算一笔明白账</p>
-            <div class="lead-question">
-              <strong>本章核心追问</strong>
-              益生菌、益生元、后生元、酸奶和乳酸菌饮料，到底有什么不一样？没病没痛的普通成年人，每天吃益生菌胶囊有必要吗？
-            </div>
-          </header>
-          <div class="prose-col prose"><h3>拿“社区花园”打个比方，一分钟分清四个词</h3>
-<p class="dropcap">每次逛超市冷柜或者翻保健品直播间，我都觉得商家在故意考语文：益生菌、益生元、合生元、后生元、发酵乳、活菌饮料……听着个个像亲戚，价格翻着倍往上涨。其实把你的大肠当成一座<strong>社区花园</strong>，这四个词一分钟就彻底分清，再也不怕被忽悠：</p></div>
-<figure class="book-figure reveal"><div data-svg-diagram="svg_garden_four"></div><figcaption>图 13 · 把大肠看作一座社区花园，肥料、特种兵、嘉年华和工具箱各自干什么，一眼就明白。</figcaption></figure>
-<div class="prose-col prose"><p>先说<strong>益生元（Prebiotics）</strong>。它压根不是活细菌，而是专喂你花园里本土好花好草的<strong>“定制肥料”</strong>。科学界要求很严：它得能被你肠道里原本的好菌挑出来发酵利用，并且确实给身体带来好处。常见的益生元大多藏在日常植物里——洋葱、大蒜、芦笋、香蕉里的菊粉和低聚果糖，燕麦里的 β-葡聚糖，还有放凉的杂粮饭、煮熟放凉的土豆里富含的抗性淀粉。说白了，平时菜吃对了，你每天都在免费给自家的好菌施肥。</p>
-<p>再说<strong>益生菌（Probiotics）</strong>。它们是<strong>“持证上岗的特种兵”</strong>：必须活生生、够数量地到达肠道，还得拿得出严谨的人体临床试验证明“对某个具体问题真有效”。注意那个“持证”——正经益生菌必须写清楚<strong>具体菌株编号</strong>，就像查特种兵的姓名加身份证号，比如“鼠李糖乳酪杆菌 GG 株（LGG）”或者“动物双歧杆菌乳亚种 BB-12”。同一家族的细菌，换个菌株本事就天差地别；包装上只含糊写一句“含活性乳酸菌”却藏着菌株号的，连证件都没亮全。</p>
-<p>接着是<strong>发酵食品（Fermented foods）</strong>——冷藏无糖酸奶、开菲尔、自然发酵的泡菜和东北酸菜、纳豆、味噌、康普茶。它们像一场热热闹闹的<strong>“社区美食嘉年华”</strong>，是微生物帮你提前发酵转化过的食物，里头常常既有五花八门的活菌，又有发酵顺手做出来的有机酸、多肽等好东西。不过别把发酵食品直接等同于益生菌：一方面里面的菌种类杂、很少拿去做单一疾病药理试验；另一方面，经过高温烘烤或灭菌的发酵食品（像酸面包、常温酸奶、酱油、大多数罐装啤酒）出厂时已经没有活菌了——虽然味道依然好，但指望不上活菌增援。至于这几年冒出来的新词<strong>后生元（Postbiotics）</strong>，可以理解成微生物留下的“工具箱”（灭活菌体或代谢产物），不怕胃酸、好保存，但针对健康普通人的长期证据还在早期，没必要抢着交头波学费。</p>
-<h3>299 元的“空降兵”，为什么常常只是路过打个卡？</h3>
-<p>好了，现在正面回答你包里那瓶 299 块钱的进口胶囊：一个没啥大毛病的普通成年人，每天花十几块钱吞“500 亿活菌”，到底有没有用？</p>
-<p>2018 年，以色列魏茨曼科学研究所的伊兰·埃利纳夫团队在《细胞》上连发了两篇特别硬核的人体研究。过去很多实验只化验大便，可大便里测出益生菌，只能说明它“穿肠而过”，不能证明它真住下来了。这回研究团队干脆给健康志愿者做了肠镜黏膜活检，直接趴在肠壁上看市售 11 联益生菌到底有没有安家。</p></div>
-<figure class="book-figure reveal"><div class="illus-frame"><img src="assets/illus_14.jpg" alt="图 14 · 空降兵的尴尬：健康人的肠道古城早就被原生居民住满了，外来益生菌大多只能礼貌路过，挥挥手奔向出口。" loading="lazy" decoding="async"></div><figcaption>图 14 · 空降兵的尴尬：健康人的肠道古城早就被原生居民住满了，外来益生菌大多只能礼貌路过，挥挥手奔向出口。</figcaption></figure>
-<div class="prose-col prose"><p>结果给整个保健品行业浇了一盆冷水：在不少健康人肚子里，38 万亿本地居民早就把床位、餐桌和地盘占得严严实实（医学上叫<strong>定植抗力</strong>），空降下来的益生菌压根挤不进去，只能当一回一日游游客，第二天随着大便挥手告别。更让人意想不到的是抗生素后的对比实验——志愿者刚吃完一轮广谱抗生素，原生菌群被打得元气大伤，科学家分三组观察：一组什么都不吃靠自己缓，一组吃市售 11 联益生菌，另一组用提前存好的自体粪菌移植。原本大家都觉得吃益生菌能帮着快点恢复，结果恰恰相反：<strong>吃通用多联益生菌的那一组，原生菌群和肠壁基因表达的自主恢复反倒被明显拖慢了好几个月！</strong>因为外来菌趁着原住民还没缓过来，先把空位抢占了，还顺手压住了老居民重新长起来。</p>
-<p>所以，当你去翻<strong>美国胃肠病学会（AGA 2020）</strong>和<strong>世界胃肠病学组织（WGO 2023/2024）</strong>这两份消化科权威指南，会发现医生的态度特别冷静、特别务实：</p>
-<p>第一，<strong>身体好好的普通人平时吃益生菌“强身健体”，目前缺乏高质量证据</strong>，多半是买个心里踏实；第二，益生菌讲究<strong>“对症认菌株”</strong>——预防早产儿坏死性小肠结肠炎、特定情境预防抗生素相关腹泻或储袋炎，有特定菌株拿得出扎实证据；反倒是克罗恩病、溃疡性结肠炎、儿童急性肠胃炎，AGA 指南审查数据后普遍不建议随便吃。第三，肠易激综合征患者如果想试，最好在医生或营养师指导下挑特定菌株试吃四周，管用再续、没感觉就停；免疫力重度低下或重症住院者乱吃活菌还有罕见感染风险，必须遵医嘱。</p>
-<h3>比起几百块的胶囊，冰箱里的发酵食品反而更争气</h3>
-<p>那普通人想让菌群更丰富、少点慢性炎症，难道就没招了吗？还真有一条既便宜又好吃的路子——<strong>天然发酵食品</strong>。</p>
-<p>2021 年，斯坦福大学的索南伯格夫妇和营养学家加德纳在《细胞》发了一项 10 周的人体随机对照试验。他们把 36 位健康成年人分成两队：一队猛加膳食纤维（一路加到每天约 45 克），另一队每天循序渐进地吃大约 6 份天然发酵食品——原味无糖酸奶、开菲尔、自然发酵泡菜、酸菜汁、康普茶轮着来。</p></div>
-<figure class="book-figure reveal"><div class="illus-frame"><img src="assets/illus_15.jpg" alt="图 15 · 一碗无糖酸奶、一小碟自然泡菜、一碗热乎的味噌汤：餐桌上的发酵食物，给肠道带来的惊喜远比广告里的胶囊更实在。" loading="lazy" decoding="async"></div><figcaption>图 15 · 一碗无糖酸奶、一小碟自然泡菜、一碗热乎的味噌汤：餐桌上的发酵食物，给肠道带来的惊喜远比广告里的胶囊更实在。</figcaption></figure>
-<div class="prose-col prose"><p>十周测下来，连科学家都有点意外：<strong>发酵食品组的菌群多样性稳稳涨了上去</strong>，血液里包括白细胞介素-6（IL-6）在内的 <strong>19 种炎症蛋白齐刷刷往下掉</strong>，四类免疫细胞也跟着平静下来。更有意思的是，新冒出来的菌并不是发酵食品里的菌自己赖着不走，倒像它们路过时帮忙松土传信，把本土稀有菌唤醒了。至于高纤维组短短 10 周平均多样性没大涨（尽管拆纤维酶活性飙升），研究者琢磨明白了：很多现代人肚里的“拆纤维工匠”早流失了不少，单靠猛灌纤维一时吃不下——<strong>高纤维配发酵食品，本就是谁也替代不了谁的搭档。</strong>（实话实说：这试验只有 36 人、10 周，一天 6 份也有点多，还需大样本长期验证；但它已足够支持我们每天餐桌添一两小份发酵食物。）</p>
-<p>逛超市挑发酵食品，只要防住两个常见的坑就行：第一个是打着“每瓶 500 亿活菌”旗号的<strong>甜味乳酸菌饮料</strong>和风味果酱酸奶，翻背面看一眼配料表，白砂糖常常排在最前头，一小瓶含糖量堪比可乐，好菌还没养起来，血糖先坐上过山车；第二个是特别咸的传统咸菜、腐乳和重盐泡菜，夹一两筷子下饭提味没问题，别为了补菌把盐吃超标。记住三句大白话：<strong>去冷藏柜找活菌、配料表越短越好、优先无添加糖和低盐的</strong>。</p>
-<div class="chapter-transition"><span class="chapter-transition-label">顺着往下想</span><br>算完这笔明白账，你把包里那瓶 299 块的胶囊放回抽屉，顿时觉得轻松不少——原来养肠道既不用花冤枉钱测菌群，也不用给通用益生菌按月交租。合上钱包，最实在的问题就剩最后一个：明天早上推开家门、逛菜场、点外卖的时候，一个要上班赶地铁、没工夫顿顿做精装轻食的普通人，到底该怎么吃、怎么过日子？</div></div>
-          <details class="evidence-drawer reveal">  <summary>    <div class="evidence-summary-left">      <span class="evidence-summary-title">🔬 第四章 · 科学深潜与研究档案（共 4 项核心研究）</span>      <span class="evidence-summary-sub">查看 ISAPP 益生元/发酵食品共识、Cell 2018 益生菌定植抗力与抗生素后恢复试验、AGA/WGO 临床指南及斯坦福 2021 发酵食品人体 RCT。</span>    </div>    <span class="evidence-chevron" aria-hidden="true">▾</span>  </summary>  <div class="evidence-body"><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-consensus">科学共识</span>    <span class="evidence-topic">益生菌、益生元与发酵食品的国际权威定义与边界</span>  </div>  <p class="evidence-detail">ISAPP 共识声明（Marco ML 等，2021, Nature Reviews Gastroenterology &amp; Hepatology）将发酵食品定义为“通过预期微生物生长和食物成分酶促转化制成的食品”，明确指出并非所有发酵食品都含活菌，也不自动等同于经过特定菌株临床验证的益生菌。WGO 2023/2024 全球指南亦重申益生元须具备选择性发酵及宿主健康获益的证据，并采用 2020 年更新后的乳杆菌属新分类命名。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-rct">人体因果 / 活检干预试验</span>    <span class="evidence-topic">健康人存在个体化黏膜定植抗力，抗生素后盲目服用多联益生菌可能延缓恢复</span>  </div>  <p class="evidence-detail">Zmora N 等与 Suez J 等（2018, Cell 姊妹篇）通过人类内镜胃肠道黏膜采样证实：健康个体对外源益生菌的黏膜定植呈现显著个体化抗性（多数仅短暂通过）；在广谱抗生素干预后，服用 11 联市售益生菌反而显著延缓原生黏膜菌群与宿主转录组的自然重建，而自体粪菌移植（aFMT）可加速复原。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-consensus">临床指南共识</span>    <span class="evidence-topic">AGA（2020）与 WGO（2023/2024）关于益生菌的循证使用原则</span>  </div>  <p class="evidence-detail">美国胃肠病学会（AGA 2020, Gastroenterology）强调益生菌效应严格具有“菌株特异性与适应证特异性”，仅在早产儿坏死性小肠结肠炎预防、储袋炎及特定抗生素相关腹泻情境下建议特定菌株，而对炎症性肠病及儿童急性感染性胃肠炎普遍不建议常规使用。WGO 2023/2024 指南汇编了有 RCT 证据支持的特定菌株对照表，重申普通健康人无需常规补充通用益生菌。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-rct">人体因果 / RCT</span>    <span class="evidence-topic">斯坦福 10 周饮食试验：发酵食品提升菌群多样性并降低 19 种炎症蛋白</span>  </div>  <p class="evidence-detail">Wastyk HC, Sonnenburg JL, Gardner CD 等（2021, Cell）将 36 名健康成人随机分配至高纤维饮食组（增至约 45 g/天）或高发酵食品组（增至约 6 份/天，含无糖酸奶、开菲尔、泡菜、蔬菜发酵汁、康普茶等），干预 10 周。发酵食品组菌群多样性显著上升且 19 种血液炎症蛋白（含 IL-6）一致下降；高纤维组碳水化合物活性酶显著增强，但短期平均多样性未显著上升，提示膳食纤维与发酵食品具有互补潜力。注：样本量 n=36，周期 10 周，属高质量机制探索型 RCT。</p></div></div></details>
-        </section>
-        
-        <div class="section-divider" aria-hidden="true">✦</div>
-        <section class="book-section" id="ch5" data-section-title="第五章 · 回到现实生活，我们每天究竟该怎么吃？">
-          <header class="chapter-header reveal">
-            <div class="chapter-ornament">第五章 · CHAPTER 05</div>
-            <h2 class="chapter-title">回到现实生活，我们每天究竟该怎么吃？</h2>
-            <p class="chapter-subtitle">不用辞职学做轻食，一套明天点外卖、逛菜场就能落地的养肠思路</p>
-            <div class="lead-question">
-              <strong>本章核心追问</strong>
-              道理听明白了，可上班这么忙、外卖这么油，普通人到底该从哪儿下手？除了吃饭，还有哪些不花钱的护肠习惯？
-            </div>
-          </header>
-          <div class="prose-col prose"><h3>先把“完美食谱”扔掉：肠道认的是平时那七八成日子</h3>
-<p class="dropcap">我写科普最怕干一件事：前四章把道理想方设法讲明白，最后一章突然甩出一张“七日完美减脂餐”，又是称克数买牛油果，又是早上六点熬杂粮汤。普通上班族看一眼，合上书叹口气，转身还是点了一份红油盖浇饭。</p>
-<p>其实肠道比你想的宽容得多。它<strong>不要求你活成 100 分的自律机器，它奖赏的是 75 分的长期稳定</strong>。你周末跟朋友痛快涮一顿麻辣火锅、偶尔嘴馋啃两块炸鸡，38 万亿房客根本不会跟你翻脸；真正决定它们日子过得好不好的，是一年三百六十五天里，占了大头的那几百顿寻常便饭。把《中国居民膳食指南（2022）》、世界卫生组织 2023 年指南、世界癌症研究基金会（WCRF）防癌建议和微生态研究揉到一起，落地到咱们中式餐桌上，其实就是<strong>餐盘里的三件小事</strong>，加上<strong>餐盘外的四个免费习惯</strong>。</p>
-<h3>第一件小事：把每天的纤维，慢慢往 25–30 克凑</h3>
-<p>世界卫生组织（2023）和我国膳食指南给成年人画的线很一致：每天尽量吃到 <strong>25 到 30 克</strong>天然食物里的膳食纤维。现实有多骨感呢？我国营养调查显示，超过九成的成年人都吃不够，平均一天才吃到可怜的 <strong>10 克左右</strong>。听起来缺了一大截，可换算成咱们日常的饭菜，补上去其实并不难：</p>
-<p><strong>主食先换掉三分之一。</strong> 《中国居民膳食指南（2022）》建议每天吃全谷物和杂豆 50–150 克、薯类 50–100 克。在家焖饭掺三分之一糙米、黑米、燕麦米或红豆鹰嘴豆，电饭煲照常按煮饭键就行。买全麦面包留个心眼，配料表第一位写着“全麦粉”才算数，别买到加焦糖色染黑的假全麦；犯懒就泡碗纯燕麦片。点外卖把白饭换成杂粮饭，或单加份烤红薯、煮玉米，一天立马多出 6 到 10 克纤维。</p>
-<p><strong>青菜占半盘，水果直接啃。</strong> 每天新鲜蔬菜尽量吃够 300 克（大概生着两捧的分量），一半挑深绿或深色的，像西兰花、菠菜、油麦菜、秋葵、紫甘蓝；顺手多吃点咱们中餐里特别好使的“纤维隐藏大户”——黑木耳、香菇、海带和水煮毛豆。水果每天 200–350 克，苹果、梨洗干净连皮啃，千万别拿“鲜榨果汁”凑数：榨汁机一转，把最金贵的纤维渣全倒进厨余桶了，喝进嘴里的多半是吸收飞快的糖水。</p>
-<p><strong>这里附一张实在的“防胀气提醒”：</strong> 平时一天只吃 10 克纤维，千万别明天热血上头猛塞 40 克燕麦豆子奇亚籽！菌群产能需要时间扩容，猛倒一大车纤维会让细菌疯狂产气，肚子直接胀成气球。稳妥的做法是<strong>花两三周慢慢加量</strong>（每周加约 5 克）并<strong>把水喝够</strong>。如果你是肠易激（IBS）敏感人群，吃洋葱、大蒜、豆子容易胀气拉稀，别硬扛，从燕麦、奇亚籽、猕猴桃、胡萝卜、菠菜这些温和低 FODMAP 食材起步就好。</p>
-<h3>第二件小事：玩一局“每周 30 种植物”的餐桌集邮</h3>
-<p>吃够量之后，更值得玩味的是“花样”。天天顿顿水煮西兰花，听着健康，可大肠里上千种细菌口味各不相同：有的好燕麦里的 β-葡聚糖，有的偏爱蓝莓和绿茶里的多酚，有的专啃豆类低聚糖，有的就爱大蒜葱白里的果聚糖。菜样太单调，总归只有一小撮细菌吃得油光满面，别的工匠照样挨饿。</p>
-<p>2018 年，覆盖一万多人的<strong>美国肠道计划（American Gut Project）</strong>统计出一个挺好玩的规律：每周吃够 <strong>30 种及以上不同植物性食物</strong>的人，肠道菌群多样性明显高于每周不到 10 种的人，产丁酸的好菌更丰富，抗生素耐药基因也相对更少——而且不需要你吃纯素，只要植物花样够多，正常吃肉的杂食者一样受益。（照老规矩说清楚：这是大型人群问卷的观察相关性，“30”不是死板的及格线，只是个特别好记的生活小目标。）</p></div>
-<figure class="book-figure reveal"><div class="illus-frame"><img src="assets/illus_16.jpg" alt="图 16 · “每周 30 种植物”其实比想象中轻松得多：谷豆、蔬果、菌菇、坚果、种子连同葱姜蒜和香料全都算数。" loading="lazy" decoding="async"></div><figcaption>图 16 · “每周 30 种植物”其实比想象中轻松得多：谷豆、蔬果、菌菇、坚果、种子连同葱姜蒜和香料全都算数。</figcaption></figure>
-<div class="prose-col prose"><p>听到“30 种”别发怵，不是让你一周买三十样青菜堆烂在冰箱里！这里头的计数规则特别友好：<strong>蔬菜、水果、全谷物、杂豆、菌藻、坚果、种子、葱姜蒜和各种香辛料，甚至纯黑咖啡、绿茶和高纯度黑巧克力，每一样都算 1 分。</strong>你拿笔算一算：早上喝一碗五谷杂粮粥（糙米、燕麦、红豆、黑米、莲子），直接进账 5 分；中午吃一盘家常蒜蓉西兰花炒黑木耳胡萝卜，再拿 4 分；下午抓一小把原味混合坚果，又加 4 分——才过了一天，不知不觉就攒下十几种了。下次逛菜场或者买菜软件下单，随手把常买的那样绿叶菜换成一种当季新鲜菜，把白芝麻换成黑芝麻，凑够每周 30 种简直像在餐桌上集邮。</p>
-<h3>第三件小事：顺手添一点发酵风味，少碰三类“肠道减分项”</h3>
-<p>在植物吃得杂的基础上，每天给餐桌留一小份温和的天然发酵食物：早饭或加餐来一小碗无糖原味酸奶（怕酸就拌蓝莓、香蕉或燕麦），正餐配一碗别煮滚太久的味噌豆腐海带汤、一小盒纳豆，或者几筷子低盐自然泡菜。做完加法，再清醒地做点减法——倒不用彻底戒绝，但有三种世界癌症研究基金会（WCRF）等机构反复提醒的“减分项”，平时尽量少往嘴里送：</p>
-<p>一是<strong>高度超加工零食和预制甜点</strong>（纤维几乎为零，高糖高油，还常带着一长串合成乳化剂）；二是<strong>加工肉类</strong>（培根、火腿肠、腊肉、香肠，属于证据确凿会升高结直肠癌风险的 1 类致癌物）以及<strong>过量红肉</strong>（猪牛羊肉建议每周熟重控制在 350–500 克以内，能炖煮蒸就少吃烤焦炭化的）；三是<strong>酒</strong>——酒精代谢出的乙醛会直接伤肠黏膜和 DNA，站在防癌和护肠的角度，少喝一滴是一滴，能不喝最好不喝。</p>
-<h3>餐盘之外，四个不花一分钱的养肠习惯</h3>
-<p>最后别忘了，肠道不是孤零零挂在嘴巴底下的，它跟着你的整套生活节奏一起呼吸：</p></div>
-<figure class="book-figure reveal"><div class="illus-frame"><img src="assets/illus_17.jpg" alt="图 17 · 餐盘之外同样管用的四件小事：动起来、睡规律、别乱吃抗生素，以及吃饭时放下手机慢一点。" loading="lazy" decoding="async"></div><figcaption>图 17 · 餐盘之外同样管用的四件小事：动起来、睡规律、别乱吃抗生素，以及吃饭时放下手机慢一点。</figcaption></figure>
-<div class="prose-col prose"><p><strong>第一个，让腿脚动起来。</strong> 2018 年《运动与锻炼医学与科学》发表过一项有意思的人体实验：让平时久坐不动的成年人保持原饮食不变，只做 6 周规律有氧耐力训练。结果瘦体型受试者肠道里的产丁酸菌和丁酸水平真就涨上去了；可一停练、躺回沙发 6 周，优势又悄悄退回原点。运动既直接帮肠子蠕动，又悄悄养好菌，每天快走或骑车半小时，贵在不断档。</p>
-<p><strong>第二个，别逼菌群陪你倒时差。</strong> 咱们有生物钟，大肠里的 38 万亿细菌同样按点上下班：白天忙消化，夜深人静时肠道转入清理和修补黏液的夜班模式。老是熬大夜，凌晨两点再来一顿重油烧烤，相当于半夜把修墙的师傅拖起来干白天的活，久而久之菌群和代谢都容易乱套。尽量规律入睡，晚饭安排在睡前两三小时吃完，肠胃会特别领情。</p>
-<p><strong>第三个，把抗生素当消防车，别当日常清扫工。</strong> 真遇上明确细菌感染，抗生素是救命的，必须老老实实遵医嘱吃够疗程，千万别症状一轻就自己停药。可现实里太多人一感冒流鼻涕、嗓子有点痒，顺手就翻出家里的“阿莫西林”或“头孢”来两粒。感冒多半是病毒惹的祸，抗生素拿病毒一点办法没有，吞下去反而像往你肚子里的森林扔了一轮无差别炸弹，好菌坏菌一起遭殃。</p>
-<p><strong>第四个，慢一点嚼，松一点活——再把看医生的底线记牢。</strong> 边刷短视频边往嘴里扒饭，吞进一肚子空气不说，吃饱了大脑还没收到信号；平时神经绷得太紧，迷走神经也会把这份紧绷原封不动传给肚子。每天哪怕只留出十五分钟，放下手机把饭嚼细，饭后慢悠悠走五分钟，肠子就会跟着松快下来。</p>
-<div class="medical-alert"><h4>🩺 最后交代一句底线：什么时候别自己食疗，得立刻看医生？</h4><p>好好吃饭和调作息是极好的日常保养，但替代不了看病。一旦出现以下“红旗信号”，请及时挂消化内科：① 便血（鲜红血或柏油样黑便）；② 没减肥却持续消瘦，或莫名贫血乏力；③ 原来规律的排便习惯突然持续改变几周以上；④ 反复剧烈腹痛或半夜疼醒；⑤ 直系亲属有结直肠癌或炎症性肠病史。普通风险成年人满 45 岁起，请按指南重视结直肠癌筛查（如粪便 FIT 或肠镜）——早切掉一枚息肉，比吃一万斤燕麦都顶事。</p></div></div>
-          <details class="evidence-drawer reveal">  <summary>    <div class="evidence-summary-left">      <span class="evidence-summary-title">🔬 第五章 · 科学深潜与研究档案（共 4 项核心研究）</span>      <span class="evidence-summary-sub">查看中国居民膳食指南（2022）、美国肠道计划 30 种植物研究、WCRF 防癌共识与 2018 运动重塑丁酸菌人体试验详情。</span>    </div>    <span class="evidence-chevron" aria-hidden="true">▾</span>  </summary>  <div class="evidence-body"><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-consensus">膳食指南共识</span>    <span class="evidence-topic">《中国居民膳食指南（2022）》与 WHO（2023）纤维与食物定量建议</span>  </div>  <p class="evidence-detail">我国成年人膳食纤维适宜摄入量（AI）为 25–30 g/天（现实调查均值仅约 10 g/天，超 97% 未达标）。2022 版指南明确推荐每日全谷物与杂豆 50–150 g、薯类 50–100 g、新鲜蔬菜 ≥300 g（深色占一半）、新鲜水果 200–350 g，且明确强调果汁不能代替鲜果。WHO（2023）强推荐成人每日至少摄入 25 g 天然膳食纤维。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-correlation">大型人群相关性</span>    <span class="evidence-topic">“每周 30 种植物”与肠道菌群多样性显著正相关</span>  </div>  <p class="evidence-detail">McDonald D, Knight R 等（2018, mSystems，American Gut Project）分析了逾 10,000 名公民科学家的粪便测序与饮食问卷，发现每周摄入 ≥30 种植物性食物者比 ≤10 种者拥有显著更高的肠道菌群多样性、更多的产短链脂肪酸菌（如 Faecalibacterium prausnitzii）及更少的耐药基因，且植物种类数的影响超过单纯“素食/杂食”标签。注：属观察性队列关联，非严格随机干预阈值。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-consensus">肿瘤防控共识</span>    <span class="evidence-topic">世界癌症研究基金会（WCRF/AICR）结直肠癌饮食证据评级</span>  </div>  <p class="evidence-detail">WCRF 持续更新项目评定：全谷物与富含膳食纤维的食物降低结直肠癌风险具“确凿证据（Convincing）”；加工肉类、过量红肉与饮酒增加结直肠癌风险亦具“确凿/强证据（Convincing/Probable）”。建议限制红肉熟重 ≤350–500 g/周，尽量少吃或不吃加工肉类并限制饮酒。</p></div><div class="evidence-item">  <div class="evidence-item-top">    <span class="tier-pill tier-rct">人体干预试验</span>    <span class="evidence-topic">持续耐力运动可独立提升肠道产丁酸菌，但停练后会回落</span>  </div>  <p class="evidence-detail">Allen JM 等（2018, Medicine &amp; Science in Sports &amp; Exercise）对久坐成人实施 6 周监督耐力运动训练及随后 6 周停止运动洗脱期（期间控制饮食稳定），证实运动可独立提高瘦体型参与者粪便中丁酸浓度与产丁酸菌群丰度，而恢复久坐后变化基本回落至基线。</p></div></div></details>
-        </section>
-        
-
-    <!-- Epilogue -->
-    <div class="section-divider" aria-hidden="true">✦</div>
-    <section class="book-section" id="epilogue" data-section-title="尾声 · 又一个周一的早上八点半">
-      <header class="chapter-header reveal">
-        <div class="chapter-ornament">尾声 · EPILOGUE</div>
-        <h2 class="chapter-title">又一个周一的早上八点半</h2>
-        <p class="chapter-subtitle">和肚子里的三十八万亿老房客，把日子慢慢过顺</p>
-      </header>
-      <figure class="book-figure book-figure-hero reveal"><div data-svg-diagram="svg_epilogue_garden"></div><figcaption>图 18 · 一个月后的周一清晨：没有花冤枉钱买来的大瓶胶囊，只有日常餐桌里实实在在的滋养，和身体里那片安稳热闹的小花园。</figcaption></figure>
-      <div class="prose-col prose"><p>一个月后的又一个周一，早上八点二十五分，阳光照旧斜斜洒在那个熟悉的地铁站口。</p>
-<p>你还是穿着那件米色风衣，走起路来却松快了不少。帆布包里早就不见那瓶花 299 块买来的焦虑胶囊，装的是留着下午加餐的一颗脆苹果和小把原味核桃。出门前你花五分钟煮了一小碗纯燕麦，挖了两勺冷藏无糖酸奶，撒点蓝莓和黑芝麻；实在起晚了也不纠结，照样在街角买一个杂粮煎饼，顺口跟老板说一声“生菜多来点，薄脆少放，葱花香菜都要”，配上一杯温热的无糖豆浆。至于那杯提神的冰美式？照喝不误，只是先垫了肚子，不再拿它空腹给肠胃踩急刹车。</p>
-<p>刷卡进站，早高峰的列车呼啸着进站。你的小腹安安静静、服服帖帖，既没委屈巴巴地“咕噜”抗议，也没因为想到下午的周会就提前拧成一团；出门前那次干脆利落、堪比 4 型教科书的如厕体验，已经替这一周开了个舒坦的好头。这一个月里你并没有苦大仇深地忌口——上周五照样和朋友痛快吃了顿火锅，周六也馋嘴咬了两块脆皮炸鸡。只是你现在心里特别踏实：一两顿放纵掀不翻整座生态，真正撑起健康的，是那些你顺顺当当过下来的大多数平常日子。</p>
-<blockquote class="pullquote">养好肠道，从不靠某颗昂贵的神奇胶囊一夜翻盘，更像在自己肚子里打理一座小花园——每天多撒一把不同的植物种子，多浇点清水，少泼点刺激的化学剂，然后把时间交给你和这三十八万亿沉默又长情的古老伙伴。</blockquote>
-<p>合上这本小书之前，不妨再往下滑一滑，逛逛书末的互动小角落：你可以在动态沙盒里亲手调一调饮食结构，看看肠壁黏液层怎么跟着变厚变薄；拿膳食纤维估算器算算自己今天离 25–30 克还差哪一盘菜；再顺手测测 10 道最常在朋友圈刷到的养肠流言。祝你和肚子里的那群老房客，从下一顿饭起，越处越舒坦。</p></div>
-    </section>
-  </main>
-
-  <!-- End-of-Book Interactive Lab (All interactivity grouped cleanly after narrative!) -->
-  <section class="lab-wrapper" id="lab" data-section-title="书末附录 · 肠道健康互动实验室">
-    <div class="lab-container">
-      <div class="lab-hero reveal">
-        <span class="cover-kicker">书末附录 · 互动小角落</span>
-        <h2>读完了，咱们亲手试一试</h2>
-        <p>正文到这里就聊完了。下面放了三个小工具：调一调大肠里的动态变化、算一算今天吃了多少克膳食纤维，再顺手测测 10 条朋友圈里最常见的养肠说法。</p>
-      </div>
-
-      <!-- Module 1: Animated Colon Sandbox -->
-      <article class="lab-module reveal" id="lab-sandbox" data-section-title="互动小角落 · 大肠生态沙盒">
-        <div class="lab-module-head">
-          <div>
-            <span class="lab-module-tag">互动 01 · 动态示意图</span>
-            <h3>大肠里的“城墙保卫战”：换一种吃法，里面会变成什么样？</h3>
-            <p class="lab-module-desc">点一下预设吃法，或者亲手拖动下面的滑块，看看膳食纤维、丁酸和肠壁那层保护黏液怎么跟着变化。</p>
+    <main class="shelf-grid" id="shelfGrid">
+      <!-- Article 1: Aeon What was coding? -->
+      <a class="article-card" href="what-was-coding/" data-cat="bilingual">
+        <div class="card-cover">
+          <img src="what-was-coding/images/hero.jpg" alt="写代码，曾意味着什么？" loading="eager" />
+        </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <span class="tag tag-bilingual">中英双语精读</span>
+            <span class="tag tag-source">Aeon Essays · Samuel Arbesman</span>
           </div>
-          <button type="button" class="icon-btn" id="simPauseBtn">⏸ 暂停动画</button>
-        </div>
-
-        <div class="sim-presets">
-          <button type="button" class="chip-btn" data-sim-preset="refined">🍟 精制外卖模式</button>
-          <button type="button" class="chip-btn active" data-sim-preset="balanced">🥗 均衡养肠模式</button>
-          <button type="button" class="chip-btn" data-sim-preset="overload">🎈 突然猛灌纤维模式</button>
-        </div>
-
-        <div class="sim-stage-wrap">
-          <canvas id="gutCanvas" aria-label="大肠菌群、膳食纤维、丁酸与黏液防火墙动态动画"></canvas>
-        </div>
-
-        <div class="sim-telemetry">
-          <div class="tele-card"><span class="tele-label">黏液防火墙厚度</span><span class="tele-val" id="teleMucus">—</span></div>
-          <div class="tele-card"><span class="tele-label">丁酸（SCFA）活力</span><span class="tele-val" id="teleButyrate">—</span></div>
-          <div class="tele-card"><span class="tele-label">菌群多样性</span><span class="tele-val" id="teleDiversity">—</span></div>
-          <div class="tele-card"><span class="tele-label">肠道状态提示</span><span class="tele-val" id="teleGas">—</span></div>
-        </div>
-
-        <div class="sim-sliders">
-          <div class="slider-group">
-            <label for="simFiber"><span>🌾 膳食纤维供应</span><span id="simFiberVal">80%</span></label>
-            <input type="range" id="simFiber" min="0" max="100" value="80">
-          </div>
-          <div class="slider-group">
-            <label for="simFerm"><span>🥛 天然发酵食品</span><span id="simFermVal">75%</span></label>
-            <input type="range" id="simFerm" min="0" max="100" value="75">
-          </div>
-          <div class="slider-group">
-            <label for="simUltra"><span>🥤 超加工 / 精制糖油</span><span id="simUltraVal">18%</span></label>
-            <input type="range" id="simUltra" min="0" max="100" value="18">
+          <h2 class="card-title">写代码，曾意味着什么？</h2>
+          <p class="card-subtitle-en">What was coding? — Programming existed before code. It will survive AI too</p>
+          <p class="card-desc">如今大部分软件已由 AI 编写。有开发者黯然神伤，也有人欢欣鼓舞。但从 ENIAC 拔插电缆、打孔卡、Altair 8800 开关到高级语言与 AI 智能体，「写代码」不过是编程漫长历史中的一个季节。</p>
+          <div class="card-footer">
+            <span>逐段 / 双栏对照 · 保留原文插图与视频 · 约 15 分钟</span>
+            <span class="read-cta">开始阅读 →</span>
           </div>
         </div>
-        <div class="sim-caption" id="simCaption"></div>
-      </article>
+      </a>
 
-      <!-- Module 2: Dietary Fiber Estimator -->
-      <article class="lab-module reveal" id="lab-fiber" data-section-title="互动小角落 · 膳食纤维估算器">
-        <div class="lab-module-head">
-          <div>
-            <span class="lab-module-tag">互动 02 · 日常估算器</span>
-            <h3>今天大概吃了多少克膳食纤维？顺便数数集齐了几种植物</h3>
-            <p class="lab-module-desc">按常见家常饭菜的近似含量估算（参考中国食物成分表与 USDA 数据），看看自己离每天 25–30 克还差哪一盘菜。</p>
-          </div>
-          <button type="button" class="icon-btn" id="fiberResetBtn">↺ 清空重算</button>
+      <!-- Article 2: Gut Health Book -->
+      <a class="article-card" href="gut-health/" data-cat="science">
+        <div class="card-cover">
+          <img src="gut-health/assets/illus_01.jpg" alt="怎样把肠道养好？" loading="eager" />
         </div>
-
-        <div class="fiber-dashboard">
-          <div>
-            <div class="fiber-meter-top">
-              <span class="fiber-big-num" id="fiberTotalNum">0.0<small>克 / 目标 25–30g</small></span>
-            </div>
-            <div class="fiber-bar-bg"><div class="fiber-bar-fill" id="fiberBarFill"></div></div>
-            <div class="fiber-bar-marks">
-              <span>0g</span>
-              <span>国人均值 ~10g</span>
-              <span>WHO 推荐 ≥25g</span>
-              <span>30g+</span>
-            </div>
+        <div class="card-body">
+          <div class="card-tags">
+            <span class="tag tag-science">图文科普互动小书</span>
+            <span class="tag tag-source">原创循证科普 · 2026</span>
           </div>
-          <div class="fiber-kpis">
-            <div class="kpi-box">
-              <span>今日已集植物种类</span>
-              <strong id="plantCountNum">0 种</strong>
-            </div>
-            <div class="kpi-box">
-              <span>天然发酵食品</span>
-              <strong id="fermCountNum">0 份</strong>
-            </div>
-          </div>
-          <div class="fiber-advice" id="fiberAdviceBox"></div>
-        </div>
-
-        <div class="fiber-controls-bar">
-          <div class="sim-presets" id="fiberPresetRow" style="margin-bottom:0;"></div>
-          <div class="cat-tabs">
-            <button type="button" class="cat-tab active" data-food-cat="all">全部食材</button>
-            <button type="button" class="cat-tab" data-food-cat="grains">主食谷豆</button>
-            <button type="button" class="cat-tab" data-food-cat="veggies">蔬菜菌藻</button>
-            <button type="button" class="cat-tab" data-food-cat="fruits">鲜果</button>
-            <button type="button" class="cat-tab" data-food-cat="nuts">坚果豆制品</button>
-            <button type="button" class="cat-tab" data-food-cat="fermented">发酵与饮品</button>
+          <h2 class="card-title">怎样把肠道养好？</h2>
+          <p class="card-subtitle-en">从周一早晨那口煎饼和冰美式讲起，认识肚子里的三十八万亿“老房客”</p>
+          <p class="card-desc">五章故事主线 + 20 篇权威医学指南与研究档案，搭配 18 幅原创绘本插画与医学图解，书末附大肠生态实时沙盒、膳食纤维估算器与误区自测。</p>
+          <div class="card-footer">
+            <span>约一万字 · 18 幅原创插画 · 互动实验室</span>
+            <span class="read-cta">翻开小书 →</span>
           </div>
         </div>
+      </a>
+    </main>
 
-        <div class="food-grid" id="foodGrid"></div>
-      </article>
+    <footer class="site-footer">
+      <span>Hosted on GitHub Pages · <a href="https://github.com/eryiyao/readings" target="_blank" rel="noopener">eryiyao/readings</a></span>
+      <span>持续收录翻译长文与精排版网页</span>
+    </footer>
+  </div>
 
-      <!-- Module 3: Common Myths Quiz -->
-      <article class="lab-module reveal" id="lab-quiz" data-section-title="互动小角落 · 常见误区问答">
-        <div class="lab-module-head">
-          <div>
-            <span class="lab-module-tag">互动 03 · 常见误区自测</span>
-            <h3>这 10 句常听到的“养肠经验”，哪句是真的，哪句是坑？</h3>
-            <p class="lab-module-desc">都是门诊和家族群里最常被问到的问题。凭直觉选一选，看看自己能避开几个坑。</p>
-          </div>
-          <span id="quizProgressText" style="font-size:13.5px;font-weight:700;color:var(--accent-sage);">已完成 0 / 10 题</span>
-        </div>
+  <script>
+    (function() {
+      const root = document.documentElement;
+      const STORAGE_KEY = 'readings_home_theme_v1';
+      let theme = 'paper';
+      try {
+        const saved = window.localStorage && window.localStorage.getItem(STORAGE_KEY);
+        if (saved === 'dark' || saved === 'paper') theme = saved;
+      } catch (e) {}
 
-        <div class="quiz-list" id="quizList"></div>
+      const themeBtn = document.getElementById('themeBtn');
+      function applyTheme() {
+        root.setAttribute('data-theme', theme);
+        themeBtn.textContent = theme === 'dark' ? '☀ 暖纸模式' : '☾ 深色模式';
+      }
+      applyTheme();
 
-        <div class="quiz-summary" id="quizSummary">
-          <h4></h4>
-          <p style="margin:0 0 16px;font-size:14.5px;color:var(--ink-muted);"></p>
-          <button type="button" class="btn-primary" id="quizRetryBtn">再玩一次</button>
-        </div>
-      </article>
+      themeBtn.addEventListener('click', () => {
+        theme = theme === 'dark' ? 'paper' : 'dark';
+        applyTheme();
+        try { window.localStorage && window.localStorage.setItem(STORAGE_KEY, theme); } catch (e) {}
+      });
 
-      <!-- Collapsible Full Bibliography -->
-      <div class="bib-section" id="bibliography" data-section-title="参考文献总表">
-        <details class="evidence-drawer" style="max-width:none;">
-          <summary>
-            <div class="evidence-summary-left">
-              <span class="evidence-summary-title">📚 全书参考文献与权威指南总表（共 20 篇）</span>
-              <span class="evidence-summary-sub">涵盖 ISAPP 2026、Lancet Gastroenterol 2025、Cell Reports Medicine 2024、WHO 2023、中国居民膳食指南 2022 等</span>
-            </div>
-            <span class="evidence-chevron" aria-hidden="true">▾</span>
-          </summary>
-          <div class="evidence-body">
-            <ol class="bib-list">
-              <li>Marco ML, Cunningham M, Bischoff SC, et al. The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on the definition and scope of gut health. Nature Reviews Gastroenterology &amp; Hepatology. 2026;23(5):432–448.</li>
-<li>Porcari S, Mullish BH, Asnicar F, et al. International consensus statement on microbiome testing in clinical practice. The Lancet Gastroenterology &amp; Hepatology. 2025;10(2):154–167.</li>
-<li>Johnson-Martínez JP, Diener C, Levine AE, Wilmanski T, Suskind DL, Ralevski A, Hadlock J, Magis AT, Hood L, Rappaport N, Gibbons SM. Aberrant bowel movement frequencies coincide with increased microbe-derived blood metabolites associated with reduced organ function. Cell Reports Medicine. 2024;5(7):101646.</li>
-<li>World Health Organization (WHO). Carbohydrate intake for adults and children: WHO guideline. Geneva: World Health Organization; 2023.</li>
-<li>中国营养学会. 《中国居民膳食指南（2022）》. 北京: 人民卫生出版社; 2022.</li>
-<li>Reynolds A, Mann J, Cummings J, Winter N, Mete E, Te Morenga L. Carbohydrate quality and human health: a series of systematic reviews and meta-analyses. The Lancet. 2019;393(10170):434–445.</li>
-<li>World Cancer Research Fund / American Institute for Cancer Research (WCRF/AICR). Diet, Nutrition, Physical Activity and Colorectal Cancer (Continuous Update Project Expert Report). 2018 (updated continuously).</li>
-<li>Sender R, Fuchs S, Milo R. Revised estimates for the number of human and bacteria cells in the body. PLOS Biology. 2016;14(8):e1002533.</li>
-<li>Helander HF, Fändriks L. Surface area of the digestive tract – revisited. Scandinavian Journal of Gastroenterology. 2014;49(6):681–689.</li>
-<li>David LA, Maurice CF, Carmody RN, et al. Diet rapidly and reproducibly alters the human gut microbiome. Nature. 2014;505(7484):559–563.</li>
-<li>Desai MS, Seekatz AM, Koropatkin NM, et al. A dietary fiber-deprived gut microbiota degrades the colonic mucus barrier and enhances pathogen susceptibility. Cell. 2016;167(5):1339–1353.</li>
-<li>Chassaing B, Compher C, Bonhomme B, et al. Randomized controlled-feeding study of dietary emulsifier carboxymethylcellulose reveals detrimental impacts on the gut microbiota and metabolome. Gastroenterology. 2022;162(3):743–756.</li>
-<li>Camilleri M. Leaky gut: mechanisms, measurement and clinical implications in humans. Gut. 2019;68(8):1516–1526; &amp; Human intestinal barrier: effects of stressors, diet, prebiotics, and probiotics. Clin Transl Gastroenterol / Gastroenterology. 2021.</li>
-<li>Wastyk HC, Fragiadakis GK, Perelman D, Dahan D, Merrill BD, Yu FB, Topf M, Gonzalez CG, Van Treuren W, Han S, Robinson JL, Elias JE, Sonnenburg ED, Gardner CD, Sonnenburg JL. Gut-microbiota-targeted diets modulate human immune status. Cell. 2021;184(16):4137–4153.</li>
-<li>Marco ML, Sanders ME, Gänzle M, et al. The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on fermented foods. Nature Reviews Gastroenterology &amp; Hepatology. 2021;18(3):196–208.</li>
-<li>Su GL, Ko CW, Bercik P, et al. AGA Clinical Practice Guidelines on the Role of Probiotics in the Management of Gastrointestinal Disorders. Gastroenterology. 2020;159(2):697–705.</li>
-<li>Guarner F, Sanders ME, Szajewska H, et al. World Gastroenterology Organisation Global Guidelines: Probiotics and Prebiotics (2023/2024 Update). Journal of Clinical Gastroenterology. 2024;58(6):533–553.</li>
-<li>Zmora N, Zilberman-Schapira G, Suez J, et al. Personalized gut mucosal colonization resistance to empiric probiotics is associated with unique host and microbiome features. Cell. 2018;174(6):1388–1405; &amp; Suez J, Zmora N, Zilberman-Schapira G, et al. Post-antibiotic gut mucosal microbiome reconstitution is impaired by probiotics and improved by autologous FMT. Cell. 2018;174(6):1406–1423.</li>
-<li>McDonald D, Hyde E, Debelius JW, et al. American Gut: an open platform for citizen science microbiome research. mSystems. 2018;3(3):e00031-18.</li>
-<li>Allen JM, Mailing LJ, Niemiro GM, et al. Exercise alters gut microbiota composition and function in lean and obese humans. Medicine &amp; Science in Sports &amp; Exercise. 2018;50(4):747–757.</li>
-            </ol>
-          </div>
-        </details>
-      </div>
-    </div>
-  </section>
+      const pills = Array.from(document.querySelectorAll('[data-filter]'));
+      const cards = Array.from(document.querySelectorAll('.article-card'));
+      const countNote = document.getElementById('countNote');
 
-  <!-- Colophon / Footer -->
-  <footer class="book-footer">
-    <p><strong>《怎样把肠道养好？》</strong> · 原创图文循证科普读物</p>
-    <p>免责声明：本书内容基于公开同行评审研究与权威医学/营养指南撰写，旨在面向大众普及肠道健康知识，不能替代执业医师的个体化诊断、处方或临床治疗建议。如有持续消化道症状或“红旗信号”，请及时就医。</p>
-  </footer>
-
-  <script>window.BOOK_INTERACTIVE_DATA = {"foods": [{"id": "oats", "name": "纯燕麦片", "unit": "1碗 (干重50g)", "fiber": 5.2, "category": "grains", "plant": true, "type": "可溶性偏多", "fermented": false}, {"id": "mixed_rice", "name": "杂粮糙米饭", "unit": "1小碗 (熟150g)", "fiber": 3.4, "category": "grains", "plant": true, "type": "双纤维均衡", "fermented": false}, {"id": "white_rice", "name": "精白米饭", "unit": "1小碗 (熟150g)", "fiber": 0.5, "category": "grains", "plant": false, "type": "极低纤维", "fermented": false}, {"id": "sweet_potato", "name": "蒸红薯/紫薯", "unit": "1个中等 (150g)", "fiber": 4.5, "category": "grains", "plant": true, "type": "双纤维均衡", "fermented": false}, {"id": "whole_wheat_bun", "name": "真全麦馒头/吐司", "unit": "1个/2片 (80g)", "fiber": 4.8, "category": "grains", "plant": true, "type": "不可溶性偏多", "fermented": false}, {"id": "white_toast", "name": "白吐司/油条煎饼皮", "unit": "2片/1份", "fiber": 1.1, "category": "grains", "plant": false, "type": "精制谷物", "fermented": false}, {"id": "corn", "name": "煮鲜玉米", "unit": "1根 (可食150g)", "fiber": 4.3, "category": "grains", "plant": true, "type": "不可溶性偏多", "fermented": false}, {"id": "chickpeas", "name": "鹰嘴豆/红豆/绿豆", "unit": "半碗熟豆 (80g)", "fiber": 6.1, "category": "grains", "plant": true, "type": "可溶性+益生元", "fermented": false}, {"id": "buckwheat", "name": "荞麦面", "unit": "1碗 (干重70g)", "fiber": 4.0, "category": "grains", "plant": true, "type": "双纤维均衡", "fermented": false}, {"id": "broccoli", "name": "西兰花", "unit": "1盘 (150g)", "fiber": 3.9, "category": "veggies", "plant": true, "type": "不可溶性偏多", "fermented": false}, {"id": "spinach", "name": "菠菜/深绿叶菜", "unit": "1盘 (150g)", "fiber": 3.3, "category": "veggies", "plant": true, "type": "双纤维均衡", "fermented": false}, {"id": "wood_ear", "name": "泡发黑木耳", "unit": "1小碟 (干重10g)", "fiber": 3.0, "category": "veggies", "plant": true, "type": "可溶性丰富", "fermented": false}, {"id": "shiitake", "name": "香菇/金针菇", "unit": "1份 (100g)", "fiber": 3.3, "category": "veggies", "plant": true, "type": "可溶性+多糖", "fermented": false}, {"id": "edamame", "name": "水煮毛豆", "unit": "1小碗豆粒 (80g)", "fiber": 4.2, "category": "veggies", "plant": true, "type": "双纤维均衡", "fermented": false}, {"id": "okra", "name": "秋葵", "unit": "1份 (100g)", "fiber": 3.2, "category": "veggies", "plant": true, "type": "可溶性丰富", "fermented": false}, {"id": "celery", "name": "西芹/芹菜", "unit": "1份 (120g)", "fiber": 1.9, "category": "veggies", "plant": true, "type": "不可溶性偏多", "fermented": false}, {"id": "carrot", "name": "胡萝卜", "unit": "1根中等 (100g)", "fiber": 2.8, "category": "veggies", "plant": true, "type": "可溶性偏多", "fermented": false}, {"id": "garlic_onion", "name": "葱姜蒜/洋葱", "unit": "菜肴配料 (30g)", "fiber": 0.8, "category": "veggies", "plant": true, "type": "富含益生元果聚糖", "fermented": false}, {"id": "tomato", "name": "番茄/彩椒", "unit": "1个 (150g)", "fiber": 2.0, "category": "veggies", "plant": true, "type": "双纤维均衡", "fermented": false}, {"id": "apple", "name": "带皮苹果", "unit": "1个中等 (180g)", "fiber": 4.3, "category": "fruits", "plant": true, "type": "可溶性果胶丰富", "fermented": false}, {"id": "pear", "name": "带皮梨", "unit": "1个中等 (180g)", "fiber": 5.5, "category": "fruits", "plant": true, "type": "双纤维均衡", "fermented": false}, {"id": "dragonfruit", "name": "火龙果", "unit": "半个 (180g)", "fiber": 3.8, "category": "fruits", "plant": true, "type": "籽粒+果胶", "fermented": false}, {"id": "kiwi", "name": "猕猴桃", "unit": "2个 (150g)", "fiber": 4.5, "category": "fruits", "plant": true, "type": "温和低FODMAP", "fermented": false}, {"id": "blueberry", "name": "蓝莓/草莓/覆盆子", "unit": "1小盒 (100g)", "fiber": 3.5, "category": "fruits", "plant": true, "type": "纤维+多酚", "fermented": false}, {"id": "banana", "name": "香蕉", "unit": "1根 (120g)", "fiber": 3.1, "category": "fruits", "plant": true, "type": "含抗性淀粉", "fermented": false}, {"id": "orange", "name": "鲜橙/柚子", "unit": "1个 (150g)", "fiber": 3.4, "category": "fruits", "plant": true, "type": "可溶性果胶", "fermented": false}, {"id": "avocado", "name": "牛油果", "unit": "半个 (75g)", "fiber": 5.0, "category": "fruits", "plant": true, "type": "双纤维丰富", "fermented": false}, {"id": "chia", "name": "奇亚籽/亚麻籽", "unit": "1汤匙 (15g)", "fiber": 5.1, "category": "nuts", "plant": true, "type": "超级凝胶纤维", "fermented": false}, {"id": "nuts", "name": "原味核桃/杏仁", "unit": "1小把 (25g)", "fiber": 2.6, "category": "nuts", "plant": true, "type": "纤维+好脂肪", "fermented": false}, {"id": "black_sesame", "name": "黑芝麻", "unit": "1汤匙 (10g)", "fiber": 1.4, "category": "nuts", "plant": true, "type": "不可溶性偏多", "fermented": false}, {"id": "tofu", "name": "北豆腐/卤豆干", "unit": "1份 (100g)", "fiber": 1.5, "category": "nuts", "plant": true, "type": "优质植物蛋白", "fermented": false}, {"id": "soymilk", "name": "不滤渣无糖豆浆", "unit": "1杯 (250ml)", "fiber": 2.2, "category": "nuts", "plant": true, "type": "大豆低聚糖", "fermented": false}, {"id": "yogurt", "name": "无糖原味酸奶/开菲尔", "unit": "1小碗 (150g)", "fiber": 0.0, "category": "fermented", "plant": false, "type": "发酵活菌加分", "fermented": true}, {"id": "kimchi", "name": "低盐自然发酵泡菜/酸菜", "unit": "1小碟 (50g)", "fiber": 1.2, "category": "fermented", "plant": true, "type": "植物+发酵活菌", "fermented": true}, {"id": "natto", "name": "纳豆/味噌汤", "unit": "1小盒/1碗", "fiber": 2.5, "category": "fermented", "plant": true, "type": "大豆+发酵活性", "fermented": true}, {"id": "coffee_cocoa", "name": "纯黑咖啡/85%黑巧", "unit": "1杯 / 2小块", "fiber": 1.2, "category": "fermented", "plant": true, "type": "富含多酚益生元", "fermented": false}], "presets": [{"id": "office", "name": "典型外卖上班族", "desc": "白吐司煎饼 + 两顿白米饭盖浇饭 + 少量配菜", "items": {"white_toast": 1, "white_rice": 2, "celery": 1, "coffee_cocoa": 1}}, {"id": "upgrade", "name": "轻改良工作日", "desc": "燕麦酸奶早饭 + 一顿杂粮饭 + 西兰花木耳 + 苹果", "items": {"oats": 1, "yogurt": 1, "mixed_rice": 1, "white_rice": 1, "broccoli": 1, "wood_ear": 1, "garlic_onion": 1, "apple": 1, "nuts": 1}}, {"id": "rainbow", "name": "高纤彩虹养肠日", "desc": "燕麦无糖酸奶蓝莓 + 杂粮饭 + 西兰花木耳 + 带皮苹果泡菜", "items": {"oats": 1, "yogurt": 1, "blueberry": 1, "mixed_rice": 1, "chickpeas": 1, "broccoli": 1, "wood_ear": 1, "garlic_onion": 1, "apple": 1, "kimchi": 1, "nuts": 1}}], "quiz": [{"id": "q1", "statement": "“只要不是每天准点排便一次，就算便秘，肚子里肯定在积毒。”", "isTrue": false, "badge": "科学共识", "answerTitle": "想多啦！正常排便本来就有宽松区间", "explanation": "消化科的经典参考是“一天 3 次到一周 3 次”，关键看是不是规律、蹲着费不费力、大便硬不硬（3–4 型最省心）。2024 年研究确实发现每天 1–2 次整体最稳，但只要没干硬费力，两天一次不算“积毒”，千万别因此乱喝番泻叶一类的通便茶。"}, {"id": "q2", "statement": "“人身上的细菌比人体细胞多 10 倍，光肚子里就藏着两公斤细菌。”", "isTrue": false, "badge": "科学纠偏", "answerTitle": "流传半个世纪的老传说了！真实比例大约 1:1，总重也就 200 克", "explanation": "2016 年发表在《PLOS Biology》的精细核算推翻了 1972 年的粗账：一个 70 公斤成年人大致有 30 万亿人体细胞和 38 万亿细菌，差不多 1:1；因为细菌个头太小，全部加起来也就一颗 200 克芒果的分量——轻归轻，基因工具箱却比人类大上百倍。"}, {"id": "q3", "statement": "“人体 90% 以上的血清素都在肠道合成，所以它们能直接跑进大脑让人开心。”", "isTrue": false, "badge": "生理共识", "answerTitle": "只说对了一半！肠道血清素过不了血脑屏障", "explanation": "90%–95% 的血清素确实是肠道造的，但它们穿不过大脑的血脑屏障，平时只老老实实留在肚子里管蠕动和痛觉。肠道和大脑靠迷走神经、免疫炎症信号、短链脂肪酸和色氨酸原料间接通气。"}, {"id": "q4", "statement": "“生病吃完抗生素后，应该立刻买市售广谱多联益生菌，帮原生菌群加速恢复。”", "isTrue": false, "badge": "人体试验 / 指南", "answerTitle": "弄不好反而帮倒忙，拖慢老居民回来！", "explanation": "2018 年《Cell》的人体肠镜活检研究发现，广谱抗生素后盲目吃市售 11 联益生菌，外来菌会抢占黏膜空位、反而把原生菌群的自然恢复拖慢好几个月。抗生素期间要不要配益生菌，得听医生的，认准有临床试验依据的特定菌株。"}, {"id": "q5", "statement": "“鲜榨果蔬汁喝着省事，完全可以代替完整蔬果补膳食纤维。”", "isTrue": false, "badge": "膳食指南共识", "answerTitle": "真代替不了！最值钱的纤维渣大多进垃圾桶了", "explanation": "《中国居民膳食指南（2022）》写得明明白白：“果汁不能代替鲜果”。榨汁去渣不仅把绝大部分膳食纤维滤没了，还打碎了植物细胞壁，让果糖和葡萄糖吸收得飞快，大肠里的好菌没捞着一口，血糖倒先窜上去了。"}, {"id": "q6", "statement": "“花几百上千块网购一个商业粪便菌群检测，就能精准诊断肠胃毛病并拿到专属食谱。”", "isTrue": false, "badge": "2025 国际共识", "answerTitle": "把钱留着买菜吧！目前临床实用证据还撑不住", "explanation": "2025 年 69 位全球专家在《柳叶刀·胃肠病学与肝病学》联名共识里说得很清楚：面向消费者的商业菌群检测缺少统一标准和临床效度，不推荐自己买来指导健康管理。同一份样本寄两家公司，报告互相打架的事并不少见。"}, {"id": "q7", "statement": "“早上喝完一杯咖啡马上想上厕所，说明咖啡太刺激伤了肠胃，以后得彻底戒掉。”", "isTrue": false, "badge": "消化生理共识", "answerTitle": "多半是正常的“胃结肠反射”，不是肠胃伤了", "explanation": "早上本来就是大肠推进最勤快的时候，喝咖啡（哪怕是低因咖啡）加上进食动作，很快会触发胃结肠反射催你排空。只要没伴着剧烈腹痛、反酸或一直拉水，完全正常——如果空腹喝觉得顶得慌，垫两口早饭再喝就行。"}, {"id": "q8", "statement": "“瓶身上写着‘每瓶 500 亿活菌’的甜味乳酸菌饮料，天天喝一瓶特别养肠道。”", "isTrue": false, "badge": "营养标识常识", "answerTitle": "当心喝进一肚子隐形白砂糖！", "explanation": "不少风味乳酸菌饮料为了好喝，加了大量白砂糖（每 100 毫升含糖量动不动超过可乐），常温款经灭菌更是连活菌都没了。真想吃发酵食物养肠，去冷藏柜挑配料表只有生牛乳和菌种的无糖原味酸奶更靠谱。"}, {"id": "q9", "statement": "“既然膳食纤维这么好，平时每天只吃 10 克的话，明天直接加到 45 克一步到位最好。”", "isTrue": false, "badge": "实践安全原则", "answerTitle": "千万别猛踩油门！慢慢加量 + 多喝水才舒服", "explanation": "一夜之间把纤维翻三四倍，细菌突然接到超大订单疯狂发酵产气，肚子很容易胀得难受甚至痉挛。花两三周时间、每周多加 5 克左右，同时多喝水，肠胃就能安安稳稳适应；肠易激人群更要从温和食材慢慢试探。"}, {"id": "q10", "statement": "“哪怕饭菜完全不变，坚持规律有氧运动（比如快走慢跑）也能帮肠道多养出产丁酸菌。”", "isTrue": true, "badge": "人体干预试验", "answerTitle": "答对啦！迈开腿就是完全免费的养肠开关", "explanation": "2018 年的人体干预试验（Allen 等）证实，在饮食不变的前提下，6 周规律耐力训练就能独立提高瘦体型成年人肠道里的产丁酸菌与丁酸水平；不过停练 6 周回到久坐，优势又会退回去。每周规律动起来，心肺和肚子一起受益！"}]};</script>
-<script src="diagrams.js"></script>
-<script src="app.js"></script>
+      pills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          const f = pill.dataset.filter;
+          pills.forEach(p => p.classList.toggle('active', p === pill));
+          let visible = 0;
+          cards.forEach(c => {
+            const match = f === 'all' || c.dataset.cat === f;
+            c.classList.toggle('hidden', !match);
+            if (match) visible++;
+          });
+          countNote.textContent = '共 ' + visible + ' 篇作品';
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
