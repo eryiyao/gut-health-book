@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="paper">
+<html lang="zh-CN" data-theme="paper" data-view="cards">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -167,6 +167,49 @@
       color: var(--muted);
     }
 
+    /* Shelf layout switch */
+    .shelf-tools {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .view-switch {
+      display: inline-flex;
+      padding: 3px;
+      gap: 2px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 9px;
+    }
+    .view-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      appearance: none;
+      font: 500 13px/1.2 var(--font-sans);
+      color: var(--muted);
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      padding: 7px 10px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .view-button:hover { color: var(--ink); }
+    .view-button[aria-pressed="true"] {
+      background: var(--card);
+      color: var(--ink);
+      border-color: var(--border);
+      box-shadow: 0 1px 3px rgba(0,0,0,.06);
+      font-weight: 600;
+    }
+    .view-button:focus-visible, .article-card:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .view-button svg { width: 15px; height: 15px; flex: none; }
+
     /* Article Grid */
     .shelf-grid {
       display: grid;
@@ -302,6 +345,57 @@
       white-space: nowrap;
     }
 
+    /* Compact list: reuse the same links, filters and article data. */
+    html[data-view="list"] .shelf-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+    }
+    html[data-view="list"] .article-card {
+      flex-direction: row;
+      align-items: center;
+      gap: 18px;
+      padding: 14px 18px;
+      border-radius: 12px;
+      box-shadow: none;
+    }
+    html[data-view="list"] .article-card:hover {
+      transform: none;
+      background: var(--surface);
+      border-color: var(--border-strong);
+    }
+    html[data-view="list"] .card-cover {
+      width: 152px;
+      flex: 0 0 152px;
+      aspect-ratio: 4 / 3;
+      border: 0;
+      border-radius: 8px;
+    }
+    html[data-view="list"] .card-body { padding: 0; min-width: 0; }
+    html[data-view="list"] .card-tags { margin-bottom: 6px; gap: 5px; }
+    html[data-view="list"] .tag { font-size: 11px; padding: 2px 7px; }
+    html[data-view="list"] .card-title { font-size: 1.14rem; margin-bottom: 3px; }
+    html[data-view="list"] .card-subtitle-en { font-size: .88rem; margin-bottom: 6px; }
+    html[data-view="list"] .card-desc {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 1;
+      overflow: hidden;
+      font-size: 13px;
+      margin: 0 0 7px;
+    }
+    html[data-view="list"] .card-footer { padding-top: 0; border: 0; font-size: 12px; }
+    html[data-view="list"] .card-footer > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+    @media (max-width: 600px) {
+      .shelf-tools { justify-content: space-between; width: 100%; }
+      html[data-view="list"] .article-card { padding: 12px; gap: 12px; align-items: flex-start; }
+      html[data-view="list"] .card-cover { width: 80px; flex-basis: 80px; margin-top: 3px; }
+      html[data-view="list"] .card-title { font-size: 1rem; }
+      html[data-view="list"] .card-subtitle-en { font-size: .80rem; }
+      html[data-view="list"] .card-desc { display: none; }
+      html[data-view="list"] .card-footer { flex-wrap: wrap; gap: 4px; font-size: 11px; }
+      html[data-view="list"] .card-tags { gap: 4px; }
+    }
+
     /* Site Footer */
     .site-footer {
       margin-top: 64px;
@@ -342,7 +436,17 @@
         <button type="button" class="filter-pill" data-filter="bilingual">中英双语译文</button>
         <button type="button" class="filter-pill" data-filter="science">图文科普小书</button>
       </div>
-      <span class="count-note" id="countNote">共 3 篇作品</span>
+      <div class="shelf-tools">
+        <span class="count-note" id="countNote">共 3 篇作品</span>
+        <div class="view-switch" role="group" aria-label="书架展示方式">
+          <button type="button" class="view-button" data-view-mode="cards" aria-pressed="true" aria-controls="shelfGrid">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2.5" y="2.5" width="6" height="6" rx="1"/><rect x="11.5" y="2.5" width="6" height="6" rx="1"/><rect x="2.5" y="11.5" width="6" height="6" rx="1"/><rect x="11.5" y="11.5" width="6" height="6" rx="1"/></svg>卡片
+          </button>
+          <button type="button" class="view-button" data-view-mode="list" aria-pressed="false" aria-controls="shelfGrid">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5h1m3 0h10M3 10h1m3 0h10M3 15h1m3 0h10"/></svg>列表
+          </button>
+        </div>
+      </div>
     </div>
 
     <main class="shelf-grid" id="shelfGrid">
@@ -433,6 +537,28 @@
         theme = theme === 'dark' ? 'paper' : 'dark';
         applyTheme();
         try { window.localStorage && window.localStorage.setItem(STORAGE_KEY, theme); } catch (e) {}
+      });
+
+      const VIEW_KEY = 'readings_home_view_v1';
+      const viewButtons = Array.from(document.querySelectorAll('[data-view-mode]'));
+      let view = 'cards';
+      try {
+        const savedView = window.localStorage && window.localStorage.getItem(VIEW_KEY);
+        if (savedView === 'cards' || savedView === 'list') view = savedView;
+      } catch (e) {}
+      function applyView() {
+        root.setAttribute('data-view', view);
+        viewButtons.forEach(button => {
+          button.setAttribute('aria-pressed', String(button.dataset.viewMode === view));
+        });
+      }
+      applyView();
+      viewButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          view = button.dataset.viewMode;
+          applyView();
+          try { window.localStorage && window.localStorage.setItem(VIEW_KEY, view); } catch (e) {}
+        });
       });
 
       const pills = Array.from(document.querySelectorAll('[data-filter]'));
